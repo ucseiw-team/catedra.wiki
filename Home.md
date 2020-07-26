@@ -1,8 +1,8 @@
 # Ingeniería Web - UCSE DAR
 
- * **Grupo de discusión** (para consultas, debates, etc.): https://groups.google.com/group/ucse-seia
- * **Libro: http://philip.greenspun.com/seia/ **
- * Material extra: [MaterialExtra](MaterialExtra)
+ * **[Grupo de discusión](https://groups.google.com/group/ucse-seia)** (para consultas, debates, etc.)
+ * **[Libro](http://philip.greenspun.com/seia/)**
+ * [Material Extra](MaterialExtra)
 
 # Curso 2020
 
