@@ -4,7 +4,7 @@
  * Tutorial de terminal de linux: http://goo.gl/w6uMN
  * Tutorial para generar clave ssh y evitar ingresar la contraseña en cada commit/pull/push: [[https://help.github.com/articles/generating-ssh-keys]]
  * Buenos editores para python:
- ** [[https://www.sublimetext.com|Sublime Text 2]] simple, muy lindo, rápido
+ ** [[https://www.sublimetext.com | Sublime Text 2]] simple, muy lindo, rápido
  ** [[https://atom.io/|Atom]] parecido a Sublime pero libre y gratuito, aunque más pesado
  ** [[https://www.jetbrains.com/pycharm/|PyCharm]] muy completo, estilo visual studio
  ** Para los que quieran un editor por consola muy raro pero groso: [[https://neovim.io/|NeoVim]] (pueden usar [[http://nvim.fisadev.com/|esta config]] que agrega todo lo necesario para python)
