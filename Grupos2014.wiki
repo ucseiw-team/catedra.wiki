@@ -1,0 +1,9 @@
+== Grupos de trabajo ==
+
+|=Nro|=Integrantes|=Tecnología|=Descripción|=Repositorio|
+|1|Micaela Bressan\\Paula Carrizo\\Sofía Friedli|Python/Django|Comunidad sobre el juego **C9**|[[https://bitbucket.org/ucsedar/seia2014g1|seia2014g1]]|
+|2|Fernando Bircher\\Bruno Monge\\Matias Paludi|Python/Django|**El foro del hincha**:\\Un sitio web dedicado a los equipos de \\Primera División A de AFA|[[https://bitbucket.org/ucsedar/seia2014g2|seia2014g2]]|
+|3|Bruno Curti\\Ignacio Rey|Python/Django|Comunidad de cinéfilos y amantes de las películas|[[https://bitbucket.org/ucsedar/seia2014g3|seia2014g3]]|
+|4|Erni Franco\\Prida Nicolas\\Volken Gaston|ASP.NET MVC|Musica, publicación de fechas de recitales de bandas,\\ discusión y comentarios de los mismos, \\de discos y aporte de material|[[https://bitbucket.org/ucsedar/seia2014g4|seia2014g4]]|
+|5|Gabriel Balaudo\\Federico Mie\\José Pron|Python/Django|Sitio enfocado a las recetas de cocina en el que los \\usuarios deciden cuáles son las más relevantes\\(se arman TOP’s). Con mucha participación social\\(likes, followers, foros de discusión asociados).|[[https://bitbucket.org/ucsedar/seia2014g5|seia2014g5]]|
+|6|Lucas Zurverra\\Pablo Andretich\\Gonzalo Muller|Python/Django|Comunicación y publicación de leyes y \\soluciones entre las diferentes cooperativas \\proveedoras de gas natural del país|[[https://bitbucket.org/ucsedar/seia2014g6|seia2014g6]]|

@@ -1,0 +1,5 @@
+= Entrega 5 =
+
+Se debe desarrollar una API REST (HTTP con requests y responses JSON), que permita interactuar con el contenido principal del sitio: listar, filtrar, postear nuevo contenido, ver información y contenidos de un usuario. Dicha API debe usar algún mecanismo para autenticación del cliente que consuma la API.
+
+* Nota: En la sección [[https://bitbucket.org/ucsedarseia/seia-catedra/wiki/MaterialExtra/|Material extra]] disponen de tutoriales sobre cómo llevarlo a cabo.

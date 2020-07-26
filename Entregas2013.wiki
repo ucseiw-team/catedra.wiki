@@ -1,0 +1,8 @@
+= Entregas 2013 =
+
+|=Enunciado|=Fecha de entrega|=Método de entrega|
+|[[Entregas2013/Entrega1]]|15/04|wiki del grupo en la url {{{/Entrega1}}}|
+|[[Entregas2013/Entrega2]]|29/04|repositorio del grupo y servidor de la materia/grupo|
+|[[Entregas2013/Entrega3]]|29/04|repositorio del grupo y wiki del grupo en la url {{{/Entrega3}}}|
+|[[Entregas2013/Entrega4]]|06/05|repositorio del grupo y servidor de la materia/grupo|
+|[[Entregas2013/Entrega5]]|20/05|repositorio del grupo y servidor de la materia/grupo|

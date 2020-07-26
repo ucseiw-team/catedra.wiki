@@ -1,0 +1,16 @@
+= Entregas 2015 (Rafaela) =
+
+|=Enunciado|=Fecha de entrega|=Método de entrega|
+|[[Entregas2015/Entrega1]]|13/04|Wiki del grupo en URL {{{/Entrega1}}}
+|[[Entregas2015/Entrega2]]|20/04|Wiki del grupo en URL {{{/Entrega2}}} y repo del grupo
+|[[Entregas2015/Entrega3]]|27/04|Wiki del grupo en URL {{{/Entrega3}}} y repo del grupo
+|[[Entregas2015/Entrega4]]|04/05|Wiki del grupo en URL {{{/Entrega4}}}, repo del grupo y servidor del grupo
+|[[Entregas2015/Entrega5]]|01/06|Wiki del grupo en URL {{{/Entrega5}}}, repo del grupo y servidor del grupo
+|[[Entregas2015/Entrega6]]|22/06|Wiki del grupo en URL {{{/Entrega6}}}, repo del grupo y servidor del grupo
+
+= Entregas 2015 (Sunchales) =
+
+|=Enunciado|=Fecha de entrega|=Método de entrega|
+|[[Entregas2015/Entrega1 - S]]|22/04|Wiki del grupo en URL {{{/Entrega1}}} y repo del grupo
+|[[Entregas2015/Entrega2 - S]]|06/05|Wiki del grupo en URL {{{/Entrega2}}}, repo del grupo y servidor del grupo
+|[[Entregas2015/Entrega3 - S]]|03/06|Repo y servidor del grupo

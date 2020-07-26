@@ -1,0 +1,6 @@
+= Entrega 2 =
+
+* Activar la aplicación admin de django en el proyecto del grupo.
+* Agregar al admin el modelo Juego de la aplicacion Pruebas hecha en clases.
+
+Para completar las dos actividades, guiarse con la documentación del sitio oficial de django.

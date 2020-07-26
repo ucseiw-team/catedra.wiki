@@ -1,0 +1,9 @@
+= Entregas 2018 =
+
+|=Enunciado|=Requerido para |=Fecha de entrega|=Método de entrega|
+|[[Entregas2018/Entrega1]]|Regularizar|13/08/2018|Wiki del grupo en URL {{{/Entrega1}}}|
+|[[Entregas2018/Entrega2]]|Regularizar|20/09/2018|Wiki del grupo en URL {{{/Entrega2}}} y repo del grupo|
+|[[Entregas2018/Entrega3]]|Regularizar|20/09/2018|Wiki del grupo en URL {{{/Entrega3}}} y repo del grupo|
+|[[Entregas2018/Entrega4]]|Regularizar|25/10/2018|Servidor del grupo y repo del grupo|
+|[[Entregas2018/Entrega5]]|Regularizar|05/11/2018|Servidor del grupo y repo del grupo|
+|[[Entregas2018/Entrega6]]|**Promocionar**|08/11/2018|Servidor del grupo y repo del grupo|

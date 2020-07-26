@@ -1,0 +1,9 @@
+= Entregas 2016 =
+
+|=Enunciado|=Fecha de entrega|=Método de entrega|
+|[[Entregas2016/Entrega1]]|4/4|Wiki del grupo en URL {{{/Entrega1}}}|
+|[[Entregas2016/Entrega2]]|11/4|Wiki del grupo en URL {{{/Entrega2}}} y repo del grupo|
+|[[Entregas2016/Entrega3]]|18/4|Wiki del grupo en URL {{{/Entrega3}}} y repo del grupo|
+|[[Entregas2016/Entrega4]]|2/5|Servidor del grupo y repo del grupo|
+|[[Entregas2016/Entrega5]]|20/6|Servidor del grupo y repo del grupo|
+|[[Entregas2016/Entrega6]] (promoción)|27/6|Servidor del grupo y repo del grupo|

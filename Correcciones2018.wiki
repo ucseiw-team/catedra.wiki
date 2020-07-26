@@ -1,0 +1,16 @@
+= Correcciones 2018 =
+
+|=Grupo|=Entrega 1|=Entrega 2|=Entrega 3|=Entrega 4|=Entrega 5|=Entrega 6|
+|[[https://bitbucket.org/ucsedarseia/seia-catedra/wiki/Correcciones2018/Grupo1|Grupo1]]|A    |A (O) | **NA** (O) | **NA** (O)|||
+|[[https://bitbucket.org/ucsedarseia/seia-catedra/wiki/Correcciones2018/Grupo2|Grupo2]]|A (O)|A (O) |**NA** (O)|**NA** (O)|||
+|[[https://bitbucket.org/ucsedarseia/seia-catedra/wiki/Correcciones2018/Grupo3|Grupo3]]|A (O)|**NA** (O)|A (O) |**NA** (O)|||
+|[[https://bitbucket.org/ucsedarseia/seia-catedra/wiki/Correcciones2018/Grupo4|Grupo4]]|A (O)|A (O) |A (O) |A (O)|||
+|[[https://bitbucket.org/ucsedarseia/seia-catedra/wiki/Correcciones2018/Grupo5|Grupo5]]|A (O)|**NA** (O)|A (O) |A (O)|||
+|[[https://bitbucket.org/ucsedarseia/seia-catedra/wiki/Correcciones2018/Grupo6|Grupo6]]|A (O)|A (O) |**NA** (O)|ABANDONA|||
+|[[https://bitbucket.org/ucsedarseia/seia-catedra/wiki/Correcciones2018/Grupo7|Grupo7]]|A (O)|A (O)|**NA** (O)|A (O)|||
+
+== Referencias ==
+
+* **(C)** Correcciones
+* **(P)** Preguntas
+* **(O)** Observaciones

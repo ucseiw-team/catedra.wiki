@@ -1,0 +1,159 @@
+= Correcciones Grupo 4 =
+
+== Resumen ==
+
+|=Entrega|=Fecha 1|=Resultado 1|=Fecha 2|=Resultado 2|
+|1|{{{13/08/2019}}}|No aprobado|{{{27/08/2019}}}|Aprobado|
+|2|{{{27/08/2019}}}|No aprobado|{{{10/09/2019}}}|Aprobado|
+|3|{{{10/09/2019}}}|No aprobado|{{{08/10/2019}}}|Aprobado|
+|4|{{{07/10/2019}}}|No aprobado|{{{29/10/2019}}}|Aprobado|
+|5|{{{29/10/2019}}}|Aprobado|{{{05/11/2019}}}||
+
+== Correcciones ==
+
+----
+
+=== **Entrega 1** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Integrantes y repositorio|Aprobado|Aprobado|
+|Justificación del Proyecto|No aprobado|Aprobado|
+|Análisis competitivo|No aprobado|Aprobado|
+|Identificación de usuarios - Clases de usuarios|No aprobado|Aprobado|
+|Identificación de usuarios - Perfiles de usuarios|No aprobado|Aprobado|
+|Escenarios de uso|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* La funcionalidad abarcada con todas las clases de usuarios planteadas puede ser demasiado para cumplir con las exigencias y plazos que se plantean desde la cátedra. Ir evaluando la posibilidad de priorizar y dar respuesta a un grupo de ellos únicamente.
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 2** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Página sin login|Aprobado|-|
+|Página con login y redirección|Aprobado|-|
+|Registración|Aprobado|-|
+|Administración de usuarios|Aprobado|-|
+|Diagrama de flujo de páginas|Aprobado|-|
+|Diagrama de flujo de estados|Aprobado|-|
+|**Estado Final**|**Aprobado**|-|
+
+Correcciones a realizar:
+
+* Faltarían indicaciones en algunas flechas del flujo de estados, como la de que va de Bloqueado a Activo, o de Advertencia 2 a Activo.
+
+Observaciones:
+
+* El admin no puede bloquear a mano a un usuario en particular? sí o sí tiene que acumular denuncias?
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 3** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Modelo de datos|Aprobado|Aprobado|
+|Diagrama de flujo de páginas|Aprobado|Aprobado|
+|Diagrama de flujo de estados|No Aprobado|Aprobado|
+|Gestión de contenido|No Aprobado (y no corregido, sitio no funcionando)|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* Luego de crear un restaurante, la vista a la que mas sentido tendría redirigir es al detalle del restaurante recién creado. No a la home y que tenga que navegar de vuelta hasta el restaurante. Y no se entiende muy bien qué sería la acción "Usuario sin estar logueado".
+
+Observaciones:
+
+* El diagrama de estados de menú es mínimo, no contempla moderación, borradores ni forma de volver de un estado (por equivocación del usuario puede ser requerido), seguramente necesiten ampliarlo.
+* La administración está quedando **muy** bien.
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 4** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Clientes: visualizar los restaurantes de la zona, el menú, las sugerencias y realizar pedidos o reservas.|No aprobado|Aprobado|
+|Empleados (atención al cliente, cocineros, mozos): visualizar cantidad de mesas disponibles y ocupadas, los pedidos hechos y realizar nuevos pedidos.|No aprobado|Aprobado|
+|Administrador (encargado): cargar el menú, fotos de los productos, precios, sugerencias y métodos de pagos.|Aprobado|Aprobado|
+|Los comentarios o reseñas podrán ser denunciados por el resto de la comunidad.|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* Es un tanto complejo lo de cargar pedido, no me imagino al mozo pudiendo usarlo desde un celular en la mesa.
+* Lo de cambiar el restaurante seleccionado en la administración de restaurantes no es tan buena idea, es bastante engorroso ir cambiando entre restaurantes activos si tenés que administrar varios juntos. Mejor sería algo similar a lo que hacen el resto de los sitios: una página principal o url por restaurante, donde los links de cada sección te llevan a esas secciones pero para ese restaurante en particular, y siempre viendo el restaurante con el que se está trabajando arriba en un banner. Al estilo página de facebook.
+* "Estado" no es el mejor nombre para el campo que dice si los items del menú están activos o no, es un poco ambiguo, el usuario no necesariamente va a saber "estado" de qué es. Mejor algo como "Activo".
+* Qué sería la "descripción" de un horario? Hace falta que sea obligatorio?
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 5** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Posibilidad de leer datos|Aprobado||
+|Posibilidad de filtrar datos|Aprobado||
+|Posibilidad de postear datos|Aprobado||
+|Autenticación|Aprobado||
+|**Estado Final**|**Aprobado**||
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 6** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+||||
+||||
+||||
+|**Estado Final**|||
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----

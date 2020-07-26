@@ -1,0 +1,6 @@
+= Entrega 7 =
+
+== Foros y gestión de contenidos funcionando ==
+
+ * El sitio debe permitir crear y navegar contenido, comentarlo, y soportar el flujo definido.
+ * El sitio debe permitir la interacción de los usuarios en foros de discusión, con medios de moderación, búsqueda y navegación.

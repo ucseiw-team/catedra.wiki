@@ -1,0 +1,157 @@
+= Correcciones Grupo 5 =
+
+== Resumen ==
+
+|=Entrega|=Fecha 1|=Resultado 1|=Fecha 2|=Resultado 2|=Extensión extraordinaria|=Super extensión|
+|1|{{{13/08/2019}}}|No aprobado|{{{27/08/2019}}}|Aprobado|-|-|
+|2|{{{27/08/2019}}}|No aprobado|{{{10/09/2019}}}|Aprobado|-|-|
+|3|{{{10/09/2019}}}|No aprobado|{{{08/10/2019}}}|Aprobado|-|-|
+|4|{{{07/10/2019}}}|No aprobado|{{{29/10/2019}}}|No aprobado|No aprobado|Aprobado|
+|5|{{{29/10/2019}}}|No aprobado|{{{05/11/2019}}}|Aprobado|-|-|
+
+== Correcciones ==
+
+----
+
+=== **Entrega 1** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Integrantes y repositorio|Aprobado|Aprobado|
+|Justificación del Proyecto|No aprobado|Aprobado|
+|Análisis competitivo|No aprobado|Aprobado|
+|Identificación de usuarios - Clases de usuarios|No aprobado|Aprobado|
+|Identificación de usuarios - Perfiles de usuarios|No aprobado|Aprobado|
+|Escenarios de uso|Aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee.
+
+Observaciones:
+
+* Ajustar el formato general de la entrega, debería estar mas prolijo para leer.
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 2** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Página sin login|Aprobado|Aprobado|
+|Página con login y redirección|Aprobado|Aprobado|
+|Registración|Aprobado|Aprobado|
+|Administración de usuarios|Aprobado|Aprobado|
+|Diagrama de flujo de páginas|Aprobado|Aprobado|
+|Diagrama de flujo de estados|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* Alguna razón por la cual especificaron la setting de `ALLOWED_HOSTS` siendo que están con `DEBUG=True`? Esto se suele usar cuando el proyecto no está en DEBUG (se la deja con el valor por default, que es una lista vacía, para permitir cualquier host).
+
+----
+
+=== **Entrega 3** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Modelo de datos|No Aprobado|Aprobado|
+|Diagrama de flujo de páginas|Aprobado|Aprobado|
+|Diagrama de flujo de estados|No Aprobado|Aprobado|
+|Gestión de contenido|No Aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* Antes tenían info de votos, que estaba mal guardada, pero ahora directamente no tienen nada donde se guarden las votaciones de funciones. No hay drama porque no era necesario para la entrega 3, pero cuando tengan eso avisen, así podemos validar con tiempo si lo pensaron bien para la entrega 4.
+* El diagrama de estados es mínimo, no contempla moderación, borradores ni forma de volver de un estado (por equivocación del usuario puede ser requerido), seguramente necesiten ampliarlo.
+* No queda claro si tiene sentido tener el estado de función vacía. Cambia la columna estado en la db? Porque ni siquiera están teniendo una columna estado que actualizar, como para registrar ese cambio de estado.
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 4** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|=Extensión extraordinaria|=Super extensión|
+|Poder darse de alta como usuario cine y cargar todos los datos del mismo, así como actualizar la cartelera con todos los datos de la película y los próximos estrenos, indicando propiedadees como horario o si es subtitulada o no.|No aprobado|No aprobado|No aprobado|Aprobado|
+|Crear un nuevo usuario final y poder comentar y valorar las carteleras de los distintos cines.|No aprobado|Aprobado|No aprobado|Aprobado|
+|Poder denunciar usuarios y/o comentarios.|No aprobado|No aprobado|No aprobado|Aprobado|
+|Poder puntuar nuevas funciones.|No aprobado|No aprobado|Aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**No aprobado**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* En los comentarios de las funciones, las respuestas no se ven por default. Solo se ven si uno hace click en responder a un comentario en particular.
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 5** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Posibilidad de leer datos|No aprobado|Aprobado|
+|Posibilidad de filtrar datos|No aprobado|Aprobado|
+|Posibilidad de postear datos|No aprobado|Aprobado|
+|Autenticación|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 6** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+||||
+||||
+||||
+|**Estado Final**|||
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----

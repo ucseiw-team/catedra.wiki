@@ -1,0 +1,7 @@
+= Entrega 5 =
+
+== Navegación y búsqueda ==
+
+ * El sitio debe ya tener organizadas las secciones y formas de navegación de contenido elegidas funcionando.
+ * El sitio debe permitir búsqueda de texto completo sobre el contenido del sitio.
+ * El sitio debe estar correctamente configurado para ser accedido por buscadores externos (google).

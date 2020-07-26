@@ -1,0 +1,158 @@
+= Correcciones Grupo 2 =
+
+== Resumen ==
+
+|=Entrega|=Fecha 1|=Resultado 1|=Fecha 2|=Resultado 2|
+|1|{{{13/08/2019}}}|No aprobado|{{{27/08/2019}}}|Aprobado|
+|2|{{{27/08/2019}}}|No aprobado|{{{10/09/2019}}}|Aprobado|
+|3|{{{10/09/2019}}}|No aprobado|{{{08/10/2019}}}|Aprobado|
+|4|{{{07/10/2019}}}|No aprobado|{{{29/10/2019}}}|Aprobado|
+|5|{{{29/10/2019}}}|No aprobado|{{{05/11/2019}}}|Aprobado|
+|6|{{{05/11/2019}}}|Aprobado|-|-|
+
+== Correcciones ==
+
+----
+
+=== **Entrega 1** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Integrantes y repositorio|Aprobado|Aprobado|
+|Justificación del Proyecto|Aprobado|Aprobado|
+|Análisis competitivo|No aprobado|Aprobado|
+|Identificación de usuarios - Clases de usuarios|Aprobado|Aprobado|
+|Identificación de usuarios - Perfiles de usuarios|Aprobado|Aprobado|
+|Escenarios de uso|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 2** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Página sin login|Aprobado|Aprobado|
+|Página con login y redirección|Aprobado|Aprobado|
+|Registración|No Aprobado|Aprobado|
+|Administración de usuarios|Aprobado|Aprobado|
+|Diagrama de flujo de páginas|Aprobado|Aprobado|
+|Diagrama de flujo de estados|Aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 3** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Modelo de datos|No aprobado|Aprobado|
+|Diagrama de flujo de páginas|No aprobado|Aprobado|
+|Diagrama de flujo de estados|No aprobado|Aprobado|
+|Gestión de contenido|No Aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 4** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Poder dar de alta la página de un profesional, cargando descripción y agenda|No aprobado|Aprobado|
+|Usuarios finales deberían poder concretar un turno con un profesional, subir fotos del trabajo, comentar y votar fotos/comentarios de otros usuarios.|No aprobado|Aprobado|
+|Los profesionales deberían poder crear sorteos y el resto de usuarios participar de ellos.|No aprobado|Aprobado|
+|Los usuarios y profesionales deberán poder ser denunciados por el resto de la comunidad.|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* Sería útil info del solicitante y del servicio en los calendarios.
+* No está bueno ese form solo-lectura en la parte de pedir un turno.
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 5** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Posibilidad de leer datos|Aprobado|Aprobado|
+|Posibilidad de filtrar datos|Aprobado|Aprobado|
+|Posibilidad de postear datos|No aprobado|Aprobado|
+|Autenticación|Aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* Deployar la api al servidor.
+* Cambiar la api para que los posts se puedan hacer con data en json.
+
+Observaciones:
+
+* Lo ideal es definir todas las urls usando los routers, para que la UI web de django-rest-framework te muestre la lista de endpoints, etc.
+* Fue bastaaaante molesto tener que adivinar qué urls de la api usar y cómo, con qué parámetros, etc. Pero logré ver fechas y demás :)
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 6** ===
+
+|=Puntos evaluados|=Resultado 1|
+|Búsqueda de texto dentro del sitio|Aprobado|
+|Configuración para motores externos|Aprobado|
+|**Estado Final**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----

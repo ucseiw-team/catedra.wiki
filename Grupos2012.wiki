@@ -1,0 +1,29 @@
+= Grupos 2012 =
+
+== Grupo 1 ==
+
+ * Integrantes:
+ ** Gentile
+ ** Bertola
+ ** Ferrari
+ * Proyecto: Web del Centro de Estudiantes de UCSE DAR.
+ * Repositorio: https://bitbucket.org/ucsedar/seia2012g1
+
+== Grupo 2 ==
+
+ * Integrantes:
+ ** Sprenger
+ ** Esposito
+ ** Redolfi
+ ** Solari
+ * Proyecto: Web para gamers de Rafaela.
+ * Repositorio: https://bitbucket.org/ucsedar/seia2012g2
+
+== Grupo 3 ==
+
+ * Integrantes:
+ ** Ferrero
+ ** Rainero
+ ** Michelini
+ * Proyecto: Web para docentes de Rafaela.
+ * Repositorio: https://bitbucket.org/ucsedar/seia2012g3

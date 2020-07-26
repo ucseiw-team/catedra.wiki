@@ -1,0 +1,80 @@
+= Clases y Temas 2013 =
+
+== Clases ==
+
+|=Clase|=Fecha|
+|01|25/03|
+|02|08/04|
+|03|15/04|
+|04|22/04|
+|05|29/04|
+|06|06/05|
+|07|20/05|
+|08|27/05|
+|09|03/06|
+|10|10/06|
+|11|17/06|
+|12|24/06|
+|13|01/07|
+
+== Temas ==
+
+|=Tema|=Teoría o Práctica|=Planeado para clase (a)|=Dado en clase (b)|=Material extra de lo dado en clases|
+|Introducción a la asignatura, por qué estamos en esta clase|T|1|1||
+|Presentación del entorno de trabajo, recursos disponibles|T|1|1|wiki|
+|Justificación de uso de bases de datos relacionales|T|1|||
+|Arquitectura web, protocolo HTTP (sin estado), manejo de estados (sesión en servidor, urls/cookies)|T|1|1|libro(c2)|
+|Entorno GNU/Linux|P|1|1|wiki, investigar|
+|Uso de consola de linux|P|1|1|wiki, investigar|
+|Base de datos PostgreSQL|P|1||investigar|
+|Introducción a Django|P||1|investigar|
+|Justificación del proyecto|T|2|2|libro(c3)|
+|Análisis competitivo (alternativas online/offline)|T|2|2|libro(c3)|
+|Clases de usuarios|T|2|2|libro(c3)|
+|Escenarios de uso|T|2|2|libro(c3)|
+|Registro del nombre del proyecto|T|2|2||
+|Derechos de copia del software|T|2|2|libro(c3)|
+|Consultas más avanzadas con el ORM de Django|P||2|wiki, investigar|
+|Nociones básicas de tecnologías de front-end: HTML, CSS y Javascript|P||2|wiki, investigar|
+|Contenido estático|P||2|wiki, investigar|
+|jQuery básico|P||2|wiki, investigar|
+|Unicode y encodings|P||2|wiki, investigar|
+|Estructura del software|T|3|3|libro(c4)|
+|Modelo de datos|T|3|3|materias anteriores|
+|Interacción con la base de datos|T|3|2|wiki, investigar|
+|Registración y gestión de usuarios|T|3|3|libro(c5)|
+|Fat vs Skinny (modelo de datos de usuario)|T|3|3|libro(c5)|
+|Formas normales, desformalización|T|3|3|libro(c5)|
+|Aceptación de usuarios|T|3|3|libro(c5)|
+|Flujo de páginas y flujos de estado|T|3|3|libro(c5)|
+|SQL/ORM de django|P|3|2|wiki, materias anteriores, investigar|
+|Modelo de datos|P|3|2|materias anteriores|
+|Scripts web (creación del proyecto django, app, modelo y vista)|P|3|2|wiki, investigar|
+|Gestión de contenidos|T|4|4|libro(c6)|
+|Modularidad del software|T|4|4|libro(c7)|
+|Conceptos más avanzados del sistema de templates de django|P|4|4|investigar|
+|Ajax|T+P|4|4|investigar|
+|Cómo deployar código al servidor|P|4|4||
+|Foros de discusión|T|5|5|libro(c8)|
+|Usuarios móviles|T|5|5|libro(c9)|
+|Escalabilidad|T|5|5|libro(c11)|
+|Búsqueda y urls amigables|T|6|6|libro(c12)|
+|Discusión: Registración y gestión de usuarios|P|6|6||
+|Discusión: Modelo de datos de usuarios y roles|P|6|6||
+|Discusión: Modularidad de software|P|6|6||
+|Discusión: Gestión de contenidos|P|6|6||
+|Discusión: foros|P|6|6||
+|TDD / Integración Continua (tema extra, no se evalúa)|T+P||7||
+|Revisión de trabajos|P|7|7||
+|Clase de consulta para el parcial|T+P|8|8||
+|Revisión de trabajos|P|8|8||
+|Exámen Parcial|T+P|9|9||
+|Exámen Recuperatorio|T+P|10|10||
+|Revisión de trabajos|P|10|10||
+|Revisión de trabajos|P|11|11||
+|Entrega final de trabajos|P|12|||
+|Exposición de trabajos|T+P|13|||
+
+(a) En blanco signigica tema no planeado, extra.
+
+(b) En blanco significa no dado en clases.

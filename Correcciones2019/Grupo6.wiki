@@ -1,0 +1,155 @@
+= Correcciones Grupo 6 =
+
+== Resumen ==
+
+|=Entrega|=Fecha 1|=Resultado 1|=Fecha 2|=Resultado 2|
+|1|{{{13/08/2019}}}|Aprobado|{{{27/08/2019}}}|-|
+|2|{{{27/08/2019}}}|Aprobado|{{{10/09/2019}}}|-|
+|3|{{{10/09/2019}}}|No aprobado|{{{08/10/2019}}}|Aprobado|
+|4|{{{07/10/2019}}}|Aprobado|{{{29/10/2019}}}|-|
+|5|{{{29/10/2019}}}|No aprobado|{{{05/11/2019}}}|Aprobado|
+
+== Correcciones ==
+
+----
+
+=== **Entrega 1** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Integrantes y repositorio|Aprobado|-|
+|Justificación del Proyecto|Aprobado|-|
+|Análisis competitivo|Aprobado|-|
+|Identificación de usuarios - Clases de usuarios|Aprobado|-|
+|Identificación de usuarios - Perfiles de usuarios|Aprobado|-|
+|Escenarios de uso|Aprobado|-|
+|**Estado Final**|**Aprobado**|-|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* Revisar errores de redacción, como por ejemplo: "A si como también".
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 2** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Página sin login|Aprobado|-|
+|Página con login y redirección|Aprobado|-|
+|Registración|Aprobado|-|
+|Administración de usuarios|Aprobado|-|
+|Diagrama de flujo de páginas|Aprobado|-|
+|Diagrama de flujo de estados|Aprobado|-|
+|**Estado Final**|**Aprobado**|-|
+
+Correcciones a realizar:
+
+* No posee.
+
+Observaciones:
+
+* No posee.
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 3** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Modelo de datos|No aprobado|Aprobado|
+|Diagrama de flujo de páginas|Aprobado|Aprobado|
+|Diagrama de flujo de estados|Aprobado|Aprobado|
+|Gestión de contenido|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 4** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Poder dar de alta una nueva clase, siguiendo el workflow de aprobación definido|Aprobado||
+|Como creador o responsable de una clase, poder administrar los usuarios o alumnos, así como las entregas y noticias o comunicados|Aprobado||
+|Los usuarios de una clase deberán poder debatir dentro de una noticia o post generado dentro de una clase, votando los comentarios de otros usuarios|Aprobado||
+|Los comentarios deberán poder denunciarse|Aprobado||
+|**Estado Final**|**Aprobado**||
+
+Correcciones a realizar:
+
+* Al intentar agregar nuevos usuarios a una clase se redirecciona a la home.
+
+Observaciones:
+
+* La caja de texto para ingresar comentarios está muy restringida.
+* Los mensajes de validaciones se muestran en inglés.
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 5** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Posibilidad de leer datos|Aprobado|Aprobado|
+|Posibilidad de filtrar datos|No aprobado|Aprobado|
+|Posibilidad de postear datos|Aprobado|Aprobado|
+|Autenticación|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 6** ===
+
+|=Puntos evaluados|=Resultado 1|
+|Búsqueda de texto dentro del sitio||
+|Configuración para motores externos||
+|**Estado Final**||
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----

@@ -1,0 +1,22 @@
+= Ingeniería Web - UCSE DAR =
+
+ * **Grupo de discusión** (para consultas, debates, etc.): https://groups.google.com/group/ucse-seia
+ * **Libro: http://philip.greenspun.com/seia/ **
+ * Material extra: [[MaterialExtra]]
+
+== Curso 2019 ==
+
+ * Clases y temas: [[Clases2019]]
+ * Entregas: [[Entregas2019]]
+ * Grupos y correcciones del 2019: [[Grupos2019]]
+ * Repo del ejemplo de Django del 2019: [[https://github.com/fisadev/ejemplo-django-seia-2019|ejemplo-django-seia-2019]]
+
+== Cursos anteriores ==
+
+> **[[Curso2018|2018]]**\\
+> **[[Curso2017|2017]]**\\
+> **[[Curso2016|2016]]**\\
+> **[[Curso2015|2015]]**\\
+> **[[Curso2014|2014]]**\\
+> **[[Curso2013|2013]]**\\
+> **[[Curso2012|2012]]**

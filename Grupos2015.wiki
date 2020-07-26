@@ -1,0 +1,12 @@
+== Grupos de trabajo ==
+
+|=Nro||=Integrantes|=Tecnología|=Descripción|=Repositorio|Web|
+|1|**R**|Ayala Adelmar\\Sandoval Paola|**.NET**|Comunidad de lectores y autores amateur|[[https://bitbucket.org/Adelmar92/ingweb-ayala-sandoval|Bitbucket G1]]|http://escritoreslatinos.apphb.com/|
+|2|**R**|Gariboldi Francisco\\Zurbriggen Federico\\Pérez Gonzalo|**.NET**|Comunidad destinada a viajeros|[[https://bitbucket.org/ingenieria_web_2015/repo_ingenieria_2015|Bitbucket G2]]|http://experienciaturistica.apphb.com/|
+|3|**R**|Federico Henzenn\\Bruno Denardi|**Django**|Comunidad de review de videojuegos|[[https://github.com/fedehenzenn/iwsefe|Github G3]]|http://slayerreview.herokuapp.com/home/|
+|4|**R**|David Luna\\Federico Faraudello|**Django**|Comunidad de ayuda para reparación y mantenimiento de vehículos|[[https://github.com/Davidluna19/iw2015-luna-faraudello|Github G4]]|http://fororeparacion.herokuapp.com/|
+|5|**R**|Augusto Ferrari\\Nicolás Valsagna\\Rodrigo Velázquez|**Django**|Comunidad para reviews de **Locales de asistencia nocturna**|[[https://bitbucket.org/elmago_33/repo_nuevo|Bitbucket G5]]|http://nightadvisor.herokuapp.com/|
+|6|**S**|Lucas Bertolini\\Natalí Vargas\\Schaberger Mariano|**Django**|Gestor de contenido (CMS)\\Pequeña red social limitada a un espacio (ONG, PyME, etc).|[[https://bitbucket.org/lucasb_256/ingweb-bertolini-vargas|Bitbucket G6]]|https://seia-jayus.herokuapp.com/|
+|7|**S**|Rodriguez Marianela\\Mayer Osvaldo|||||
+|8|**S**|Fraire Gisela\\Zabala Diego\\Schmidt Natalia|**.NET**|Portal de servicios profesionales y oficios para la región|[[https://bitbucket.org/diegogisenati/seia|Bitbucket G8]]|http://serviciosprofesionales.apphb.com/|
+|9|**S**|Pablo Scandalo\\Gonzalo Onisimchuk|**Django**|comunidad web de carácter **Vidriera Virtual**|[[https://bitbucket.org/pscandalo/escaparate/|Bitbucket G9]]|http://escaparate.herokuapp.com/|

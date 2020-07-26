@@ -1,0 +1,49 @@
+= Links de material extra =
+
+ * Tutorial de uso de git: https://try.github.io/levels/1/challenges/1
+ * Tutorial de terminal de linux: http://goo.gl/w6uMN
+ * Tutorial para generar clave ssh y evitar ingresar la contraseña en cada commit/pull/push: [[https://help.github.com/articles/generating-ssh-keys]]
+ * Buenos editores para python:
+ ** [[https://www.sublimetext.com|Sublime Text 2]] simple, muy lindo, rápido
+ ** [[https://atom.io/|Atom]] parecido a Sublime pero libre y gratuito, aunque más pesado
+ ** [[https://www.jetbrains.com/pycharm/|PyCharm]] muy completo, estilo visual studio
+ ** Para los que quieran un editor por consola muy raro pero groso: [[https://neovim.io/|NeoVim]] (pueden usar [[http://nvim.fisadev.com/|esta config]] que agrega todo lo necesario para python)
+ *** Tutorial interactivo de vim: [[http://www.openvim.com/tutorial.html]]
+ *** Tutorial más interactivo de vim (es un juego): [[http://vim-adventures.com/]]
+ * Tutorial, documentación y descarga de Django: http://djangoproject.com/
+ ** Un muy buen tutorial para principiantes que cubre muchas cosas de Django: http://tutorial.djangogirls.org/en/
+ ** Tutorial proyecto Django desde 0: http://www.marinamele.com/taskbuster-django-tutorial
+ ** **NUEVO** Tutorial de aplicación web en Django desde 0: https://www.youtube.com/playlist?list=PL-osiE80TeTtoQCKZ03TU5fNfx2UY6U4p
+ * Intruducción hecha en clases (guión para el ejemplo): https://github.com/fisadev/talks/blob/master/intro-django/guion-ejemplo-intro-django.rst
+ ** Para instalar django en linux, recomendado usar pip.
+ ### Instalar pip: {{{sudo apt-get install python3-pip}}}
+ ### Instalar django con: {{{sudo pip3 install django}}}
+ ** Para instalar django en windows: seguir la documentación de la [[https://docs.djangoproject.com/en/1.4/intro/install/|web oficial]]
+ * Modelo de datos: Script Python para generar un gráfico del modelo de datos a partir de los modelos en Django:
+ ** URL: https://code.djangoproject.com/wiki/DjangoGraphviz
+ * Tutoriales básicos de HTML, CSS, Javascript, AJAX y jQuery:
+ ** HTML y CSS, muy bueno: http://learn.shayhowe.com/html-css/
+ ** HTML: http://www.htmlya.com.ar/
+ ** CSS: http://www.cssya.com.ar/
+ ** Javascript: http://www.javascriptya.com.ar/
+ ** AJAX: http://www.ajaxya.com.ar/
+ ** jQuery:
+ ### http://www.javascriptya.com.ar/jquery/
+ ### http://www.maestrosdelweb.com/editorial/javascript-facil-y-rapido-con-jquery/
+ ** AJAX con jQuery: http://www.anieto2k.com/2009/08/18/5-formas-de-usar-ajax-con-jquery/
+* Boostrap (librería javascript/css):
+ ** http://getbootstrap.com/
+* CSRF en Django
+ ** https://docs.djangoproject.com/en/dev/ref/contrib/csrf/
+* Introducción a ASP.NET MVC: http://msdn.microsoft.com/es-es/library/dd381412(v=vs.98).aspx
+* Enlace al administrador de paquetes de NuGet: http://www.nuget.org/packages/EntityFramework/
+* Mini tutorial WEB API NET: https://docs.microsoft.com/es-es/aspnet/web-api/overview/getting-started-with-aspnet-web-api/tutorial-your-first-web-api
+* Seguridad en WEB API: https://enmilocalfunciona.io/construyendo-una-web-api-rest-segura-con-json-web-token-en-net-parte-ii/
+* Instrucciones para poner en producción django en Heroku: https://github.com/fisadev/docs/blob/master/django_heroku.rst
+* Instrucciones para utilizar Haystack con Django, incluyendo deploy a Heroku: https://github.com/fisadev/docs/blob/master/django_haystack.rst
+* Que es HTTP y que diferencias hay entre HTTP1.x y HTTP2:
+  ** Fuente original https://twitter.com/kosamari/status/859958929484337152
+  ** Imágenes [[https://bitbucket.org/repo/Xqd6M/images/3840664775-http.jpg|HTTP]] / [[https://bitbucket.org/repo/Xqd6M/images/3650142328-http1.jpg|HTTP1]] / [[https://bitbucket.org/repo/Xqd6M/images/882007885-http2.jpg|HTTP2]]
+* Tutorial de Django Rest Framework, para realizar APIs Rest en Django: https://www.django-rest-framework.org/tutorial/quickstart/
+* Tutorial para realizar autenticación con tokens en APIs de Django Rest Framework: https://simpleisbetterthancomplex.com/tutorial/2018/11/22/how-to-implement-token-authentication-using-django-rest-framework.html
+* Tutorial para utilizar un motor de búsqueda de texto completo en Django corriendo en Heroku: https://github.com/fisadev/docs/blob/master/django_haystack.rst

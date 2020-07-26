@@ -1,0 +1,6 @@
+= Entrega 4 =
+
+== Login y registro de usuarios funcionando en el sitio ==
+
+* Tenemos que ser capaces de entrar a la home del sitio, registrarnos como usuario nuevo, y luego loguearnos y desloguearnos del mismo.
+* Se puede usar (y se recomienda) el modulo auth de django, que igualmente requiere hacer y agregar cosas.

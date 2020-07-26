@@ -1,0 +1,19 @@
+= Entrega 2 =
+
+* Hacer deploy del proyecto en el servidor de la materia (o servidor propio para los grupos que así lo prefieran). El proyecto debe disponer de la siguiente funcionalidad:
+** Una página de inicio que no requiera login.
+** Una página secundaria que requiera login y funcione correctamente.
+** Capacidad para que usuarios nuevos se registren en el sitio, y así luego puedan entrar a la página secundaria.
+** Administración de usuarios que permita a un usuario administrador crear, modificar, eliminar y listar usuarios.
+
+Para quienes utilicen el servidor de la materia, la estructura dentro del mismo debe ser la siguiente:
+
+{{{
+/home/seia2012g[NUMERO_GRUPO]/sitio -> raíz del repo (hecho con hg clone ...url... sitio)
+/home/seia2012g[NUMERO_GRUPO]/sitio/comunidad -> proyecto django
+/home/seia2012g[NUMERO_GRUPO]/venv_comunidad -> virtualenv
+}}}
+
+Información útil:
+
+* Quienes utilicen django como framework para el desarrollo de la aplicación, pueden aprovechar el admin para la administración de usuarios, y la aplicación auth para resolver la autenticación. La documentación oficial y el tutorial oficial ofrecen información respecto a su uso.

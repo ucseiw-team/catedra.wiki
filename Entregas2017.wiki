@@ -1,0 +1,26 @@
+= Entregas 2017 =
+
+== Descripción general =
+
+* Definiciones
+* Contenidos
+* Comentarios
+* Moderación (front+back)
+* Búsqueda
+* Extras
+** Respuesta a comentarios
+** Respuesta a comentarios multinivel
+** Votación (funcionalidad completa)
+** Reportes y funcionalidad completa sobre Contenidos o Moderación
+** Editores de contenido completos (formato e imágenes)
+* Promoción
+
+== Detalle ==
+
+|=Enunciado|=Requerido para |=Fecha de entrega|=Método de entrega|
+|[[Entregas2017/Entrega1]]|Regularizar|03/04|Wiki del grupo en URL {{{/Entrega1}}}|
+|[[Entregas2017/Entrega2]]|Regularizar|10/04|Wiki del grupo en URL {{{/Entrega2}}} y repo del grupo|
+|[[Entregas2017/Entrega3]]|Regularizar|24/04|Wiki del grupo en URL {{{/Entrega3}}} y repo del grupo|
+|[[Entregas2017/Entrega4]]|Regularizar|15/05|Servidor del grupo y repo del grupo|
+|[[Entregas2017/Entrega5]]|Regularizar|22/05|Servidor del grupo y repo del grupo|
+|[[Entregas2017/Entrega6]]|**Promocionar**|19/06|Servidor del grupo y repo del grupo|

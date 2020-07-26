@@ -1,0 +1,8 @@
+== Grupos de trabajo ==
+
+|=Nro|=Integrantes|=Tecnología|=Descripción|=Repositorio|
+|1|Mariano Ferrero\\Diego Bersano\\Lucas Rodriguez|ASP.NET MVC|Calificación de empresas de Servicios|[[https://bitbucket.org/ucsedar/seia2013g1|seia2013g1]]|
+|2|Minetti Ariel\\Roldán Francisco\\Pérez Josué\\Trabachin Gastón|Django|Círculo de Músicos de Rafaela|[[https://bitbucket.org/ucsedar/seia2013g2|seia2013g2]]|
+|3|Luisina Sambuelli\\Fernando Giovannini\\Matias Natella\\Ignacio Gomez|Django|Comunidad de Médicos Pediatras de Rafaela|[[https://bitbucket.org/ucsedar/seia2013g3|seia2013g3]]|
+|4|Ezequiel Kuschnir\\Rodrigo Fessia\\Marcos Frund\\Gisel DeMartin|Django|Organizacion Interna del Centro Comercial\\ e Industrial de Rafaela y Región|[[https://bitbucket.org/ucsedar/seia2013g4|seia2013g4]]|
+|5|Pablo Ibarra\\Estefano Veronesse\\Maximiliano Allamandri|Django|Informes sobre eventos recreativos\\ en la provincia de Santa Fe|[[https://bitbucket.org/ucsedar/seia2013g5|seia2013g5]]|

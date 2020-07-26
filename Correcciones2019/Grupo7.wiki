@@ -1,0 +1,157 @@
+= Correcciones Grupo 7 =
+
+== Resumen ==
+
+|=Entrega|=Fecha 1|=Resultado 1|=Fecha 2|=Resultado 2|=Extensión extraordinaria|=Super extensión|
+|1|{{{13/08/2019}}}|No aprobado|{{{27/08/2019}}}|Aprobado|-|-|
+|2|{{{27/08/2019}}}|No aprobado|{{{10/09/2019}}}|Aprobado|-|-|
+|3|{{{10/09/2019}}}|No aprobado|{{{08/10/2019}}}|No aprobado|Aprobado|-|
+|4|{{{07/10/2019}}}|No aprobado|{{{29/10/2019}}}|No aprobado|No aprobado|No aprobado|
+|5|{{{29/10/2019}}}|No aprobado|{{{05/11/2019}}}|No aprobado (no entregado)|Aprobado|-|
+
+== Correcciones ==
+
+----
+
+=== **Entrega 1** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Integrantes y repositorio|Aprobado|Aprobado|
+|Justificación del Proyecto|No aprobado|Aprobado|
+|Análisis competitivo|Aprobado|Aprobado|
+|Identificación de usuarios - Clases de usuarios|Aprobado|Aprobado|
+|Identificación de usuarios - Perfiles de usuarios|Aprobado|Aprobado|
+|Escenarios de uso|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* Una clase de usuario quedó incluida dentro de otra.
+
+Preguntas de la cátedra:
+
+* Están seguros de que el moderador va a tener que aprobar/desaprobar cada publicación? Por qué?
+
+----
+
+=== **Entrega 2** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Página sin login|Aprobado|Aprobado|
+|Página con login y redirección|Aprobado|Aprobado|
+|Registración|No aprobado|Aprobado|
+|Administración de usuarios|Aprobado|Aprobado|
+|Diagrama de flujo de páginas|Aprobado|Aprobado|
+|Diagrama de flujo de estados|Aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 3** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|=Extension extraordinaria|
+|Modelo de datos|No Aprobado|No Aprobado|Aprobado|
+|Diagrama de flujo de páginas|No aprobado|Aprobado|Aprobado|
+|Diagrama de flujo de estados|Aprobado|Aprobado|Aprobado|
+|Gestión de contenido|No Aprobado|Aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* Probablemente necesiten estados extras en la parte de Trabajos, para permitir denunciar y banear contenido malicioso.
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 4** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|=Extensión extraordinaria|
+|Darse de alta como usuario proveedor de un servicio indicando todos los datos necesarios para que el resto de la comunidad sepa el servicio que ofrece.|No Aprobado|No aprobado|No aprobado|No aprobado|Aprobado|
+|Darse de alta como empresa, indicando el menú con el que cuenta.|No Aprobado|No aprobado|Aprobado|Aprobado|
+|Como usuario final, la aplicación debe permitir realizar un pedido y puntuar al delivery.|No aprobado|No aprobado|No aprobado|No aprobado|
+|Los usuarios y empresas deberán poder denunciarse.|No aprobado|No aprobado|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**No aprobado**|**No aprobado**|
+
+Correcciones a realizar:
+
+* Cuando el restaurante denuncia al usuario, la denuncia se muestra como para el restaurante, no para el usuario.
+* No hay forma de asignar y puntuar a los deliveries.
+* No hay forma de puntuar a los pedidos una vez realizados.
+
+Observaciones:
+
+* Es una muy mala idea lo de tener botones para "refrescar" las listas de cosas. Cuando el usuario ingresa a una página, la data que debería ver es la actual, porque acaba de abrir la página. No data vieja y un botón de "actualizar" para ver la actual. Se que es un fix rápido para el problema que tenían de fondo, de cómo estaba hecho el código. Pero el problema de fondo debería haber sido resuelto, no un hack arriba que le tira el problema al usuario :)
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 5** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Posibilidad de leer datos|No aprobado|Aprobado|
+|Posibilidad de filtrar datos|No aprobado|Aprobado|
+|Posibilidad de postear datos|No aprobado|Aprobado|
+|Autenticación|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 6** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+||||
+||||
+||||
+|**Estado Final**|||
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----

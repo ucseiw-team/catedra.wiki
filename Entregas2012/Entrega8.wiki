@@ -1,0 +1,6 @@
+= Entrega 8 =
+
+== Funcionalidad extra y moderación avanzada ==
+
+ * El sitio debe cubrir la funcionalidad extra pensada para el proyecto particular de cada grupo (eventos/calendario, preguntas/respuestas, chats, contactos, subgrupos, etc).
+ * El sitio debe disponer de herramientas que permitan la detección de usuarios maliciosos (spam, trolls, etc).

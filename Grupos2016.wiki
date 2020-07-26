@@ -1,0 +1,7 @@
+== Grupos de trabajo ==
+
+|=Nro|=Integrantes|=Tecnología|=Descripción|=Repositorio|=Web|
+|1|Bogino, Hein, Socin|python/django|Sitio sobre juegos olímpicos|[[https://bitbucket.org/SantiSocin/grupo-1|repo]]|[[http://jjooseia.herokuapp.com/|web]]|
+|2|Toledo, Paludi, Faraudello|python/django|Sitio para desafíos deportivos|[[https://github.com/toldopy/IngWeb|repo]]|[[https://jugatealgoh.herokuapp.com|web]]|
+|3|Sandroni, Pieruccioni, [Bruera]|python/django|Sitio sobre bandas de música|[[https://bitbucket.org/agustinpieruccioni/seia|repo]]|web|
+|4|Chiabotto, Serruya|python/django|Sitio para grupos de salidas|[[https://bitbucket.org/schiab8/ingweb2016|repo]]|web|

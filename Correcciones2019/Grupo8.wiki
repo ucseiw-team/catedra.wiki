@@ -1,0 +1,164 @@
+= Correcciones Grupo 8 =
+
+== Resumen ==
+
+|=Entrega|=Fecha 1|=Resultado 1|=Fecha 2|=Resultado 2|=Extensión extraordinaria|
+|1|{{{13/08/2019}}}|No aprobado|{{{27/08/2019}}}|Aprobado|-|
+|2|{{{27/08/2019}}}|No aprobado|{{{10/09/2019}}}|Aprobado|-|
+|3|{{{10/09/2019}}}|No aprobado|{{{08/10/2019}}}|No aprobado|Aprobado|
+|4|{{{07/10/2019}}}|No aprobado|{{{29/10/2019}}}|(pendiente de corregir)|-|
+|5|{{{29/10/2019}}}|No aprobado|{{{05/11/2019}}}||
+
+== Correcciones ==
+
+----
+
+=== **Entrega 1** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Integrantes y repositorio|Aprobado|Aprobado|
+|Justificación del Proyecto|No aprobado|Aprobado|
+|Análisis competitivo|No aprobado|Aprobado|
+|Identificación de usuarios - Clases de usuarios|No aprobado|Aprobado|
+|Identificación de usuarios - Perfiles de usuarios|Aprobado|Aprobado|
+|Escenarios de uso|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* Los perfiles de usuario están OK, pero les faltaría conocimientos de tecnología, aplicaciones, etc.
+
+* Faltan ventajas/desventajas de algunas alternativas en el análisis competitivo.
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 2** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Página sin login|Aprobado|Aprobado|
+|Página con login y redirección|Aprobado|Aprobado|
+|Registración|Aprobado|Aprobado|
+|Administración de usuarios|Aprobado|Aprobado|
+|Diagrama de flujo de páginas|Aprobado|Aprobado|
+|Diagrama de flujo de estados|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* Para pruebas, es mucho más práctico utilizar el backend de emails por consola, evitando enviar emails reales. En el grupo comentamos al respecto.
+* No era necesario que escriban ustedes el código de las vistas de login y registración. Django ya trae una vista de login, y existen paquetes (como `django-registration-redux`) que ya traen hechas las vistas de registración.
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 3** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|=Extension extraordinaria|
+|Modelo de datos|No aprobado|No aprobado|Aprobado|
+|Diagrama de flujo de páginas|No aprobado|No aprobado|Aprobado|
+|Diagrama de flujo de estados|Aprobado|Aprobado|Aprobado|
+|Gestión de contenido|No Aprobado|No aprobado|Aprobado|
+|**Estado Final**|**No aprobado**|**No aprobado**|**Aprobado**|
+
+Correcciones a realizar:
+
+* En el flujo de páginas hay un par de flechas repetidas abajo, desde "VerPublicacion" hacia "MisPublicaciones".
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 4** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Poder cargar un nuevo artículo detallando todos los datos requeridos y adjuntando imágenes si es neceario.|No aprobado||
+|Comentar y puntuar artículos de parte del resto de usuarios de la comunidad.|No aprobado||
+|Denunciar artículos y/o usuarios.|No aprobado||
+|**Estado Final**|**No aprobado**||
+
+Correcciones a realizar:
+
+* No es posible editar una publicación creada.
+* No se pueden cargar imágenes de los productos a alquilar.
+* El form de comentar en un artículo no funciona, no se cargan/ven comentarios.
+* No se puede puntuar artículos alquilados.
+* Al entrar a un artículo, todos los campos aparecen como editables, por más que uno no sea el dueño del artículo.
+* Cada vez que se intenta postear un comentario, redirige a "mis publicaciones", que no tiene sentido si uno estaba viendo una publicación en particular, y más si ni siquiera era propia.
+* Los campos no cargados se muestran como "None".
+* No existe sistema de denuncias.
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 5** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+|Posibilidad de leer datos|No aprobado||
+|Posibilidad de filtrar datos|No aprobado||
+|Posibilidad de postear datos|No aprobado||
+|Autenticación|No aprobado||
+|**Estado Final**|**No aprobado**||
+
+Correcciones a realizar:
+
+* Entrega no presentada
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----
+
+=== **Entrega 6** ===
+
+|=Puntos evaluados|=Resultado 1|=Resultado 2|
+||||
+||||
+||||
+|**Estado Final**|||
+
+Correcciones a realizar:
+
+* No posee
+
+Observaciones:
+
+* No posee
+
+Preguntas de la cátedra:
+
+* No posee
+
+----

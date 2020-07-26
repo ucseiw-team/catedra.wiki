@@ -1,0 +1,11 @@
+= Entregas 2012 =
+
+|=Enunciado|=Fecha de entrega|=Método de entrega|
+|[[Entregas2012/Entrega1]]|16/04|wiki del grupo en la url {{{/Entrega1}}}|
+|[[Entregas2012/Entrega2]]|23/04|repositorio del grupo|
+|[[Entregas2012/Entrega3]]|23/04|no hay entregable, pero es algo que van a usar mucho|
+|[[Entregas2012/Entrega4]]|07/05|sitio funcionando, repositorio del grupo|
+|[[Entregas2012/Entrega5]]|07/05|wiki del grupo en {{{/Entrega5}}}, repositorio del grupo|
+|[[Entregas2012/Entrega6]]|07/05|wiki del grupo en {{{/Entrega6}}}|
+|[[Entregas2012/Entrega7]]|21/05|sitio funcionando, repositorio del grupo|
+|[[Entregas2012/Entrega8]]|28/05|sitio funcionando, repositorio del grupo|

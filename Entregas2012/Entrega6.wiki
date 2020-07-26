@@ -1,0 +1,5 @@
+= Entrega 6 =
+
+= Flujos de estados y páginas de contenido =
+* Documentación (diagrama y explicación) del flujo de estados del contenido en {{{/Entrega6}}}.
+* Documentación (diagramas y explicaciones) de los diferentes flujos de páginas del sitio necesarios para el flujo de estados del contenido, también en {{{/Entrega6}}}.

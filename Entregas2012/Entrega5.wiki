@@ -1,0 +1,7 @@
+= Entrega 5 =
+
+== Modelo de datos completo ==
+* Modelo de datos completo que abarque toda la funcionalidad del sitio, generado en los modelos de django.
+* Documentarlo (imagen e idea principal, no más que eso) en {{{/Entrega5}}}.
+
+Se puede usar la herramienta para generar la imagen del modelo de datos a partir de los modelos de django: https://code.djangoproject.com/wiki/DjangoGraphviz

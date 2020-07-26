@@ -1,0 +1,3 @@
+= Entrega 3 =
+
+* Hacer completo el tutorial de mercurial que se encuentra en http://hginit.com
