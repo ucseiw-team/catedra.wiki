@@ -18,7 +18,7 @@
  * Intruducción hecha en clases (guión para el ejemplo): https://github.com/fisadev/talks/blob/master/intro-django/guion-ejemplo-intro-django.rst
  ** Para instalar django en linux, recomendado usar pip.
  ### Instalar pip: {{{sudo apt-get install python3-pip}}}
- ### Instalar django con: {{{sudo pip3 install django}}}
+ ### Instalar django con: {{{pip3 install django --user}}}
  ** Para instalar django en windows: seguir la documentación de la web oficial: [[https://docs.djangoproject.com/en/3.0/intro/install/]]
  * Modelo de datos: Script Python para generar un gráfico del modelo de datos a partir de los modelos en Django:
  ** URL: https://code.djangoproject.com/wiki/DjangoGraphviz
