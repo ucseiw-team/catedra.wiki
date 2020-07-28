@@ -8,7 +8,7 @@
  ** Visual Studio Code: [[https://code.visualstudio.com/]] parecido a Sublime, pero libre y gratuito
  ** Atom: [[https://atom.io/]] parecido a Sublime pero libre y gratuito, aunque más pesado
  ** PyCharm: [[https://www.jetbrains.com/pycharm/]] muy completo, estilo visual studio
- ** Para los que quieran un editor por consola muy raro pero groso: NeoVim [[https://neovim.io/]] (pueden usar esta config: [[http://nvim.fisadev.com/]], que agrega todo lo necesario para python)
+ ** Para los que quieran un editor por consola muy raro pero groso: NeoVim [[https://neovim.io/]] (pueden usar esta config: [[http://vim.fisadev.com/]], que agrega todo lo necesario para python)
  *** Tutorial interactivo de vim: [[http://www.openvim.com/tutorial.html]]
  *** Tutorial más interactivo de vim (es un juego): [[http://vim-adventures.com/]]
  * Tutorial, documentación y descarga de Django: http://djangoproject.com/
