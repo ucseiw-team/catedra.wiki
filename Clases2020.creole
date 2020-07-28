@@ -1,7 +1,5 @@
 # Clases y Temas 2020
 
-# Clases
-
 | **Clase**              | **Fecha**              |
 | 01                     | 28/07                  | 
 | 02                     | 04/08                  |
@@ -19,7 +17,6 @@
 | 13                     | 27/10                  |
 | 14                     | 03/11                  |
 
-# Temas
 
 | **Tema**                                                          | **Teoría/práctica** (a) | **Planeado clase ** (a) | **Dado clase** (b) | **Material extra** (c) |
 | Introducción a la asignatura                                      | T | 1 |   |   |
