@@ -8,5 +8,6 @@
 
  * Clases y temas: [Clases2020](Clases2020)
  * Entregas: [Entregas2020](Entregas2020)
+ * Ejemplo de Django del 2020: [repo](https://github.com/ucseiw-team/ejemplo_django_2020)
  * Grupos y correcciones del 2020: (pendiente)
  * Repo del ejemplo de Django del 2020: (pendiente)
