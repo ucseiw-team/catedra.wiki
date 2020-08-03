@@ -42,6 +42,7 @@
 | Contenido estático                                                |TyP| 2 |   | wiki, investigar |
 | Introducción a .Net                                               | P | 2 |   | wiki, investigar |
 | Revisión Entrega 1                                                | P | 3 |   |   |
+| Modelo de datos                                                   | T | 3 |   | Materias previas |
 | Desnormalización, Fat vs Skinny                                   | T | 3 |   | Libro (c5) |
 | Modularidad del software: módulos básicos, apis intermódulos      | T | 3 |   | Libro (c4 y 7) |
 | Modularidad del software: documentación, sistemas de templates    | T | 3 |   | Libro (c4 y 7) |
