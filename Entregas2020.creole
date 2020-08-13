@@ -14,11 +14,11 @@ Condiciones de promoción:
  * Entrega de promoción aprobada (la entrega de promoción no tiene posibilidad de recuperarse, se tiene que aprobar en la primer fecha).
 
 
-|=Enunciado|=Requerido para |=Fecha de entrega|=Método de entrega|
-|[[2020-Entrega0]]|Regularizar|29/07/2020|Grupo de la asignatura|
-|[[2020-Entrega1]]|Regularizar|04/08/2020|Wiki del grupo en URL {{{/Entrega1}}}|
-|[[Entregas2020/Entrega2]]|Regularizar|-|Wiki del grupo en URL {{{/Entrega2}}} y repo del grupo|
-|[[Entregas2020/Entrega3]]|Regularizar|-|Servidor del grupo, wiki del grupo en URL {{{/Entrega3}}} y repo del grupo|
-|[[Entregas2020/Entrega4]]|Regularizar|-|Servidor del grupo y repo del grupo|
-|[[Entregas2020/Entrega5]]|Regularizar|-|Servidor del grupo y repo del grupo|
-|[[Entregas2020/Entrega6]]|**Promocionar**|-|Servidor del grupo y repo del grupo|
+|=Enunciado|=Requerido para |=Fecha de entrega|=Fecha de recorrección|=Método de entrega|
+|[[2020-Entrega0]]|Regularizar|29/07/2020|-|Grupo de la asignatura|
+|[[2020-Entrega1]]|Regularizar|04/08/2020|20/08/2020|Wiki del grupo en URL {{{/Entrega1}}}|
+|[[Entregas2020/Entrega2]]|Regularizar|-|-|Wiki del grupo en URL {{{/Entrega2}}} y repo del grupo|
+|[[Entregas2020/Entrega3]]|Regularizar|-|-|Servidor del grupo, wiki del grupo en URL {{{/Entrega3}}} y repo del grupo|
+|[[Entregas2020/Entrega4]]|Regularizar|-|-|Servidor del grupo y repo del grupo|
+|[[Entregas2020/Entrega5]]|Regularizar|-|-|Servidor del grupo y repo del grupo|
+|[[Entregas2020/Entrega6]]|**Promocionar**|-|-|Servidor del grupo y repo del grupo|
