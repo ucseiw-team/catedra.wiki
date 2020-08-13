@@ -81,7 +81,7 @@
 
 * En las alternativas online, estaría bueno que diferencien y detallen las páginas más importantes que hay de chat (no solo en un grupo). Y respecto a esas páginas, ustedes mencionan la desventaja de la desconfianza por la falta de control: ustedes harían eso mejor? Cómo?
 * Redes sociales, especialmente cosas como los grupos de facebook o los subreddits de Reddit, no son una super competencia para la idea de ustedes? Son lugares donde la gente puede armar grupos para charlar, y de hecho son los más usados para eso.
-* El ejemplo de las clases de consulta como alternativa, parece un poco demasiado específico. Realmente sería una competencia del sitio?"
+* El ejemplo de las clases de consulta como alternativa, parece un poco demasiado específico. Realmente sería una competencia del sitio?
 * Faltaría especificar un escenario de uso para un usuario no registrado (que ustedes identificaron), y para un moderador.
 
 ### Otras observaciones:
