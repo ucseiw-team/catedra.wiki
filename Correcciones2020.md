@@ -110,6 +110,7 @@
 
 ### Correcciones pendientes:
 
+* No se encuentra en la url correcta (Entrega-1 en lugar de Entrega1). Por esta vuelta lo buscamos y corregimos igual, pero sepan que en adelante hay que entregarlas en la url pedida (para no tener que estar adivinando dónde ubicó cada grupo su entrega).
 * Haría falta explicar un poco mejor cómo se va a organizar el contenido principal. Ejemplo: Si un profesor ofrece clases sobre varios temas y en distintos niveles tiene que generar varias publicaciones? Si la respuesta es no, los comentarios de otros usuarios se mostrarían todos mezclados?
 * En la primer alternativa online que mencionan, la desventaja de que muchas personas no las conocen: piensan que su comunidad será conocida por todos de entrada?
 * Varias de las alternativas están incompletas, algunas no tienen desventajas o mencionan "FALTA".
