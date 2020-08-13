@@ -66,7 +66,7 @@
 
 * Faltaría explicar la motivación principal de por qué crear esta comunidad o aplicación, no solo la lista de features. Si quieren ver un buen ejemplo de Motivación, el grupo 2 lo dejó bastante claro: https://github.com/AgustinJobson/tp_ing_web/wiki/Entrega1
 * En el análisis competitivo, era necesario mencionar al menos 3 ventajas y 3 desventajas de cada alternativa. Esto no es porque 3 sea un número mágico de correctitud, jeje, sino para que se fuercen un poco a hacer un análisis más detallado de qué cosas realmente van a tener que resolver o imitar desde el lado de la web que van a desarrollar. 
-* Por otra parte, deberían mencionar alternativas más especificas en la parte online que se refiere a ""páginas web de cocina"": qué sitios son los que la gente más usa? qué tal son? etc.
+* Por otra parte, deberían mencionar alternativas más especificas en la parte online que se refiere a "páginas web de cocina": qué sitios son los que la gente más usa? qué tal son? etc.
 * En los perfiles de usuarios falta detallar intereses extras, que son cosas que ayudan a entender cómo va a ser la gente que va a usar el sitio.
 * En el escenario de uso del moderador, faltaría su motivación y cómo interactúa con el sitio para cumplirla.
 * En el escenario de uso de la cuenta verificada, faltarían las motivaciones/necesidades que tiene, y cómo el sitio ayuda a resolverlas.
