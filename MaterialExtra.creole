@@ -48,3 +48,4 @@
 * Tutorial de Django Rest Framework, para realizar APIs Rest en Django: https://www.django-rest-framework.org/tutorial/quickstart/
 * Tutorial para realizar autenticación con tokens en APIs de Django Rest Framework: https://simpleisbetterthancomplex.com/tutorial/2018/11/22/how-to-implement-token-authentication-using-django-rest-framework.html
 * Tutorial para utilizar un motor de búsqueda de texto completo en Django corriendo en Heroku: https://github.com/fisadev/docs/blob/master/django_haystack.rst
+* Ebook sobre diseño y conceptos API REST: https://cloud.google.com/files/apigee/apigee-web-api-design-the-missing-link-ebook.pdf
