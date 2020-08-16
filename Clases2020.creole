@@ -50,9 +50,9 @@
 | Forms en HTML                                                     |TyP| 3 |   | investigar |
 | Consultas más avanzadas con el ORM de Django                      | P | 3 |   | wiki, investigar |
 | Conceptos más avanzados en templates de Django                    | P | 3 |   | wiki, investigar |
-| Tecnologías de front-end: AJAX, FW MV/VM                          | T | 4 |   | wiki, slide,s investigar |
+| Tecnologías de front-end: AJAX, FW MV/VM                          | T | 4 |   | wiki, slides investigar |
 | Introducción a Mobile                                             | T | 4 |   | slides |
-| APIs web (REST)                                                   | T | 4 |   | investigar |
+| APIs web (REST)                                                   | T | 4 |   | material extra |
 | Integración con Redes Sociales y OAuth                            | T | 4 |   | slides |
 | Forms en Django y .Net                                            | T | 4 |   | wiki, investigar |
 | Cómo deployar código al servidor                                  | P | 4 |   | wiki, investigar |
