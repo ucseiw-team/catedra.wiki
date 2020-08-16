@@ -19,38 +19,38 @@
 
 
 | **Tema**                                                          | **Teoría/práctica** (a) | **Planeado clase ** (a) | **Dado clase** (b) | **Material extra** (c) |
-| Introducción a la asignatura                                      | T | 1 |   |   |
-| Revisión planificación y condiciones                              | T | 1 |   |   |
-| Por qué estamos en esta clase?                                    | T | 1 |   |   |
-| Arquitectura web                                                  | T | 1 |   | wiki, Libro (c2) |
-| Protocolo HTTP (estado: cookies, etc.)                            | T | 1 |   | wiki, Libro (c2) |
-| Justificación del proyecto                                        | T | 1 |   | Libro (c3) |
-| Análisis competitivo (alternativas online/offline)                | T | 1 |   | Libro (c3) |
-| Sustentabilidad de comunidades online                             | T | 1 |   | Libro (c3) |
-| Escenarios de uso, clases de usuarios                             | T | 1 |   | Libro (c3) |
-| Perfiles de usuarios                                              | T | 1 |   | Libro (c3) |
-| Enunciado Entrega 0                                               | P | 1 |   | consigna en wiki |
-| Entornos de trabajo, recursos disponibles                         | P | 1 |   | wiki |
-| Definir grupos y repositorios                                     | P | 1 |   | wiki, investigar |
-| Entorno GNU/Linux. Uso consola                                    | P | 1 |   | wiki, investigar |
-| Introducción a Django                                             | P | 1 |   | wiki, investigar |
-| Presentación Entrega 1                                            | P | 2 |   | consigna en wiki |
-| Registración y aceptación de usuarios                             | T | 2 |   | Libro (c5) |
-| Flujo de páginas                                                  | T | 2 |   | Libro (c5) |
-| Intro tecnologías de front-end: HTML, CSS y JS                    | T | 2 |   | wiki, investigar |
-| jQuery básico                                                     | T | 2 |   | wiki, investigar |
-| Contenido estático                                                |TyP| 2 |   | wiki, investigar |
-| Introducción a .Net                                               | P | 2 |   | wiki, investigar |
-| Revisión Entrega 1                                                | P | 3 |   |   |
-| Modelo de datos                                                   | T | 3 |   | Materias previas |
-| Desnormalización, Fat vs Skinny                                   | T | 3 |   | Libro (c5) |
-| Modularidad del software: módulos básicos, apis intermódulos      | T | 3 |   | Libro (c4 y 7) |
-| Modularidad del software: documentación, sistemas de templates    | T | 3 |   | Libro (c4 y 7) |
-| Flujo de estados                                                  | T | 3 |   | Libro (c6) |
+| Introducción a la asignatura                                      | T | 1 | 1 |   |
+| Revisión planificación y condiciones                              | T | 1 | 1 |   |
+| Por qué estamos en esta clase?                                    | T | 1 | 1 |   |
+| Arquitectura web                                                  | T | 1 | 1 | wiki, Libro (c2) |
+| Protocolo HTTP (estado: cookies, etc.)                            | T | 1 | 1 | wiki, Libro (c2) |
+| Justificación del proyecto                                        | T | 1 | 1 | Libro (c3) |
+| Análisis competitivo (alternativas online/offline)                | T | 1 | 1 | Libro (c3) |
+| Sustentabilidad de comunidades online                             | T | 1 | 1 | Libro (c3) |
+| Escenarios de uso, clases de usuarios                             | T | 1 | 1 | Libro (c3) |
+| Perfiles de usuarios                                              | T | 1 | 1 | Libro (c3) |
+| Enunciado Entrega 0                                               | P | 1 | 1 | consigna en wiki |
+| Entornos de trabajo, recursos disponibles                         | P | 1 | 1 | wiki |
+| Definir grupos y repositorios                                     | P | 1 | 1 | wiki, investigar |
+| Entorno GNU/Linux. Uso consola                                    | P | 1 | 1 | wiki, investigar |
+| Introducción a Django                                             | P | 1 | 1 | wiki, investigar |
+| Presentación Entrega 1                                            | P | 2 | 2 | consigna en wiki |
+| Registración y aceptación de usuarios                             | T | 2 | 2 | Libro (c5) |
+| Flujo de páginas                                                  | T | 2 | 2 | Libro (c5) |
+| Intro tecnologías de front-end: HTML, CSS y JS                    | T | 2 | 2 | wiki, investigar |
+| jQuery básico                                                     | T | 2 | 2 | wiki, investigar |
+| Contenido estático                                                |TyP| 2 | 3 | wiki, investigar |
+| Introducción a .Net                                               | P | 2 | 3 | wiki, investigar |
+| Revisión Entrega 1                                                | P | 3 | 3 |   |
+| Modelo de datos                                                   | T | 3 | 3 | Materias previas |
+| Desnormalización, Fat vs Skinny                                   | T | 3 | 3 | Libro (c5) |
+| Modularidad del software: módulos básicos, apis intermódulos      | T | 3 | 3 | Libro (c4 y 7) |
+| Modularidad del software: documentación, sistemas de templates    | T | 3 | 3 | Libro (c4 y 7) |
+| Flujo de estados                                                  | T | 3 | 3 | Libro (c6) |
 | Forms en HTML                                                     |TyP| 3 |   | investigar |
 | Consultas más avanzadas con el ORM de Django                      | P | 3 |   | wiki, investigar |
 | Conceptos más avanzados en templates de Django                    | P | 3 |   | wiki, investigar |
-| Tecnologías de front-end: AJAX, FW, MV/VM                         | T | 4 |   | wiki, slide,s investigar |
+| Tecnologías de front-end: AJAX, FW MV/VM                          | T | 4 |   | wiki, slide,s investigar |
 | Introducción a Mobile                                             | T | 4 |   | slides |
 | APIs web (REST)                                                   | T | 4 |   | investigar |
 | Integración con Redes Sociales y OAuth                            | T | 4 |   | slides |
