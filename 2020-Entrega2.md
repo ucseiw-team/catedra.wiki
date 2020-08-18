@@ -2,7 +2,7 @@
 
 ## Registro, login y administración de usuarios ##
 
-El proyecto debe disponer de la siguiente funcionalidad:
+El proyecto debe estar deployado y disponer de la siguiente funcionalidad:
 
 - Una página de inicio que no requiera login para visualizarse.
 - Una página secundaria que requiera login y se visualice correctamente a los usuarios logueados. 
@@ -10,7 +10,10 @@ El proyecto debe disponer de la siguiente funcionalidad:
 - Capacidad para que los usuarios nuevos se registren en el sitio (y visualizar la página secundaria).
 - Administración de usuarios que permita a un usuario administrador listar, crear, modificar y eliminar usuarios.
 
-Se debe además, compartir a los profesores un nombre de usuario y contraseña con permisos de administración, para poder testear la sección de administración.
+Además:
+
+- Se debe informar de la url del servidor en el grupo de la materia, para que los profes podamos acceder a corregirla.
+- Se debe compartir a los profesores un nombre de usuario y contraseña con permisos de administración, para poder testear la sección de administración.
 
 ## Flujo de estados y flujo de páginas de usuarios ##
 
