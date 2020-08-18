@@ -18,7 +18,7 @@ Condiciones de promoción:
 |[[2020-Entrega0]]|Regularizar|29/07/2020|-|Grupo de la asignatura|
 |[[2020-Entrega1]]|Regularizar|04/08/2020|20/08/2020|Wiki del grupo en URL {{{/Entrega1}}}|
 |[[2020-Entrega2]]|Regularizar|25/08/2020|-|Wiki del grupo en URL {{{/Entrega2}}} y repo del grupo|
-|[[Entregas2020/Entrega3]]|Regularizar|-|-|Servidor del grupo, wiki del grupo en URL {{{/Entrega3}}} y repo del grupo|
-|[[Entregas2020/Entrega4]]|Regularizar|-|-|Servidor del grupo y repo del grupo|
-|[[Entregas2020/Entrega5]]|Regularizar|-|-|Servidor del grupo y repo del grupo|
-|[[Entregas2020/Entrega6]]|**Promocionar**|-|-|Servidor del grupo y repo del grupo|
+|[[2020-Entrega3]]|Regularizar|-|-|Servidor del grupo, wiki del grupo en URL {{{/Entrega3}}} y repo del grupo|
+|[[2020-Entrega4]]|Regularizar|-|-|Servidor del grupo y repo del grupo|
+|[[2020-Entrega5]]|Regularizar|-|-|Servidor del grupo y repo del grupo|
+|[[2020-Entrega6]]|**Promocionar**|-|-|Servidor del grupo y repo del grupo|
