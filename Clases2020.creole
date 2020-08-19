@@ -69,6 +69,8 @@
 | **Semana de exámenes**                                            |   |   |   |   |
 | Escalabilidad                                                     | T | 9 |   | Libro (c11), investigar |
 | Virtualización                                                    | T | 9 |   | investigar |
+| Escalabilidad                                                     | T | 9 |   | Libro (c11), investigar |
+| Armado API REST                                                   | P | 9 |   | investigar |
 | Consultas para el parcial                                         |TyP| 9 |   |   |
 | **Parcial**                                                       |TyP| 10|   |   |
 | Revisión parcial                                                  |TyP| 11|   |   |
