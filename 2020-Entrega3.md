@@ -3,7 +3,7 @@
 
 ## Gestión de contenido ##
 
-El proyecto debe estar deployado y disponer de funcionalidad para poder crear, listar y ver el tipo de contenido principal que el sitio vaya a gestionar con todos los datos que corresponden.
+El proyecto debe estar deployado y disponer de funcionalidad para poder crear, listar y ver el tipo de contenido principal que el sitio vaya a gestionar con todos los datos que corresponden. Además cargar contenido de ejemplo en el sitio, para que al ingresar se puedan ver datos y no se encuentre vacío.
 
 Detalle sobre contenido principal de cada grupo:
 
@@ -33,3 +33,7 @@ En el repositorio del grupo (código) ya deben encontrarse definidos los modelos
 ## Información útil
 
 Existen herramientas automatizadas para generar diagramas de modelos de datos a partir de los modelos de una aplicación Django o .NET.
+
+## Aclaración para usuarios de Heroku
+
+Por default
