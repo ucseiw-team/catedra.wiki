@@ -7,7 +7,7 @@ El proyecto debe estar deployado y disponer de funcionalidad para poder crear, l
 
 Detalle sobre contenido principal de cada grupo:
 
-1) Charlémoslo!!
+1) Poder pintar pixeles en la grilla, y que un admin pueda resetear la grilla (el foro queda para otra entrega)
 
 2) Eventos y entrenamientos (el foro queda para otra entrega)
 
