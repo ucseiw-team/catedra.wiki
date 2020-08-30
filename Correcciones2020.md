@@ -93,6 +93,10 @@
 * En el flujo de estados del usuario, estaría bueno que las flechas indiquen qué acción o evento lo lleva de un estado a otro. Leyendo las explicaciones abajo se entiende la mayoría igual, pero es un detalle que ayuda a leerlo :)
 * Tanto el flujo de páginas como el de estados, mencionan activación de la cuenta por mail. Pero el sitio deployado no lo implementa.
 
+### Otras observaciones:
+
+* Genial que ya están indagando en cómo darle estilo :)
+
 # Grupo 7 (Comunidades educativas)
 
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
