@@ -47,20 +47,20 @@
 | Modularidad del software: módulos básicos, apis intermódulos      | T | 3 | 3 | Libro (c4 y 7) |
 | Modularidad del software: documentación, sistemas de templates    | T | 3 | 3 | Libro (c4 y 7) |
 | Flujo de estados                                                  | T | 3 | 3 | Libro (c6) |
-| Forms en HTML                                                     |TyP| 3 |   | investigar |
-| Consultas más avanzadas con el ORM de Django                      | P | 3 |   | wiki, investigar |
-| Conceptos más avanzados en templates de Django                    | P | 3 |   | wiki, investigar |
+| Forms en HTML                                                     |TyP| 3 | 4 | investigar |
+| Consultas más avanzadas con el ORM de Django                      | P | 3 | 4 | wiki, investigar |
+| Conceptos más avanzados en templates de Django                    | P | 3 | 4 | wiki, investigar |
 | Tecnologías de front-end: AJAX, FW MV/VM                          | T | 4 |   | wiki, slides investigar |
-| Introducción a Mobile                                             | T | 4 |   | slides |
-| APIs web (REST)                                                   | T | 4 |   | material extra |
-| Integración con Redes Sociales y OAuth                            | T | 4 |   | slides |
-| Forms en Django y .Net                                            | T | 4 |   | wiki, investigar |
-| Cómo deployar código al servidor                                  | P | 4 |   | wiki, investigar |
-| Foros de discusión                                                | T | 5 |   | Libro (c8), slides |
-| DNS, registro del nombre del proyecto                             | T | 5 |   | slides, investigar |
-| Unicode y encodings                                               | T | 5 |   | wiki, slides, investigar |
-| Licencias de Software y de contenido                              | T | 5 |   | Libro (c3), investigar |
-| Modelo de datos de contenido: una tabla vs muchas                 | T | 5 |   | Libro (c6) |
+| Introducción a Mobile                                             | T | 4 | 4 | slides |
+| APIs web (REST)                                                   | T | 4 | 4 | material extra |
+| Integración con Redes Sociales y OAuth                            | T | 4 | 4 | slides |
+| Forms en Django y .Net                                            | T | 4 | 4 | wiki, investigar |
+| Cómo deployar código al servidor                                  | P | 4 | 4 | wiki, investigar |
+| Foros de discusión                                                | T | 5 | 5 | Libro (c8), slides |
+| DNS, registro del nombre del proyecto                             | T | 5 | 5 | slides, investigar |
+| Unicode y encodings                                               | T | 5 | 5 | wiki, slides, investigar |
+| Licencias de Software y de contenido                              | T | 5 | 5 | Libro (c3), investigar |
+| Modelo de datos de contenido: una tabla vs muchas                 | T | 5 | 5 | Libro (c6) |
 | Presentación y discusión: Entregas 2 y 3                          | P | 6 |   | wiki, investigar |
 | Búsqueda y urls amigables                                         | T | 7 |   | Libro (c12) |
 | Seguridad                                                         | T | 7 |   |   |
