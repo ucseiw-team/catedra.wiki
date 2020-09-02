@@ -24,12 +24,12 @@
  ** URL: https://code.djangoproject.com/wiki/DjangoGraphviz
  * Tutoriales básicos de HTML, CSS, Javascript, AJAX y jQuery:
  ** HTML y CSS, muy bueno: http://learn.shayhowe.com/html-css/
- ** HTML: http://www.htmlya.com.ar/
- ** CSS: http://www.cssya.com.ar/
- ** Javascript: http://www.javascriptya.com.ar/
- ** AJAX: http://www.ajaxya.com.ar/
+ ** HTML: https://developer.mozilla.org/es/docs/Learn/HTML/Introduccion_a_HTML
+ ** CSS: https://losapuntesdemajo.now.sh/
+ ** Javascript: https://losapuntesdemajo.now.sh/
+ ** AJAX: https://developer.mozilla.org/es/docs/Web/Guide/AJAX
  ** jQuery:
- ### http://www.javascriptya.com.ar/jquery/
+ ### https://learn.jquery.com/
  ### http://www.maestrosdelweb.com/editorial/javascript-facil-y-rapido-con-jquery/
  ** AJAX con jQuery: http://www.anieto2k.com/2009/08/18/5-formas-de-usar-ajax-con-jquery/
 * Boostrap (librería javascript/css):
