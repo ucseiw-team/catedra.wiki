@@ -7,17 +7,40 @@
 * El usuario tiene que poder acceder a toda la funcionalidad sin conocer el código (por ejemplo, no puede haber cosas "escondidas" en URLs que haya que adivinar, etc).
 * Cada grupo debe agregar nueva funcionalidad para seguir abarcando los casos de uso planteados por sus proyectos. Detalle de funcionalidad nueva por grupo:
 
-1) Que el pintado de la grilla sea persistente, y obedezca a los límites correspondientes de tiempos por usuario. Implementar el foro de discusión, donde puedan crearse temas (hilos) y postear mensajes dentro de los mismos.
+### Grupo 1
 
-2) Que los grupos de entrenamiento puedan compartir contenido en su página (fotos, textos) (si no están interesados en esta feature, charlemos sobre qué otra feature se puede realizar). Implementar el foro de discusión, donde puedan crearse temas (hilos) y postear mensajes dentro de los mismos.
+- Que el pintado de la grilla sea persistente, y obedezca a los límites correspondientes de tiempos por usuario. 
+- Implementar el foro de discusión, donde puedan crearse temas (hilos) y postear mensajes dentro de los mismos.
 
-3) Permitir postear reviews de escritos (con algún mecanismo de puntaje incluído), y postear comentarios tanto en los escritos y como en las reviews. Que se registre e indique de alguna forma al usuario, qué escritos ya ha leído.
+### Grupo 2
 
-4) Permitir subir imágenes y dar estilo al texto dentro de las recetas. Permitir postear comentarios en las recetas y votarlas (las votaciones tienen que permitir luego ver recetas ordenadas por votos, o ver el puntaje de cada receta listada).
+- Que los grupos de entrenamiento puedan compartir contenido en su página (fotos, textos, videos) (si no están interesados en esta feature, charlemos sobre qué otra feature se puede realizar). 
+- Implementar el foro de discusión, donde puedan crearse temas (hilos) y postear mensajes dentro de los mismos.
 
-5) Permitir encontrar salas de chat por temas (no hace falta que sea búsqueda de texto completo, puede ser otro mecanismo), y postear mensajes en las salas a las que el usuario se una, incluyendo enviar imágenes y archivos de otros tipos. El moderador tiene que poder eliminar a gente del grupo.
+### Grupo 3 
 
-6) Permitir a los usuarios realizar reservas en los campings, y a los campings contestar (aceptar o rechazar) dichas reservas. Ambas acciones (solicitar y responder) tienen que generar algún tipo de alerta para el usuario al que afectan (puede tratarse de un email). Implementar el foro de discusión, donde puedan crearse temas (hilos) y postear mensajes dentro del hilo.
+- Permitir postear reviews de escritos (con algún mecanismo de puntaje incluído).
+- Permitir postear comentarios tanto en los escritos y como en las reviews. 
+- Que se registre e indique de alguna forma al usuario, qué escritos ya ha leído.
 
-7) Permitir a los usuarios encontrar gente proveyendo el servicio que buscan, con filtros por ubicación geográfica, materia y nivel de conocimientos (no hace falta que sea búsqueda de texto completo). Implementar algún mecanismo por el cual los usuarios puedan solicitar el servicio de un profesional, y el profesional pueda aceptar o rechazar la solicitud. Ambas acciones (solicitar y responder) tienen que generar algún tipo de alerta para el usuario al que afectan (puede tratarse de un email).
+### Grupo 4
 
+- Permitir subir imágenes y dar estilo al texto dentro de las recetas. 
+- Permitir postear comentarios en las recetas y votarlas 
+- Las votaciones tienen que permitir luego ver recetas ordenadas por votos, y ver el puntaje de cada receta listada.
+
+### Grupo 5
+
+- Permitir encontrar salas de chat por temas (no hace falta que sea búsqueda de texto completo, puede ser otro mecanismo).
+- Permitir postear mensajes en las salas a las que el usuario se una, incluyendo enviar imágenes y archivos de otros tipos.
+- El moderador tiene que poder eliminar a gente del grupo.
+
+### Grupo 6
+
+- Permitir a los usuarios realizar reservas en los campings, y a los campings contestar (aceptar o rechazar) dichas reservas. Ambas acciones (solicitar y responder) tienen que generar algún tipo de alerta para el usuario al que afectan (puede tratarse de un email). 
+- Implementar el foro de discusión, donde puedan crearse temas (hilos) y postear mensajes dentro del hilo.
+
+### Grupo 7
+
+- Permitir a los usuarios encontrar gente proveyendo el servicio que buscan, con filtros por ubicación geográfica, materia y nivel de conocimientos (no hace falta que sea búsqueda de texto completo). 
+- Implementar algún mecanismo por el cual los usuarios puedan solicitar el servicio de un profesional, y el profesional pueda aceptar o rechazar la solicitud. Ambas acciones (solicitar y responder) tienen que generar algún tipo de alerta para el usuario al que afectan (puede tratarse de un email).
