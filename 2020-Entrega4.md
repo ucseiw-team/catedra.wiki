@@ -5,7 +5,6 @@
 * A partir de esta entrega **el sitio debe verse razonablemente bien, no como una maqueta.** No pedimos un diseño profesional, pero sí que los elementos estén ubicados de forma usable, con estilos gráficos para que cada elemento refleje el tipo de funcionalidad que cumple (menues, tabs, barras superiores, etc). Se pueden utilizar frameworks como Bootstrap para facilitar este trabajo.
 * El sitio debe poseer una página inicial útil (piensen lo que hacen redes sociales y demás apps que utilizan hoy en día: la home es probablemente donde más pasan tiempo haciendo cosas y leyendo).
 * El usuario tiene que poder acceder a toda la funcionalidad sin conocer el código (por ejemplo, no puede haber cosas "escondidas" en URLs que haya que adivinar, etc).
-* El sitio debe permitir crear, navegar y visualizar el contenido, comentarlo, y soportar el flujo definido (pasaje de estados con los actores involucrados).
 * Cada grupo debe agregar nueva funcionalidad para seguir abarcando los casos de uso planteados por sus proyectos. Detalle de funcionalidad nueva por grupo:
 
 1) Que el pintado de la grilla sea persistente, y obedezca a los límites correspondientes de tiempos por usuario. Implementar el foro de discusión, donde puedan crearse temas (hilos) y postear mensajes dentro de los mismos.
