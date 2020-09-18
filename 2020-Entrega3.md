@@ -33,7 +33,3 @@ En el repositorio del grupo (código) ya deben encontrarse definidos los modelos
 ## Información útil
 
 Existen herramientas automatizadas para generar diagramas de modelos de datos a partir de los modelos de una aplicación Django o .NET.
-
-## Aclaración para usuarios de Heroku
-
-Por default
