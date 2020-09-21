@@ -63,11 +63,11 @@
 
 # Grupo 4 (Recetas)
 
-| Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
-|---------|--------------------------------------|---------------------------------------|
-| 1       | No aprobada, correcciones pendientes | Aprobada                              |
-| 2       | No aprobada, detalles a corregir     | Aprobada                              |
-| 3       | No aprobada, correcciones pendientes | -                                     |
+| Entrega | Estado en la primer fecha                        | Estado en la segunda fecha            |
+|---------|--------------------------------------------------|---------------------------------------|
+| 1       | No aprobada, correcciones pendientes             | Aprobada                              |
+| 2       | No aprobada, detalles a corregir                 | Aprobada                              |
+| 3       | No aprobada, correcciones y consignas pendientes | -                                     |
 
 ### Correcciones pendientes:
 
@@ -125,12 +125,16 @@
 
 # Grupo 7 (Comunidades educativas)
 
-| Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
-|---------|--------------------------------------|---------------------------------------|
-| 1       | No aprobada, correcciones pendientes | Aprobada                              |
-| 2       | No aprobada, faltan items            | -                                     |
+| Entrega | Estado en la primer fecha                        | Estado en la segunda fecha            |
+|---------|--------------------------------------------------|---------------------------------------|
+| 1       | No aprobada, correcciones pendientes             | Aprobada                              |
+| 2       | No aprobada, faltan items                        | Aprobada                              |
+| 3       | No aprobada, correcciones y consignas pendientes | -                                     |
 
 ### Correcciones pendientes:
 
-* Falta entregar todo lo que refiere al sitio funcionando online (la parte de diagramas en la wiki está aprobada)
-* Falta que nos respondan la consulta que les hicimos por el grupo, respecto a si están cambiando de repo o no, para saber dónde seguir corrigiendo las entregas.
+* Falta el flujo de estados del contenido.
+* Cuando el usuario entra a cualquier publicación, siempre ve el botón de editar, aunque no sea suya (no debería verlo). Y dispara un error si es usado.
+* El uso de inputs de texto en modo solo lectura es bastante confuso para los usuarios. Piensen en cualquier sitio que usan normalmente: siempre que se muestra texto de solo lectura, no se hace en un input.
+* No existe mecanismo para solicitar la prestación del servicio (se pedía en la consigna).
+* Al ver cualquier publicación, siempre aparece un recuadro con la información de contacto del usuario logueado (no de quien posteó la publicación, sino de mi mismo). Es un error y querían mostrar la información del autor? Si es así, no es muy buena idea, estarían haciendo públicos datos privados de todos los usuarios que posteen servicios. Mejor sería que exista algún mecanismo para ponerse en contacto dentro del sitio mismo.
