@@ -86,7 +86,7 @@
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
-| 2       | Aprobada                             | -                                     |
+| 2       | Aprobada                             |                                       |
 | 3       | No aprobada, detalles a corregir     | -                                     |
 
 ### Correcciones pendientes:
@@ -109,16 +109,19 @@
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
-| 2       | No aprobada, detalles a corregir     | -                                     |
+| 2       | No aprobada, detalles a corregir     | Aprobada                              |
+| 3       | No aprobada, correcciones pendientes | -                                     |
 
 ### Correcciones pendientes:
 
-* En el flujo de estados del usuario, estaría bueno que las flechas indiquen qué acción o evento lo lleva de un estado a otro. Leyendo las explicaciones abajo se entiende la mayoría igual, pero es un detalle que ayuda a leerlo :)
-* Tanto el flujo de páginas como el de estados, mencionan activación de la cuenta por mail. Pero el sitio deployado no lo implementa.
+* Las restricciones del tamaño de imagen para el banner son bastante restrictivas, te fuerzan a subir imagenes en bastante mala resolución.
+* Faltaría la funcionalidad de reviews de campings. O si los comentarios se van a utilizar para eso, entonces agregarles un poco más de capacidad: que se pueda puntuar de alguna forma, que se pueda poner un texto más largo, etc.
 
 ### Otras observaciones:
 
 * Genial que ya están indagando en cómo darle estilo :)
+* Bien ahí usando messages para el mensaje del mail de activación de la cuenta, recuérdenme comentarle al resto de los grupos.
+* Me llevó tiempo, pero recién ahora caigo el por qué del nombre, es genial :D
 
 # Grupo 7 (Comunidades educativas)
 
