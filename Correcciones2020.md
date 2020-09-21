@@ -25,15 +25,20 @@
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
-| 2       | No aprobada, detalles a corregir     | -                                     |
+| 2       | No aprobada, detalles a corregir     | Aprobada                              |
+| 2       | No aprobada, correcciones pendientes | -                                     |
 
 ### Correcciones pendientes:
 
-* Tanto el flujo de páginas como el de estados, mencionan activación de la cuenta por mail. Pero el sitio deployado no lo implementa.
+* En el flujo de páginas de eventos, faltaría todo lo relacionado a cargar un evento. 
+* En el flujo de páginas de eventos, falta la posibilidad de volver a la lista de eventos desde el detalle de un evento en particular, y desde la subida de fotos. También faltaría la posibilidad de cancelar la subida de la foto.
+* Al cargar entrenamientos, se piden duración y tiempo estimado como números, pero en ninguna parte se aclara qué son. Días? Horas? Otra cosa?
 
 ### Otras observaciones:
 
 * Hay que tener en cuenta el riesgo de gente no profesional posteando métodos de entrenamiento que puedan afectar a la salud de otra gente. Limitamos quién postea? Se cubren legalmente de alguna forma? etc.
+* La UI en varias partes (especialmente eventos y entrenamientos) es un poco "sistema de gestión". Habría que ver cómo pensarlo, no es fácil, pero como está hoy en día me parece que no sería muy práctico para los usuarios. Y no me refiero a la cuestión de estética, de si es lindo o feo, sino a cosas de usabilidad y cómo mostrar la info (ej: una tabla para los entrenamientos).
+* Por qué agregaron a mano un campo id_evento en el modelo de eventos? Porque es prácticamente idéntico a lo que les habría agregado django por default (como en todos los demás modelos).
 
 # Grupo 3 (Lectoescritores)
 
