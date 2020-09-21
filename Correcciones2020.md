@@ -66,11 +66,16 @@
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
-| 2       | No aprobada, detalles a corregir     | -                                     |
+| 2       | No aprobada, detalles a corregir     | Aprobada                              |
+| 3       | No aprobada, correcciones pendientes | -                                     |
 
 ### Correcciones pendientes:
 
-* Tanto el flujo de páginas como el de estados, mencionan activación de la cuenta por mail. Pero el sitio deployado no lo implementa.
+* Al editar el perfil, el usuario tiene un montón de campos que no debería para nada ver: se puede auto convertir en super usuario, se puede auto otorgar permisos, cambiar la fecha de login, etc.
+* Falta la funcionalidad de poder seguir a usuarios.
+* En el diagrama de flujo de estados, la flecha de la acción en la que el usuario elimina una receta, debería salir del estado "Activa", ya que es el estado en el que estaría dicha receta antes de ser eliminada. 
+* El mismo problema se ve en el diagrama de flujos del estado de seguidor. 
+* Y también en el del usuario, pero en esta entrega no era necesario hacer el diagrama de flujo de estados de usuarios, que ya era parte de la entrega anterior. Pero al mismo tiempo veo que sacaron ese flujo de estados de la otra entrega, y dejaron en su lugar algo que no es un flujo de estados.
 
 ### Otras observaciones:
 
