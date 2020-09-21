@@ -45,13 +45,12 @@
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
-| 2       | No aprobada, detalles a corregir     | -                                     |
+| 2       | No aprobada, detalles a corregir     | Aprobada                              |
+| 3       | Aprobada, pero un detalle a mejorar  | -                                     |
 
 ### Correcciones pendientes:
 
-* En el flujo de estados se están mezclando dos cosas que deberían ir por separado: el estado del usuario (registrado / verificado / suspendido / baneado), con el tipo de usuario que es (normal / admin / moderador). El flujo de estados solo debería abarcar lo primero. Lo otro se maneja con algún sistema de roles y permisos.
-* La home a la que uno entra con la url base del sitio siempre asume que no estemos logueados (muestra los botones de ingresar y registrarse), sin importar si estamos o no logueados.
-* Faltaría incluir en el flujo de páginas, la registración con cuenta de Google.
+* Sería importante que las cosas que son links o botones, se diferencien un poco mejor de lo que es texto. Por ejemplo, al ver el detalle de un escrito, los links de editar, publicar, etc, se re confunden con el texto mismo del escrito.
 
 ### Otras observaciones:
 
