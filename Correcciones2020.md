@@ -3,15 +3,21 @@
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
-| 2       | No aprobada, detalles a corregir     | -                                     |
+| 2       | No aprobada, detalles a corregir     | Aprobada                              |
+| 3       | No aprobada, correcciones pendientes | -                                     |
 
 ### Correcciones pendientes:
 
-* Tanto el flujo de páginas como el de estados, mencionan activación de la cuenta por mail. Pero el sitio deployado no lo implementa.
-* Junto al flujo de estados de usuarios, hay varios flujos más relacionados aparentemente con las habilidades. No era parte de la entrega2, pero aparte de eso, no suena a que las habilidades vayan a tener un estado que vaya cambiando en la db. No son más cosas que simplemente se hacen click y se usan? A lo sumo guardando la fecha del último uso, para saber si se pueden o no usar, y algún contador de usos restantes.
+* El diagrama de flujo de estados del contenido, no refleja un flujo de estados (por ejemplo, "lienzo actual" no es un estado). Y en las tablas de la db se nota también que falta realmente un campo estado para el lienzo, teniendo en su lugar una serie de campos booleanos por cada estado posible, contrario a lo que recomendábamos (guardado, bloqueado).
+* Hay un problema similar con el usuario: en lugar de un campo estado, vemos booleanos para "conectado" y "baneado". Y además, cómo trackearían el campo "conectado"? Eso es muy raro, el manejo de sesiones se hace normalmente con cookies, y no hay forma de saber luego de una request, si el usuario sigue ahí mirando la pantalla o no (su pc puede estar encendida y el navegador con el sitio abierto, pero eso no quiere decir que el usuario esté ahí).
+* En el modelo de datos hay varios campos que son "lista de ...". Eso no es algo que se haga en bases de datos relacionales, ahí les están faltando tablas extras (ej: una tabla de integrantes de grupos, en lugar de un campo "lista de usuarios"). Este es un error bastante grave en tema de manejo de dbs.
+* En la consigna de la entrega 3, pedimos que los usuarios puedan pintar el lienzo. Asumíamos que eso implicaba poder pintar del color elegido, y que el pixel quede efectivamente guardado con ese color. Viendo cómo está escrito en la entrega, entiendo que se pueda haber malentendido. Pero para resolverlo entonces, inclúyanlo para la siguiente fecha de entrega.
+* En el flujo de páginas, faltaría todo lo que tiene que ver con las habilidades que los usuarios pueden utilizar.
 
 ### Otras observaciones:
 
+* Junto al flujo de estados de usuarios, hay varios flujos más relacionados aparentemente con las habilidades. No era parte de la entrega2, pero aparte de eso, no suena a que las habilidades vayan a tener un estado en el usuario, que vaya cambiando en la db. No son más cosas que simplemente se hacen click y se usan? A lo sumo guardando la fecha del último uso, para saber si se pueden o no usar, y algún contador de usos restantes?
+* En los flujos de estados del contenido, hay un par de diagramas extras que no son flujos de estados, y que me resultaron un poco confusos.
 * En sus entregas van a tener considerablemente más trabajo de frontend que los demás grupos, por lo que vamos a ir regulando para que el trabajo de backend sea un poco mejor, compensando. Pero no se cuelguen con dudas y demás, pregunten a tiempo, porque muy probablemente vayan a tener problemas que incluso para nosotros (profes) pueden llegar a ser complicados de resolver.
 
 # Grupo 2 (Running)
