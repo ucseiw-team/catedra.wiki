@@ -46,7 +46,7 @@
 |---------|--------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
-| 3       | Aprobada, pero un detalle a mejorar  | -                                     |
+| 3       | Aprobada, pero un detalle a corregir | -                                     |
 
 ### Correcciones pendientes:
 
