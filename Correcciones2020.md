@@ -87,6 +87,13 @@
 |---------|--------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | Aprobada                             | -                                     |
+| 3       | No aprobada, detalles a corregir     | -                                     |
+
+### Correcciones pendientes:
+
+* En el flujo de páginas, faltarían formas de volver/salir de la página de perfil de usuario.
+* Al crear una sala de chat, uno de los campos es "Duration", pero no especifica en qué (horas? días? etc)
+* Sería importante poder ver en algún lugar, las salas de chat a las que me uní. Para no tener que volver a buscarlas en el listado global cada vez que quiero entrar.
 
 ### Otras observaciones:
 
@@ -95,6 +102,7 @@
 * Un tema importante a pensar sería cómo evitar el spam, gente que se una a cientos de salas a postear publicidad (incluso bots), creando cuentas falsas cuando le borran sus cuentas, etc.
 * Reddit tiene la posibilidad de administrar/moderar los subreddits (el creador puede hacerlo, y puede delegarlo también).
 * Felicitaciones! primer grupo del 2020 que aprueba una entrega al primer intento! :)
+* Pregunta: no hay forma de solo ver una sala de chat sin unirse?
 
 # Grupo 6 (Campings)
 
