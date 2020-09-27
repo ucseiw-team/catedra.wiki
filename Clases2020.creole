@@ -61,11 +61,11 @@
 | Unicode y encodings                                               | T | 5 | 5 | wiki, slides, investigar |
 | Licencias de Software y de contenido                              | T | 5 | 5 | Libro (c3), investigar |
 | Modelo de datos de contenido: una tabla vs muchas                 | T | 5 | 5 | Libro (c6) |
-| Presentación y discusión: Entregas 2 y 3                          | P | 6 |   | wiki, investigar |
-| Búsqueda y urls amigables                                         | T | 7 |   | Libro (c12) |
-| Seguridad                                                         | T | 7 |   |   |
-| TDD / Integración Continua (tema extra, no se evalúa)             | T | 7 |   | (no se evalúa) |
-| Revisión avances TPs                                              | P | 8 |   |   |
+| Presentación y discusión: Entregas 2 y 3                          | P | 6 | 6 | wiki, investigar |
+| Búsqueda y urls amigables                                         | T | 7 | 7 | Libro (c12) |
+| Seguridad                                                         | T | 7 | 8 |   |
+| TDD / Integración Continua (tema extra, no se evalúa)             | T | 7 | 8 | (no se evalúa) |
+| Revisión avances TPs                                              | P | 8 | 8 |   |
 | **Semana de exámenes**                                            |   |   |   |   |
 | Escalabilidad                                                     | T | 9 |   | Libro (c11), investigar |
 | Virtualización                                                    | T | 9 |   | investigar |
