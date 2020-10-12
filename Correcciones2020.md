@@ -13,6 +13,7 @@
 
 * Al intentar comentar en un post del foro, el usuario no debería tener que elegir de un combo a cuál post quería comentar, sino que tiene que ser el post en el cual hizo click en comentar. Imaginen que esa lista va a crecer además muchísimo. Imaginen cómo sería por ejemplo en reddit, tener que elegir de un combo a qué post de reddit estabas queriendo comentar.
 * Al guardar el comentario, debería volverse al post que se estaba viendo, y no a la lista global y tener que volver a buscarlo a mano.
+* Sería muy importante mostrarle de alguna manera al usuario el tiempo que le queda para volver a pintar un pixel, o al menos un indicador de si ya puede o no hacerlo, para que no tenga que andar probando y viendo si pasa o no algo.
 
 ### Otras observaciones:
 
