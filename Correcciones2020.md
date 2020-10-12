@@ -25,21 +25,19 @@
 |---------|--------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
-| 3       | No aprobada, correcciones pendientes | -                                     |
+| 3       | No aprobada, correcciones pendientes | Aprobada                              |
 | 4       | -                                    | -                                     |
 | 5       | -                                    | -                                     |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* En el flujo de páginas de eventos, faltaría todo lo relacionado a cargar un evento. 
-* En el flujo de páginas de eventos, falta la posibilidad de volver a la lista de eventos desde el detalle de un evento en particular, y desde la subida de fotos. También faltaría la posibilidad de cancelar la subida de la foto.
-* Al cargar entrenamientos, se piden duración y tiempo estimado como números, pero en ninguna parte se aclara qué son. Días? Horas? Otra cosa?
+* Un detalle, pero en el flujod e páginas de la parte de eventos, faltan todas las acciones de guardar. Eso o pensaron en un sitio solo-lectura :p
 
 ### Otras observaciones:
 
 * Hay que tener en cuenta el riesgo de gente no profesional posteando métodos de entrenamiento que puedan afectar a la salud de otra gente. Limitamos quién postea? Se cubren legalmente de alguna forma? etc.
-* La UI en varias partes (especialmente eventos y entrenamientos) es un poco "sistema de gestión". Habría que ver cómo pensarlo, no es fácil, pero como está hoy en día me parece que no sería muy práctico para los usuarios. Y no me refiero a la cuestión de estética, de si es lindo o feo, sino a cosas de usabilidad y cómo mostrar la info (ej: una tabla para los entrenamientos).
+* La UI en varias partes (especialmente eventos y entrenamientos) es un poco "sistema de gestión". Habría que ver cómo pensarlo, no es fácil, pero como está hoy en día me parece que no sería muy práctico para los usuarios. Y no me refiero a la cuestión de estética, de si es lindo o feo, sino a cosas de usabilidad y cómo mostrar la info (ej: una tabla para los entrenamientos). La parte de eventos por ejemplo tiene más sentido :)
 * Por qué agregaron a mano un campo id_evento en el modelo de eventos? Porque es prácticamente idéntico a lo que les habría agregado django por default (como en todos los demás modelos).
 
 # Grupo 3 (Lectoescritores)
