@@ -50,7 +50,7 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | Aprobada, pero un detalle a corregir |                                       |
-| 4       | -                                    | -                                     |
+| 4       | No aprobada, detalles a corregir     | -                                     |
 | 5       | -                                    | -                                     |
 | 6       | -                                    | -                                     |
 
@@ -76,17 +76,20 @@
 | 1       | No aprobada, correcciones pendientes             | Aprobada                              |
 | 2       | No aprobada, detalles a corregir                 | Aprobada                              |
 | 3       | No aprobada, correcciones y consignas pendientes | Aprobada                              |
-| 4       | -                                                | -                                     |
+| 4       | No aprobada, detalles a corregir                 | -                                     |
 | 5       | -                                                | -                                     |
 | 6       | -                                                | -                                     |
 
 ### Correcciones pendientes:
 
 * Veo que puede indicar a quién seguimos y a quién no, pero la funcionalidad de seguir implicaba que en alguna parte uno vea las cosas de las personas a las que sigue. No pudimos encontrar eso, está muy escondido? Si no estaba y fue mal entendido respecto a hasta qué parte de la feature hacía falta hacer, acordemos que esté entonces para la próxima entrega.
+* Al mostrar la receta, sería importante separar o distinguir de alguna forma la sección de ingredientes vs la sección de la receta en sí, ya que se la piden como cosas separadas al usuario.
+* Sería práctico poder entrar a la receta haciendo click en su nombre, en lugar de tener que buscar el link medio escondido abajo de todo.
 
 ### Otras observaciones:
 
 * En el escenario de uso del moderador, no es tan cárlo *cómo* hacen las cosas que dice que van a hacer (ej: el moderador, dónde ve esas cosas? cómo banea? etc). Igualmente se lo consideramos aprobado, pero como consejo, es buena idea tratar de pensar esas cosas para saber qué es el trabajo que hay que hacer en el sitio (ej: darse cuenta de que hace falta un panel de moderación, etc).
+* Espero que les guste la receta familiar que subí (usuario foobar2). Es un secreto guardado por generaciones (dos generaciones, mi papá y yo. Y tampoco tan secreto porque le contamos a gente)
 
 # Grupo 5 (Salas de chat)
 
@@ -95,13 +98,16 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | Aprobada                             |                                       |
 | 3       | No aprobada, detalles a corregir     | Aprobada                              |
-| 4       | -                                    | -                                     |
+| 4       | No aprobada, correcciones pendientes | -                                     |
 | 5       | -                                    | -                                     |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* -
+* Hay algún problema con uno de los chats, el "lets test", ya que cuando posteo un mensaje no se ve en mi propia ventana. Tengo que refrescar la pantalla para verlo, y además muchas veces aparecen desordenados, hay algunos comentarios que quedan siempre debajo por más que son viejos. Pero hasta donde pude ver, me pasa solo en ese chat.
+* Si los datos de login no son correctos, el form no lo indica de ninguna manera.
+* Debajo del chat hay dos inputs para subir archivos, pero no queda claro para qué es cada uno, si son cosas diferentes o no.
+* Al estar dentro de una sala de chat, sería importante ver el nombre de esa sala de chat.
 
 ### Otras observaciones:
 
@@ -119,19 +125,22 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | No aprobada, correcciones pendientes | Aprobada                              |
-| 4       | -                                    | -                                     |
+| 4       | No aprobada, detalles a corregir     | -                                     |
 | 5       | -                                    | -                                     |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* -
+* En un update reciente se rompió un poquito lo de los mensajes en la barra de arriba. Ahora es imposible cerrarlos, en su lugar al hacer click en la cruz, se despliega el menú de login.
+* Pareciera que el usuario que solicita una reserva no está recibiendo ningún tipo de notificación cuando la reserva es aceptada o rechazada. O no lo estoy encontrando?
+* Al crear una reserva, la web se recarga y sigue en el formulario de solicitar reserva, con todos los datos (y si vuelvo a hacer click en el submit, se vuelve a mandar otra solicitud nnueva). Lo ideal sería llevarlo a algún otro lado, con alguna indicación de que su reserva fue realizada. Quizás solucionar esto junto con lo anterior, teniendo una sección de "mis pedidos de reserva", donde las vea con su estado?
 
 ### Otras observaciones:
 
 * Genial que ya están indagando en cómo darle estilo :)
 * Bien ahí usando messages para el mensaje del mail de activación de la cuenta, recuérdenme comentarle al resto de los grupos.
 * Me llevó tiempo, pero recién ahora caigo el por qué del nombre, es genial :D
+* http://vivisencarpa.herokuapp.com/foro/tema/2/ (hilo completo)
 
 # Grupo 7 (Comunidades educativas)
 
@@ -139,8 +148,8 @@
 |---------|--------------------------------------------------|---------------------------------------|---------------------------------------------|
 | 1       | No aprobada, correcciones pendientes             | Aprobada                              |                                             |
 | 2       | No aprobada, faltan items                        | Aprobada                              |                                             |
-| 3       | No aprobada, correcciones y consignas pendientes | No aprobada                           | -                                           |
-| 4       | -                                                | -                                     |                                             |
+| 3       | No aprobada, correcciones y consignas pendientes | No aprobada, correcciones pendientes  | -                                           |
+| 4       | No aprobada, correcciones pendientes             | -                                     |                                             |
 | 5       | -                                                | -                                     |                                             |
 | 6       | -                                                | -                                     |                                             |
 
@@ -150,4 +159,5 @@
 * El modelo de datos del contenido subido a la wiki es casi ilegible. Usen más pixeles :)
 * El uso de inputs de texto en modo solo lectura es bastante confuso para los usuarios. Piensen en cualquier sitio que usan normalmente: siempre que se muestra texto de solo lectura, no se hace en un input. Esto sigue pendiente.
 * El mecanismo para solicitar ponerse en contacto no permite ponerse en contacto. Le envía un mail al otro usuario diciéndole "xx quiere ponerse en contacto con vos", pero no le dan ningún dato sobre cómo ponerse en contacto. Ni el mail o teléfono, ni un link al perfil o algo donde poder ver esa info, etc. Así que el otro usuario no tiene forma de contactarse en respuesta.
-*  Por otra parte, les pedimos algún mecanismo para poder solicitar el servicio y luego poder aceptar o rechazarlo. Los mails, como dijimos, podían usarse como mecanismo de alerta. Pero falta el mecanismo para poder aceptar o rechazar la solicitud.
+* Por otra parte, les pedimos algún mecanismo para poder solicitar el servicio y luego poder aceptar o rechazarlo. Los mails, como dijimos, podían usarse como mecanismo de alerta. Pero falta el mecanismo para poder aceptar o rechazar la solicitud.
+* Faltarían poder filtrar por ubicación geográfica.
