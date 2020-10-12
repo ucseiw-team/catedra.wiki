@@ -77,11 +77,7 @@
 
 ### Correcciones pendientes:
 
-* Al editar el perfil, el usuario tiene un montón de campos que no debería para nada ver: se puede auto convertir en super usuario, se puede auto otorgar permisos, cambiar la fecha de login, etc.
-* Falta la funcionalidad de poder seguir a usuarios.
-* En el diagrama de flujo de estados, la flecha de la acción en la que el usuario elimina una receta, debería salir del estado "Activa", ya que es el estado en el que estaría dicha receta antes de ser eliminada. 
-* El mismo problema se ve en el diagrama de flujos del estado de seguidor. 
-* Y también en el del usuario, pero en esta entrega no era necesario hacer el diagrama de flujo de estados de usuarios, que ya era parte de la entrega anterior. Pero al mismo tiempo veo que sacaron ese flujo de estados de la otra entrega, y dejaron en su lugar algo que no es un flujo de estados.
+* Veo que puede indicar a quién seguimos y a quién no, pero la funcionalidad de seguir implicaba que en alguna parte uno vea las cosas de las personas a las que sigue. No pudimos encontrar eso, está muy escondido? Si no estaba, debería estar entonces para la próxima entrega.
 
 ### Otras observaciones:
 
