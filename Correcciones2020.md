@@ -46,7 +46,7 @@
 |---------|--------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
-| 3       | Aprobada, pero un detalle a corregir | -                                     |
+| 3       | Aprobada, pero un detalle a corregir |                                       |
 | 4       | -                                    | -                                     |
 | 5       | -                                    | -                                     |
 | 6       | -                                    | -                                     |
@@ -89,16 +89,14 @@
 |---------|--------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | Aprobada                             |                                       |
-| 3       | No aprobada, detalles a corregir     | -                                     |
+| 3       | No aprobada, detalles a corregir     | Aprobada                              |
 | 4       | -                                    | -                                     |
 | 5       | -                                    | -                                     |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* En el flujo de páginas, faltarían formas de volver/salir de la página de perfil de usuario.
-* Al crear una sala de chat, uno de los campos es "Duration", pero no especifica en qué (horas? días? etc)
-* Sería importante poder ver en algún lugar, las salas de chat a las que me uní. Para no tener que volver a buscarlas en el listado global cada vez que quiero entrar.
+* -
 
 ### Otras observaciones:
 
