@@ -57,6 +57,8 @@
 ### Correcciones pendientes:
 
 * Los números de seguidores y seguidos no parecieran ser correctos (por ejemplo, seguí a una persona y en *su* perfil ahora seguidos dice 1).
+* Detalle: la puntuación media que se muestra debería estar redondeada a un decimal o quizás a entero.
+* Interesante la detección de lectura, ya pueden sacar el alert. Pero con que se le indique al usuario nos rereferíamos a que pueda saber qué cosas ya leyó y qué cosas no, para saber qué cosas tiene pendientes de leer (por ejemplo, en la lista de la home resaltar de alguna forma las cosas no leídas, etc).
 
 ### Otras observaciones:
 
