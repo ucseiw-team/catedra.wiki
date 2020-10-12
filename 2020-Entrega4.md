@@ -19,7 +19,7 @@
 
 ### Grupo 3 
 
-- Permitir postear reviews de escritos (con algún mecanismo de puntaje incluído).
+- Permitir postear reviews de libros (con algún mecanismo de puntaje incluído).
 - Permitir postear comentarios tanto en los escritos y como en las reviews. 
 - Que se registre e indique de alguna forma al usuario, qué escritos ya ha leído.
 
