@@ -68,6 +68,7 @@
 * En los escenario de uso de usuarios reviewer y moderador, pasa lo que pasaba con el del usuario lector antes: no es tan cárlo *cómo* hacen las cosas que dice que van a hacer (ej: el moderador, dónde ve esas cosas? cómo banea? etc). Igualmente se los consideramos aprobados, pero como consejo, es buena idea tratar de pensar esas cosas para saber qué es el trabajo que hay que hacer en el sitio (ej: darse cuenta de que hace falta un panel de moderación, etc).
 * Genial que implementaron login con la cuenta de Google!
 * Quién es el usuario "unidad_de_simulacion_militar_latina"???
+* Me esmeré en uno de los comentarios.
 
 # Grupo 4 (Recetas)
 
