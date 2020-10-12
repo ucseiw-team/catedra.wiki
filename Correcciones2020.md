@@ -145,3 +145,4 @@
 * El modelo de datos del contenido subido a la wiki es casi ilegible. Usen más pixeles :)
 * El uso de inputs de texto en modo solo lectura es bastante confuso para los usuarios. Piensen en cualquier sitio que usan normalmente: siempre que se muestra texto de solo lectura, no se hace en un input. Esto sigue pendiente.
 * El mecanismo para solicitar ponerse en contacto no permite ponerse en contacto. Le envía un mail al otro usuario diciéndole "xx quiere ponerse en contacto con vos", pero no le dan ningún dato sobre cómo ponerse en contacto. Ni el mail o teléfono, ni un link al perfil o algo donde poder ver esa info, etc. Así que el otro usuario no tiene forma de contactarse en respuesta.
+*  Por otra parte, les pedimos algún mecanismo para poder solicitar el servicio y luego poder aceptar o rechazarlo. Los mails, como dijimos, podían usarse como mecanismo de alerta. Pero falta el mecanismo para poder aceptar o rechazar la solicitud.
