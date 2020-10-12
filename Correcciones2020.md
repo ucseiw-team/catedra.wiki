@@ -5,6 +5,9 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | No aprobada, correcciones pendientes | -                                     |
+| 4       | -                                    | -                                     |
+| 5       | -                                    | -                                     |
+| 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
@@ -27,6 +30,9 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | No aprobada, correcciones pendientes | -                                     |
+| 4       | -                                    | -                                     |
+| 5       | -                                    | -                                     |
+| 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
@@ -47,6 +53,9 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | Aprobada, pero un detalle a corregir | -                                     |
+| 4       | -                                    | -                                     |
+| 5       | -                                    | -                                     |
+| 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
@@ -68,6 +77,9 @@
 | 1       | No aprobada, correcciones pendientes             | Aprobada                              |
 | 2       | No aprobada, detalles a corregir                 | Aprobada                              |
 | 3       | No aprobada, correcciones y consignas pendientes | -                                     |
+| 4       | -                                                | -                                     |
+| 5       | -                                                | -                                     |
+| 6       | -                                                | -                                     |
 
 ### Correcciones pendientes:
 
@@ -88,6 +100,9 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | Aprobada                             |                                       |
 | 3       | No aprobada, detalles a corregir     | -                                     |
+| 4       | -                                    | -                                     |
+| 5       | -                                    | -                                     |
+| 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
@@ -111,6 +126,9 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | No aprobada, correcciones pendientes | -                                     |
+| 4       | -                                    | -                                     |
+| 5       | -                                    | -                                     |
+| 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
@@ -130,6 +148,9 @@
 | 1       | No aprobada, correcciones pendientes             | Aprobada                              |
 | 2       | No aprobada, faltan items                        | Aprobada                              |
 | 3       | No aprobada, correcciones y consignas pendientes | -                                     |
+| 4       | -                                                | -                                     |
+| 5       | -                                                | -                                     |
+| 6       | -                                                | -                                     |
 
 ### Correcciones pendientes:
 
