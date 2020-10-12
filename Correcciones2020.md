@@ -53,7 +53,7 @@
 
 ### Correcciones pendientes:
 
-* Sería importante que las cosas que son links o botones, se diferencien un poco mejor de lo que es texto. Por ejemplo, al ver el detalle de un escrito, los links de editar, publicar, etc, se re confunden con el texto mismo del escrito.
+* Los números de seguidores y seguidos no parecieran ser correctos (por ejemplo, seguí a una persona y en *su* perfil ahora seguidos dice 1).
 
 ### Otras observaciones:
 
