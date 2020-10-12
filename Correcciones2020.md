@@ -70,14 +70,14 @@
 |---------|--------------------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes             | Aprobada                              |
 | 2       | No aprobada, detalles a corregir                 | Aprobada                              |
-| 3       | No aprobada, correcciones y consignas pendientes | -                                     |
+| 3       | No aprobada, correcciones y consignas pendientes | Aprobada                              |
 | 4       | -                                                | -                                     |
 | 5       | -                                                | -                                     |
 | 6       | -                                                | -                                     |
 
 ### Correcciones pendientes:
 
-* Veo que puede indicar a quién seguimos y a quién no, pero la funcionalidad de seguir implicaba que en alguna parte uno vea las cosas de las personas a las que sigue. No pudimos encontrar eso, está muy escondido? Si no estaba, debería estar entonces para la próxima entrega.
+* Veo que puede indicar a quién seguimos y a quién no, pero la funcionalidad de seguir implicaba que en alguna parte uno vea las cosas de las personas a las que sigue. No pudimos encontrar eso, está muy escondido? Si no estaba y fue mal entendido respecto a hasta qué parte de la feature hacía falta hacer, acordemos que esté entonces para la próxima entrega.
 
 ### Otras observaciones:
 
