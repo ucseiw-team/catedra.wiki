@@ -113,15 +113,14 @@
 |---------|--------------------------------------|---------------------------------------|
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
-| 3       | No aprobada, correcciones pendientes | -                                     |
+| 3       | No aprobada, correcciones pendientes | Aprobada                              |
 | 4       | -                                    | -                                     |
 | 5       | -                                    | -                                     |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* Las restricciones del tamaño de imagen para el banner son bastante restrictivas, te fuerzan a subir imagenes en bastante mala resolución.
-* Faltaría la funcionalidad de reviews de campings. O si los comentarios se van a utilizar para eso, entonces agregarles un poco más de capacidad: que se pueda puntuar de alguna forma, que se pueda poner un texto más largo, etc.
+* -
 
 ### Otras observaciones:
 
@@ -131,19 +130,18 @@
 
 # Grupo 7 (Comunidades educativas)
 
-| Entrega | Estado en la primer fecha                        | Estado en la segunda fecha            |
-|---------|--------------------------------------------------|---------------------------------------|
-| 1       | No aprobada, correcciones pendientes             | Aprobada                              |
-| 2       | No aprobada, faltan items                        | Aprobada                              |
-| 3       | No aprobada, correcciones y consignas pendientes | -                                     |
-| 4       | -                                                | -                                     |
-| 5       | -                                                | -                                     |
-| 6       | -                                                | -                                     |
+| Entrega | Estado en la primer fecha                        | Estado en la segunda fecha            | Estado en extensión extraordinaria (solo 1) |
+|---------|--------------------------------------------------|---------------------------------------|---------------------------------------------|
+| 1       | No aprobada, correcciones pendientes             | Aprobada                              |                                             |
+| 2       | No aprobada, faltan items                        | Aprobada                              |                                             |
+| 3       | No aprobada, correcciones y consignas pendientes | No aprobada                           | -                                           |
+| 4       | -                                                | -                                     |                                             |
+| 5       | -                                                | -                                     |                                             |
+| 6       | -                                                | -                                     |                                             |
 
 ### Correcciones pendientes:
 
-* Falta el flujo de estados del contenido.
-* Cuando el usuario entra a cualquier publicación, siempre ve el botón de editar, aunque no sea suya (no debería verlo). Y dispara un error si es usado.
-* El uso de inputs de texto en modo solo lectura es bastante confuso para los usuarios. Piensen en cualquier sitio que usan normalmente: siempre que se muestra texto de solo lectura, no se hace en un input.
-* No existe mecanismo para solicitar la prestación del servicio (se pedía en la consigna).
-* Al ver cualquier publicación, siempre aparece un recuadro con la información de contacto del usuario logueado (no de quien posteó la publicación, sino de mi mismo). Es un error y querían mostrar la información del autor? Si es así, no es muy buena idea, estarían haciendo públicos datos privados de todos los usuarios que posteen servicios. Mejor sería que exista algún mecanismo para ponerse en contacto dentro del sitio mismo.
+* En el flujo de estados del contenido, dice que cuando el admin elimina la publicación la misma pasa a activa. Eso es correcto? No suena a que tenga mucho sentido.
+* El modelo de datos del contenido subido a la wiki es casi ilegible. Usen más pixeles :)
+* El uso de inputs de texto en modo solo lectura es bastante confuso para los usuarios. Piensen en cualquier sitio que usan normalmente: siempre que se muestra texto de solo lectura, no se hace en un input. Esto sigue pendiente.
+* El mecanismo para solicitar ponerse en contacto no permite ponerse en contacto. Le envía un mail al otro usuario diciéndole "xx quiere ponerse en contacto con vos", pero no le dan ningún dato sobre cómo ponerse en contacto. Ni el mail o teléfono, ni un link al perfil o algo donde poder ver esa info, etc. Así que el otro usuario no tiene forma de contactarse en respuesta.
