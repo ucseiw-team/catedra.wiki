@@ -5,13 +5,14 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | No aprobada, correcciones pendientes | Aprobada                              |
-| 4       | -                                    | -                                     |
+| 4       | No aprobada, detalles a corregir     | -                                     |
 | 5       | -                                    | -                                     |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* -
+* Al intentar comentar en un post del foro, el usuario no debería tener que elegir de un combo a cuál post quería comentar, sino que tiene que ser el post en el cual hizo click en comentar. Imaginen que esa lista va a crecer además muchísimo. Imaginen cómo sería por ejemplo en reddit, tener que elegir de un combo a qué post de reddit estabas queriendo comentar.
+* Al guardar el comentario, debería volverse al post que se estaba viendo, y no a la lista global y tener que volver a buscarlo a mano.
 
 ### Otras observaciones:
 
@@ -26,12 +27,13 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | No aprobada, correcciones pendientes | Aprobada                              |
-| 4       | -                                    | -                                     |
+| 4       | No aprobada, detalles a corregir     | -                                     |
 | 5       | -                                    | -                                     |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
+* Sería mucho más práctico si al estar en una categoría dentro del foro, el usuario pudiese ahí mismo hacer click en un botón para crear un tema en esa categoría. Como está hoy es bastante poco intuitivo, al punto de que casi lo doy por no hecho, por lo escondida que estaba la feature ;) Imaginen esto: están en muchos grupos de facebook, no? Cómo sería de práctico que para postear un nuevo post en un grupo de facebook que están viendo en este momento, tuviesen que salir del grupo e ir a "mis posts", scrollear hasta abajo de todo, "nuevo post", y ahí elegir de vuelta para qué grupo era que querían postear, eligiendo de un combo. Si lo que los complicó es cómo armar un form con la categoría oculta y ya elegida, avisen y los ayudamos!
 * Un detalle, pero en el flujod e páginas de la parte de eventos, faltan todas las acciones de guardar. Eso o pensaron en un sitio solo-lectura :p
 
 ### Otras observaciones:
