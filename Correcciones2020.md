@@ -147,14 +147,20 @@
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | No aprobada, correcciones pendientes | Aprobada                              |
 | 4       | No aprobada, detalles a corregir     | -                                     |
-| 5       | -                                    | -                                     |
+| 5       | No aprobada, faltan items            | -                                     |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* En un update reciente se rompió un poquito lo de los mensajes en la barra de arriba. Ahora es imposible cerrarlos, en su lugar al hacer click en la cruz, se despliega el menú de login.
-* Pareciera que el usuario que solicita una reserva no está recibiendo ningún tipo de notificación cuando la reserva es aceptada o rechazada. O no lo estoy encontrando?
-* Al crear una reserva, la web se recarga y sigue en el formulario de solicitar reserva, con todos los datos (y si vuelvo a hacer click en el submit, se vuelve a mandar otra solicitud nnueva). Lo ideal sería llevarlo a algún otro lado, con alguna indicación de que su reserva fue realizada. Quizás solucionar esto junto con lo anterior, teniendo una sección de "mis pedidos de reserva", donde las vea con su estado?
+
+
+* [E5] El proyecto localmente falla al actualizar o crear el índice de búsqueda de texto, por lo que no pude probar la búsqueda de texto completo (dispara esto: http://linkode.org/#iy0liaHuJVLNWN3KWU5zc5, probablemente porque en el directorio "Sitio" tienen una S mayúscula mientras que la app se llama "sitio" con minúscula). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
+* [E5] El listado de denuncias no estaría funcionando, o no está terminado, porque siempre está vacío.
+* [E4] En un update reciente se rompió un poquito lo de los mensajes en la barra de arriba. Ahora es imposible cerrarlos, en su lugar al hacer click en la cruz, se despliega el menú de login.
+* [E4] Pareciera que el usuario que solicita una reserva no está recibiendo ningún tipo de notificación cuando la reserva es aceptada o rechazada. O no lo estoy encontrando?
+* [E4] Al crear una reserva, la web se recarga y sigue en el formulario de solicitar reserva, con todos los datos (y si vuelvo a hacer click en el submit, se vuelve a mandar otra solicitud nnueva). Lo ideal sería llevarlo a algún otro lado, con alguna indicación de que su reserva fue realizada. Quizás solucionar esto junto con lo anterior, teniendo una sección de "mis pedidos de reserva", donde las vea con su estado?
+* [General] En la parte de foro, los comentarios tienen unos textos de debug que seguro no deberían verse ("esto lo imprimo para ver nomás").
+* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), varios virtualenvs (`env`, `venv`) y archivos de config de editores (`.idea`, `.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 
 ### Otras observaciones:
 
