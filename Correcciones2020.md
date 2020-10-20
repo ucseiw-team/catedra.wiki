@@ -11,7 +11,7 @@
 
 ### Correcciones pendientes:
 
-* [E5] Falta algún mecanismo para que los moderadores o administradores puedan actuar frente a las denuncias. Si quieren usar el admin, faltan links para acceder, y customizarlo para que sea usable.
+* [E5] Falta algún mecanismo para que los moderadores o administradores puedan listar las denuncias y decidir qué hacer con cada una.
 * [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con un error de que no está definida la SECRET_KEY). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
 * [E4] Al intentar comentar en un post del foro, el usuario no debería tener que elegir de un combo a cuál post quería comentar, sino que tiene que ser el post en el cual hizo click en comentar. Imaginen que esa lista va a crecer además muchísimo. Imaginen cómo sería por ejemplo en reddit, tener que elegir de un combo a qué post de reddit estabas queriendo comentar.
 * [E4] Al guardar el comentario, debería volverse al post que se estaba viendo, y no a la lista global y tener que volver a buscarlo a mano.
@@ -88,19 +88,24 @@
 | 2       | No aprobada, detalles a corregir                 | Aprobada                              |
 | 3       | No aprobada, correcciones y consignas pendientes | Aprobada                              |
 | 4       | No aprobada, detalles a corregir                 | -                                     |
-| 5       | -                                                | -                                     |
+| 5       | No aprobada, faltan items                        | -                                     |
 | 6       | -                                                | -                                     |
 
 ### Correcciones pendientes:
 
-* Veo que puede indicar a quién seguimos y a quién no, pero la funcionalidad de seguir implicaba que en alguna parte uno vea las cosas de las personas a las que sigue. No pudimos encontrar eso, está muy escondido? Si no estaba y fue mal entendido respecto a hasta qué parte de la feature hacía falta hacer, acordemos que esté entonces para la próxima entrega.
-* Al mostrar la receta, sería importante separar o distinguir de alguna forma la sección de ingredientes vs la sección de la receta en sí, ya que se la piden como cosas separadas al usuario.
-* Sería práctico poder entrar a la receta haciendo click en su nombre, en lugar de tener que buscar el link medio escondido abajo de todo.
+* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con un error de una dependencia faltante, incluso después de haber instalado el requirements.txt: "jet"). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
+* [E5] Falta algún mecanismo para que los moderadores o administradores puedan listar las denuncias y decidir qué hacer con cada una.
+* [E5] Es posible autodenunciarse, cosa que es rara. Revisen si querían hacerlo de verdad, o si es un bug.
+* [E4] Veo que puede indicar a quién seguimos y a quién no, pero la funcionalidad de seguir implicaba que en alguna parte uno vea las cosas de las personas a las que sigue. No pudimos encontrar eso, está muy escondido? Si no estaba y fue mal entendido respecto a hasta qué parte de la feature hacía falta hacer, acordemos que esté entonces para la próxima entrega.
+* [E4] Al mostrar la receta, sería importante separar o distinguir de alguna forma la sección de ingredientes vs la sección de la receta en sí, ya que se la piden como cosas separadas al usuario.
+* [E4] Sería práctico poder entrar a la receta haciendo click en su nombre, en lugar de tener que buscar el link medio escondido abajo de todo.
+* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.idea`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 
 ### Otras observaciones:
 
 * En el escenario de uso del moderador, no es tan cárlo *cómo* hacen las cosas que dice que van a hacer (ej: el moderador, dónde ve esas cosas? cómo banea? etc). Igualmente se lo consideramos aprobado, pero como consejo, es buena idea tratar de pensar esas cosas para saber qué es el trabajo que hay que hacer en el sitio (ej: darse cuenta de que hace falta un panel de moderación, etc).
 * Espero que les guste la receta familiar que subí (usuario foobar2). Es un secreto guardado por generaciones (dos generaciones, mi papá y yo. Y tampoco tan secreto porque le contamos a gente)
+* Muy buena la decisión de customizar así el admin!
 
 # Grupo 5 (Salas de chat)
 
