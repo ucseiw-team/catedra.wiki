@@ -57,14 +57,18 @@
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | Aprobada, pero un detalle a corregir |                                       |
 | 4       | No aprobada, detalles a corregir     | -                                     |
-| 5       | -                                    | -                                     |
+| 5       | No aprobada, faltan items            | -                                     |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* Los números de seguidores y seguidos no parecieran ser correctos (por ejemplo, seguí a una persona y en *su* perfil ahora seguidos dice 1).
-* Detalle: la puntuación media que se muestra debería estar redondeada a un decimal o quizás a entero.
-* Interesante la detección de lectura, ya pueden sacar el alert. Pero con que se le indique al usuario nos rereferíamos a que pueda saber qué cosas ya leyó y qué cosas no, para saber qué cosas tiene pendientes de leer (por ejemplo, en la lista de la home resaltar de alguna forma las cosas no leídas, etc).
+* [E5] Al administrar las denuncias no es posible ver los motivos y explicaciones que les solicitan a los usuarios al denunciar.
+* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla pidiendo autenticarse a una db postgres). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt), con lo que deberían dejar que por default use sqlite localmente (pueden después tener sus propios settings locales pisando eso para usar postgres si prefieren).
+* [E4] Los números de seguidores y seguidos no parecieran ser correctos (por ejemplo, seguí a una persona y en *su* perfil ahora seguidos dice 1).
+* [E4] Detalle: la puntuación media que se muestra debería estar redondeada a un decimal o quizás a entero.
+* [E4] Interesante la detección de lectura, ya pueden sacar el alert. Pero con que se le indique al usuario nos rereferíamos a que pueda saber qué cosas ya leyó y qué cosas no, para saber qué cosas tiene pendientes de leer (por ejemplo, en la lista de la home resaltar de alguna forma las cosas no leídas, etc).
+* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
+* [General] Se está rompiendo el editor de texto para los comentarios, expandiéndose fuera de su columna y quedando detrás de la columna lateral.
 
 ### Otras observaciones:
 
