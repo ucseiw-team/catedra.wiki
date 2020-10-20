@@ -11,12 +11,12 @@
 
 ### Correcciones pendientes:
 
+* [General] Tienen archivos `.pyc` y directorios `__pycache__` agregados al repo. Esas cosas no se tienen que agregar al repo, son caches locales de cada máquina, y generan problemas a la hora de trabajar en otras máquinas.
 * [E5] Falta algún mecanismo para que los moderadores o administradores puedan listar las denuncias y decidir qué hacer con cada una.
 * [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con este error: http://linkode.org/#dIaSINV93QEfub0ZALRDx6 que seguramente pueden resolver poniendo un valor que funcione como default si no existe la variable de entorno). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
 * [E4] Al intentar comentar en un post del foro, el usuario no debería tener que elegir de un combo a cuál post quería comentar, sino que tiene que ser el post en el cual hizo click en comentar. Imaginen que esa lista va a crecer además muchísimo. Imaginen cómo sería por ejemplo en reddit, tener que elegir de un combo a qué post de reddit estabas queriendo comentar.
 * [E4] Al guardar el comentario, debería volverse al post que se estaba viendo, y no a la lista global y tener que volver a buscarlo a mano.
 * [E4] Sería muy importante mostrarle de alguna manera al usuario el tiempo que le queda para volver a pintar un pixel, o al menos un indicador de si ya puede o no hacerlo, para que no tenga que andar probando y viendo si pasa o no algo.
-* [General] Tienen archivos `.pyc` y directorios `__pycache__` agregados al repo. Esas cosas no se tienen que agregar al repo, son caches locales de cada máquina, y generan problemas a la hora de trabajar en otras máquinas.
 
 ### Otras observaciones:
 
@@ -38,10 +38,10 @@
 
 ### Correcciones pendientes:
 
+* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 * [E5] Desapareció nuestro usuario admin (seia2020), con lo que no pude corregir todo lo referido a cómo el administrador o moderador consulta y reacciona a las denuncias.
 * [E4] Sería mucho más práctico si al estar en una categoría dentro del foro, el usuario pudiese ahí mismo hacer click en un botón para crear un tema en esa categoría. Como está hoy es bastante poco intuitivo, al punto de que casi lo doy por no hecho, por lo escondida que estaba la feature ;) Imaginen esto: están en muchos grupos de facebook, no? Cómo sería de práctico que para postear un nuevo post en un grupo de facebook que están viendo en este momento, tuviesen que salir del grupo e ir a "mis posts", scrollear hasta abajo de todo, "nuevo post", y ahí elegir de vuelta para qué grupo era que querían postear, eligiendo de un combo. Si lo que los complicó es cómo armar un form con la categoría oculta y ya elegida, avisen y los ayudamos!
 * [E4] Un detalle, pero en el flujo de páginas de la parte de eventos, faltan todas las acciones de guardar. Eso o pensaron en un sitio solo-lectura :p
-* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 
 ### Otras observaciones:
 
@@ -62,13 +62,13 @@
 
 ### Correcciones pendientes:
 
+* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
+* [General] Se está rompiendo el editor de texto para los comentarios, expandiéndose fuera de su columna y quedando detrás de la columna lateral.
 * [E5] Al administrar las denuncias no es posible ver los motivos y explicaciones que les solicitan a los usuarios al denunciar.
 * [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla de esta forma: http://linkode.org/#WfQ7wUgvvFDMnjta8lWlI3 , está pidiendo autenticarse a una db postgres que yo no tengo en mi máquina). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt), con lo que deberían dejar que por default use sqlite localmente (pueden después tener sus propios settings locales pisando eso para usar postgres si prefieren).
 * [E4] Los números de seguidores y seguidos no parecieran ser correctos (por ejemplo, seguí a una persona y en *su* perfil ahora seguidos dice 1).
 * [E4] Detalle: la puntuación media que se muestra debería estar redondeada a un decimal o quizás a entero.
 * [E4] Interesante la detección de lectura, ya pueden sacar el alert. Pero con que se le indique al usuario nos rereferíamos a que pueda saber qué cosas ya leyó y qué cosas no, para saber qué cosas tiene pendientes de leer (por ejemplo, en la lista de la home resaltar de alguna forma las cosas no leídas, etc).
-* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
-* [General] Se está rompiendo el editor de texto para los comentarios, expandiéndose fuera de su columna y quedando detrás de la columna lateral.
 
 ### Otras observaciones:
 
@@ -93,13 +93,13 @@
 
 ### Correcciones pendientes:
 
+* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.idea`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 * [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con este error: http://linkode.org/#oSLOn9nLJmrVo7MxMW7Qh2 , es una dependencia faltante, incluso después de haber instalado el requirements.txt: "jet"). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
 * [E5] Falta algún mecanismo para que los moderadores o administradores puedan listar las denuncias y decidir qué hacer con cada una.
 * [E5] Es posible autodenunciarse, cosa que es rara. Revisen si querían hacerlo de verdad, o si es un bug.
 * [E4] Veo que puede indicar a quién seguimos y a quién no, pero la funcionalidad de seguir implicaba que en alguna parte uno vea las cosas de las personas a las que sigue. No pudimos encontrar eso, está muy escondido? Si no estaba y fue mal entendido respecto a hasta qué parte de la feature hacía falta hacer, acordemos que esté entonces para la próxima entrega.
 * [E4] Al mostrar la receta, sería importante separar o distinguir de alguna forma la sección de ingredientes vs la sección de la receta en sí, ya que se la piden como cosas separadas al usuario.
 * [E4] Sería práctico poder entrar a la receta haciendo click en su nombre, en lugar de tener que buscar el link medio escondido abajo de todo.
-* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.idea`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 
 ### Otras observaciones:
 
@@ -152,15 +152,13 @@
 
 ### Correcciones pendientes:
 
-
-
+* [General] En la parte de foro, los comentarios tienen unos textos de debug que seguro no deberían verse ("esto lo imprimo para ver nomás").
+* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), varios virtualenvs (`env`, `venv`) y archivos de config de editores (`.idea`, `.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 * [E5] El proyecto localmente falla al actualizar o crear el índice de búsqueda de texto, por lo que no pude probar la búsqueda de texto completo (falla con este error: http://linkode.org/#iy0liaHuJVLNWN3KWU5zc5, probablemente porque en el directorio "Sitio" tienen una S mayúscula mientras que la app se llama "sitio" con minúscula). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
 * [E5] El listado de denuncias no estaría funcionando, o no está terminado, porque siempre está vacío.
 * [E4] En un update reciente se rompió un poquito lo de los mensajes en la barra de arriba. Ahora es imposible cerrarlos, en su lugar al hacer click en la cruz, se despliega el menú de login.
 * [E4] Pareciera que el usuario que solicita una reserva no está recibiendo ningún tipo de notificación cuando la reserva es aceptada o rechazada. O no lo estoy encontrando?
 * [E4] Al crear una reserva, la web se recarga y sigue en el formulario de solicitar reserva, con todos los datos (y si vuelvo a hacer click en el submit, se vuelve a mandar otra solicitud nnueva). Lo ideal sería llevarlo a algún otro lado, con alguna indicación de que su reserva fue realizada. Quizás solucionar esto junto con lo anterior, teniendo una sección de "mis pedidos de reserva", donde las vea con su estado?
-* [General] En la parte de foro, los comentarios tienen unos textos de debug que seguro no deberían verse ("esto lo imprimo para ver nomás").
-* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), varios virtualenvs (`env`, `venv`) y archivos de config de editores (`.idea`, `.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 
 ### Otras observaciones:
 
@@ -177,14 +175,17 @@
 | 2       | No aprobada, faltan items                        | Aprobada                              |                                             |
 | 3       | No aprobada, correcciones y consignas pendientes | No aprobada, correcciones pendientes  | -                                           |
 | 4       | No aprobada, correcciones pendientes             | -                                     |                                             |
-| 5       | -                                                | -                                     |                                             |
+| 5       | No aprobada, faltan items                        | -                                     |                                             |
 | 6       | -                                                | -                                     |                                             |
 
 ### Correcciones pendientes:
 
-* En el flujo de estados del contenido, dice que cuando el admin elimina la publicación la misma pasa a activa. Eso es correcto? No suena a que tenga mucho sentido.
-* El modelo de datos del contenido subido a la wiki es casi ilegible. Usen más pixeles :)
-* El uso de inputs de texto en modo solo lectura es bastante confuso para los usuarios. Piensen en cualquier sitio que usan normalmente: siempre que se muestra texto de solo lectura, no se hace en un input. Esto sigue pendiente.
-* El mecanismo para solicitar ponerse en contacto no permite ponerse en contacto. Le envía un mail al otro usuario diciéndole "xx quiere ponerse en contacto con vos", pero no le dan ningún dato sobre cómo ponerse en contacto. Ni el mail o teléfono, ni un link al perfil o algo donde poder ver esa info, etc. Así que el otro usuario no tiene forma de contactarse en respuesta.
-* Por otra parte, les pedimos algún mecanismo para poder solicitar el servicio y luego poder aceptar o rechazarlo. Los mails, como dijimos, podían usarse como mecanismo de alerta. Pero falta el mecanismo para poder aceptar o rechazar la solicitud.
-* Faltarían poder filtrar por ubicación geográfica.
+* [General] Tienen los índices de whoosh (`whoosh_index`) agregados al repo. Esas cosas no se tienen que agregar al repo, son datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
+* [E5] Está fallando la registración en el sitio con un error de SMTP de gmail (revisen el consejo que dimos en el grupo de google respecto a cómo manejar la password de la cuenta de mail, para que no les estén bloqueando todo el tiempo el envío de mails). Esto impidió corregir todo lo referido a moderación.
+* [E5] La búsqueda de texto está solo permitiendo buscar por título de la publicación, y no por su contenido, que sería normalmente super importante (también podrían incluir otros campos más, no solo esos dos, pero el contenido como mínimo debería tenerse en cuenta). Puede que sea un error del template de búsqueda, que no está nombrando los campos como se llaman en el modelo (minúsculas vs primer letra en mayúsculas).
+* [E3] En el flujo de estados del contenido, dice que cuando el admin elimina la publicación la misma pasa a activa. Eso es correcto? No suena a que tenga mucho sentido.
+* [E3] El modelo de datos del contenido subido a la wiki es casi ilegible. Usen más pixeles :)
+* [E3] El uso de inputs de texto en modo solo lectura es bastante confuso para los usuarios. Piensen en cualquier sitio que usan normalmente: siempre que se muestra texto de solo lectura, no se hace en un input. Esto sigue pendiente.
+* [E3] El mecanismo para solicitar ponerse en contacto no permite ponerse en contacto. Le envía un mail al otro usuario diciéndole "xx quiere ponerse en contacto con vos", pero no le dan ningún dato sobre cómo ponerse en contacto. Ni el mail o teléfono, ni un link al perfil o algo donde poder ver esa info, etc. Así que el otro usuario no tiene forma de contactarse en respuesta.
+* [E4] Por otra parte, les pedimos algún mecanismo para poder solicitar el servicio y luego poder aceptar o rechazarlo. Los mails, como dijimos, podían usarse como mecanismo de alerta. Pero falta el mecanismo para poder aceptar o rechazar la solicitud.
+* [E4] Faltarían poder filtrar por ubicación geográfica.
