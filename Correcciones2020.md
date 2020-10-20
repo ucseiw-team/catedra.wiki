@@ -115,15 +115,19 @@
 | 2       | Aprobada                             |                                       |
 | 3       | No aprobada, detalles a corregir     | Aprobada                              |
 | 4       | No aprobada, correcciones pendientes | -                                     |
-| 5       | -                                    | -                                     |
+| 5       | No aprobada, faltan items            | -                                     |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* Hay algún problema con uno de los chats, el "lets test", ya que cuando posteo un mensaje no se ve en mi propia ventana. Tengo que refrescar la pantalla para verlo, y además muchas veces aparecen desordenados, hay algunos comentarios que quedan siempre debajo por más que son viejos. Pero hasta donde pude ver, me pasa solo en ese chat.
-* Si los datos de login no son correctos, el form no lo indica de ninguna manera.
-* Debajo del chat hay dos inputs para subir archivos, pero no queda claro para qué es cada uno, si son cosas diferentes o no.
-* Al estar dentro de una sala de chat, sería importante ver el nombre de esa sala de chat.
+* [E5] El sitio no devuelve el contenido del robots.txt al entrar a "https://webchat-ucse.herokuapp.com/robots.txt" (recuerden que el robots.txt es algo que las arañas navegan haciendo requests al sitio de ustedes, no clonando el repo y accediendo al código, la araña del buscador no sabe dónde vive el código).
+* [E5] No existe mecanismo de realización de denuncias, ni de administración de denuncias.
+* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (no me deja registrar usuarios nuevos porque el captcha no funciona). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
+* [E4] Hay algún problema con uno de los chats, el "lets test", ya que cuando posteo un mensaje no se ve en mi propia ventana. Tengo que refrescar la pantalla para verlo, y además muchas veces aparecen desordenados, hay algunos comentarios que quedan siempre debajo por más que son viejos. Pero hasta donde pude ver, me pasa solo en ese chat.
+* [E4] Si los datos de login no son correctos, el form no lo indica de ninguna manera.
+* [E4] Debajo del chat hay dos inputs para subir archivos, pero no queda claro para qué es cada uno, si son cosas diferentes o no.
+* [E4] Al estar dentro de una sala de chat, sería importante ver el nombre de esa sala de chat.
+* [E4 descubierto tarde!] La home de la web no tiene mucho sentido cuando uno ya está logueado, debería en su lugar ver las salas de chat y demás, y no el link a registrarse, no?
 
 ### Otras observaciones:
 
@@ -133,6 +137,7 @@
 * Reddit tiene la posibilidad de administrar/moderar los subreddits (el creador puede hacerlo, y puede delegarlo también).
 * Felicitaciones! primer grupo del 2020 que aprueba una entrega al primer intento! :)
 * Pregunta: no hay forma de solo ver una sala de chat sin unirse?
+* Felicitaciones por tener el repo más libre de archivos incorrectos del 2020 :) (como la db, archivos pyc, etc).
 
 # Grupo 6 (Campings)
 
