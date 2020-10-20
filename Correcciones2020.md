@@ -6,20 +6,24 @@
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | No aprobada, correcciones pendientes | Aprobada                              |
 | 4       | No aprobada, detalles a corregir     | -                                     |
-| 5       | -                                    | -                                     |
+| 5       | No aprobada, faltan items            | -                                     |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* Al intentar comentar en un post del foro, el usuario no debería tener que elegir de un combo a cuál post quería comentar, sino que tiene que ser el post en el cual hizo click en comentar. Imaginen que esa lista va a crecer además muchísimo. Imaginen cómo sería por ejemplo en reddit, tener que elegir de un combo a qué post de reddit estabas queriendo comentar.
-* Al guardar el comentario, debería volverse al post que se estaba viendo, y no a la lista global y tener que volver a buscarlo a mano.
-* Sería muy importante mostrarle de alguna manera al usuario el tiempo que le queda para volver a pintar un pixel, o al menos un indicador de si ya puede o no hacerlo, para que no tenga que andar probando y viendo si pasa o no algo.
+* [E5] Falta algún mecanismo para que los moderadores o administradores puedan actuar frente a las denuncias. Si quieren usar el admin, faltan links para acceder, y customizarlo para que sea usable.
+* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con un error de que no está definida la SECRET_KEY). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
+* [E4] Al intentar comentar en un post del foro, el usuario no debería tener que elegir de un combo a cuál post quería comentar, sino que tiene que ser el post en el cual hizo click en comentar. Imaginen que esa lista va a crecer además muchísimo. Imaginen cómo sería por ejemplo en reddit, tener que elegir de un combo a qué post de reddit estabas queriendo comentar.
+* [E4] Al guardar el comentario, debería volverse al post que se estaba viendo, y no a la lista global y tener que volver a buscarlo a mano.
+* [E4] Sería muy importante mostrarle de alguna manera al usuario el tiempo que le queda para volver a pintar un pixel, o al menos un indicador de si ya puede o no hacerlo, para que no tenga que andar probando y viendo si pasa o no algo.
+* [General] Tienen archivos `.pyc` y directorios `__pycache__` agregados al repo. Esas cosas no se tienen que agregar al repo, son caches locales de cada máquina, y generan problemas a la hora de trabajar en otras máquinas.
 
 ### Otras observaciones:
 
 * En sus entregas van a tener considerablemente más trabajo de frontend que los demás grupos, por lo que vamos a ir regulando para que el trabajo de backend sea un poco mejor, compensando. Pero no se cuelguen con dudas y demás, pregunten a tiempo, porque muy probablemente vayan a tener problemas que incluso para nosotros (profes) pueden llegar a ser complicados de resolver.
 * Hay un par de tablas que están modeladas más complejas de lo que haría falta, lo que seguramente les va a complicar bastante el código. Por ejemplo: Pixel y Lienzo/Pixel (podría simplemente tenerse el modelo Pixel, o el mismo pixel va a pertenecer a más de un lienzo a la vez? Y lo mismo con Jugada y Jugada/Lienzo).
 * Felicitaciones por sacar andando la grilla sincronizada entre usuarios, es una feature bastante fuera de lo normal para lo que enseñamos en la materia, y lo lograron con bastante poca ayuda de nuestra parte :)
+* Genial la idea de denunciar regiones de la grilla!
 
 # Grupo 2 (Running)
 
