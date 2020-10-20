@@ -33,13 +33,15 @@
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | No aprobada, correcciones pendientes | Aprobada                              |
 | 4       | No aprobada, detalles a corregir     | -                                     |
-| 5       | -                                    | -                                     |
+| 5       | No aprobada, faltan items            | -                                     |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* Sería mucho más práctico si al estar en una categoría dentro del foro, el usuario pudiese ahí mismo hacer click en un botón para crear un tema en esa categoría. Como está hoy es bastante poco intuitivo, al punto de que casi lo doy por no hecho, por lo escondida que estaba la feature ;) Imaginen esto: están en muchos grupos de facebook, no? Cómo sería de práctico que para postear un nuevo post en un grupo de facebook que están viendo en este momento, tuviesen que salir del grupo e ir a "mis posts", scrollear hasta abajo de todo, "nuevo post", y ahí elegir de vuelta para qué grupo era que querían postear, eligiendo de un combo. Si lo que los complicó es cómo armar un form con la categoría oculta y ya elegida, avisen y los ayudamos!
-* Un detalle, pero en el flujo de páginas de la parte de eventos, faltan todas las acciones de guardar. Eso o pensaron en un sitio solo-lectura :p
+* [E5] Desapareció nuestro usuario admin (seia2020), con lo que no pude corregir todo lo referido a cómo el administrador o moderador consulta y reacciona a las denuncias.
+* [E4] Sería mucho más práctico si al estar en una categoría dentro del foro, el usuario pudiese ahí mismo hacer click en un botón para crear un tema en esa categoría. Como está hoy es bastante poco intuitivo, al punto de que casi lo doy por no hecho, por lo escondida que estaba la feature ;) Imaginen esto: están en muchos grupos de facebook, no? Cómo sería de práctico que para postear un nuevo post en un grupo de facebook que están viendo en este momento, tuviesen que salir del grupo e ir a "mis posts", scrollear hasta abajo de todo, "nuevo post", y ahí elegir de vuelta para qué grupo era que querían postear, eligiendo de un combo. Si lo que los complicó es cómo armar un form con la categoría oculta y ya elegida, avisen y los ayudamos!
+* [E4] Un detalle, pero en el flujo de páginas de la parte de eventos, faltan todas las acciones de guardar. Eso o pensaron en un sitio solo-lectura :p
+* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 
 ### Otras observaciones:
 
