@@ -12,7 +12,7 @@
 ### Correcciones pendientes:
 
 * [E5] Falta algún mecanismo para que los moderadores o administradores puedan listar las denuncias y decidir qué hacer con cada una.
-* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con un error de que no está definida la SECRET_KEY). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
+* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con este error: http://linkode.org/#dIaSINV93QEfub0ZALRDx6 que seguramente pueden resolver poniendo un valor que funcione como default si no existe la variable de entorno). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
 * [E4] Al intentar comentar en un post del foro, el usuario no debería tener que elegir de un combo a cuál post quería comentar, sino que tiene que ser el post en el cual hizo click en comentar. Imaginen que esa lista va a crecer además muchísimo. Imaginen cómo sería por ejemplo en reddit, tener que elegir de un combo a qué post de reddit estabas queriendo comentar.
 * [E4] Al guardar el comentario, debería volverse al post que se estaba viendo, y no a la lista global y tener que volver a buscarlo a mano.
 * [E4] Sería muy importante mostrarle de alguna manera al usuario el tiempo que le queda para volver a pintar un pixel, o al menos un indicador de si ya puede o no hacerlo, para que no tenga que andar probando y viendo si pasa o no algo.
@@ -63,7 +63,7 @@
 ### Correcciones pendientes:
 
 * [E5] Al administrar las denuncias no es posible ver los motivos y explicaciones que les solicitan a los usuarios al denunciar.
-* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla pidiendo autenticarse a una db postgres). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt), con lo que deberían dejar que por default use sqlite localmente (pueden después tener sus propios settings locales pisando eso para usar postgres si prefieren).
+* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla de esta forma: http://linkode.org/#WfQ7wUgvvFDMnjta8lWlI3 , está pidiendo autenticarse a una db postgres que yo no tengo en mi máquina). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt), con lo que deberían dejar que por default use sqlite localmente (pueden después tener sus propios settings locales pisando eso para usar postgres si prefieren).
 * [E4] Los números de seguidores y seguidos no parecieran ser correctos (por ejemplo, seguí a una persona y en *su* perfil ahora seguidos dice 1).
 * [E4] Detalle: la puntuación media que se muestra debería estar redondeada a un decimal o quizás a entero.
 * [E4] Interesante la detección de lectura, ya pueden sacar el alert. Pero con que se le indique al usuario nos rereferíamos a que pueda saber qué cosas ya leyó y qué cosas no, para saber qué cosas tiene pendientes de leer (por ejemplo, en la lista de la home resaltar de alguna forma las cosas no leídas, etc).
@@ -93,7 +93,7 @@
 
 ### Correcciones pendientes:
 
-* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con un error de una dependencia faltante, incluso después de haber instalado el requirements.txt: "jet"). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
+* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con este error: http://linkode.org/#oSLOn9nLJmrVo7MxMW7Qh2 , es una dependencia faltante, incluso después de haber instalado el requirements.txt: "jet"). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
 * [E5] Falta algún mecanismo para que los moderadores o administradores puedan listar las denuncias y decidir qué hacer con cada una.
 * [E5] Es posible autodenunciarse, cosa que es rara. Revisen si querían hacerlo de verdad, o si es un bug.
 * [E4] Veo que puede indicar a quién seguimos y a quién no, pero la funcionalidad de seguir implicaba que en alguna parte uno vea las cosas de las personas a las que sigue. No pudimos encontrar eso, está muy escondido? Si no estaba y fue mal entendido respecto a hasta qué parte de la feature hacía falta hacer, acordemos que esté entonces para la próxima entrega.
@@ -122,7 +122,7 @@
 
 * [E5] El sitio no devuelve el contenido del robots.txt al entrar a "https://webchat-ucse.herokuapp.com/robots.txt" (recuerden que el robots.txt es algo que las arañas navegan haciendo requests al sitio de ustedes, no clonando el repo y accediendo al código, la araña del buscador no sabe dónde vive el código).
 * [E5] No existe mecanismo de realización de denuncias, ni de administración de denuncias.
-* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (no me deja registrar usuarios nuevos porque el captcha no funciona). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
+* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (no me deja registrar usuarios nuevos porque el captcha no funciona, diciendo que localhost no es un dominio registrado para esa key). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
 * [E4] Hay algún problema con uno de los chats, el "lets test", ya que cuando posteo un mensaje no se ve en mi propia ventana. Tengo que refrescar la pantalla para verlo, y además muchas veces aparecen desordenados, hay algunos comentarios que quedan siempre debajo por más que son viejos. Pero hasta donde pude ver, me pasa solo en ese chat.
 * [E4] Si los datos de login no son correctos, el form no lo indica de ninguna manera.
 * [E4] Debajo del chat hay dos inputs para subir archivos, pero no queda claro para qué es cada uno, si son cosas diferentes o no.
@@ -154,7 +154,7 @@
 
 
 
-* [E5] El proyecto localmente falla al actualizar o crear el índice de búsqueda de texto, por lo que no pude probar la búsqueda de texto completo (dispara esto: http://linkode.org/#iy0liaHuJVLNWN3KWU5zc5, probablemente porque en el directorio "Sitio" tienen una S mayúscula mientras que la app se llama "sitio" con minúscula). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
+* [E5] El proyecto localmente falla al actualizar o crear el índice de búsqueda de texto, por lo que no pude probar la búsqueda de texto completo (falla con este error: http://linkode.org/#iy0liaHuJVLNWN3KWU5zc5, probablemente porque en el directorio "Sitio" tienen una S mayúscula mientras que la app se llama "sitio" con minúscula). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
 * [E5] El listado de denuncias no estaría funcionando, o no está terminado, porque siempre está vacío.
 * [E4] En un update reciente se rompió un poquito lo de los mensajes en la barra de arriba. Ahora es imposible cerrarlos, en su lugar al hacer click en la cruz, se despliega el menú de login.
 * [E4] Pareciera que el usuario que solicita una reserva no está recibiendo ningún tipo de notificación cuando la reserva es aceptada o rechazada. O no lo estoy encontrando?
