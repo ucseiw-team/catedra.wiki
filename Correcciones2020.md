@@ -92,7 +92,7 @@
 ### Correcciones pendientes:
 
 * [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.idea`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
-* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con este error: http://linkode.org/#2vXMTzLr64MdRcNnyxulN1 ). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt), con una db de cero (la db que está en el repo no debería estar tampoco, yo la estoy borrando para ejecutar todo de cero).
+* [E5] La registración no está funcionando localmente (con este error: http://linkode.org/#inSwKdjprfhgQkkZcQUtW ), por lo que no puedo seguir corrigiendo localmente la funcionalidad de búsqueda. Recuerden configurar el backend de mail de consola para el proyecto localmente, así no reniegan con estas cosas, porque esto va a andar en sus máquinas y no en la mía por los mecanismos de seguridad de la cuenta de gmail (que detectan que estoy intentando enviar mails con una app desde una ip diferente a la que ustedes usan, desde el código de ustedes no tienen problemas porque están saliendo desde la misma ip con la que se loguean por web, entonces gmail la considera como "segura", a diferencia de la mía. Es el mismo mecanismo que alerta cuando se loguean desde otro dispositivo, etc).
 * [E5] Falta algún mecanismo para que los moderadores o administradores puedan listar las denuncias y decidir qué hacer con cada una.
 * [E5] Es posible autodenunciarse, cosa que es rara. Revisen si querían hacerlo de verdad, o si es un bug.
 * [E4] Veo que puede indicar a quién seguimos y a quién no, pero la funcionalidad de seguir implicaba que en alguna parte uno vea las cosas de las personas a las que sigue. No pudimos encontrar eso, está muy escondido? Si no estaba y fue mal entendido respecto a hasta qué parte de la feature hacía falta hacer, acordemos que esté entonces para la próxima entrega.
@@ -113,12 +113,11 @@
 | 2       | Aprobada                             |                                       |
 | 3       | No aprobada, detalles a corregir     | Aprobada                              |
 | 4       | No aprobada, correcciones pendientes | -                                     |
-| 5       | No aprobada, faltan items            | -                                     |
+| 5       | No aprobada, faltan items            | Aprobada                              |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (no me deja registrar usuarios nuevos porque nunca llega el email de activación, aunque tampoco tira ningún error. Recuerden configurar el backend de mail de consola para el proyecto localmente, así no reniegan con estas cosas). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
 * [E4] Hay algún problema con uno de los chats, el "lets test", ya que cuando posteo un mensaje no se ve en mi propia ventana. Tengo que refrescar la pantalla para verlo, y además muchas veces aparecen desordenados, hay algunos comentarios que quedan siempre debajo por más que son viejos. Pero hasta donde pude ver, me pasa solo en ese chat.
 * [E4] Si los datos de login no son correctos, el form no lo indica de ninguna manera.
 * [E4] Debajo del chat hay dos inputs para subir archivos, pero no queda claro para qué es cada uno, si son cosas diferentes o no.
@@ -152,7 +151,7 @@
 
 * [General] En la parte de foro, los comentarios tienen unos textos de debug que seguro no deberían verse ("esto lo imprimo para ver nomás").
 * [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), varios virtualenvs (`env`, `venv`) y archivos de config de editores (`.idea`, `.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
-* [E5] El proyecto localmente falla al actualizar o crear el índice de búsqueda de texto, por lo que no pude probar la búsqueda de texto completo (falla con este error: http://linkode.org/#iy0liaHuJVLNWN3KWU5zc5, probablemente porque en el directorio "Sitio" tienen una S mayúscula mientras que la app se llama "sitio" con minúscula). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
+* [E5] La registración no está funcionando localmente (con este error: http://linkode.org/#uIrZnPXBJxy4p6i7gUMuV1 , porque están intentando usar la cuenta de gmail pero sin password), por lo que no puedo seguir corrigiendo localmente la funcionalidad de búsqueda. Recuerden configurar el backend de mail de consola para el proyecto localmente, así no reniegan con estas cosas.
 * [E5] En el listado de denuncias no es posible ver los motivos por los cuales fueron denunciadas las respuestas. Podría ser suficiente con un texto que muestre la cantidad total por cada tipo, o algo del estilo.
 * [E4] En un update reciente se rompió un poquito lo de los mensajes en la barra de arriba. Ahora es imposible cerrarlos, en su lugar al hacer click en la cruz, se despliega el menú de login.
 * [E4] Pareciera que el usuario que solicita una reserva no está recibiendo ningún tipo de notificación cuando la reserva es aceptada o rechazada. O no lo estoy encontrando?
@@ -179,9 +178,6 @@
 ### Correcciones pendientes:
 
 * [General] Tienen los índices de whoosh (`whoosh_index`) agregados al repo. Esas cosas no se tienen que agregar al repo, son datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
-* [E5] Cualquier usuario puede simplemente reactivar su publicación por más que el moderador se la haya eliminado por recibir denuncias. Eso seguramente no está bien, porque haría que sea bastante poco útil denunciar y que cualquier usuario tenga tanto poder como para rechazar la decisión del moderador.
-* [E5] La registración no está funcionando localmente (con este error: http://linkode.org/#iAk08OWowxrpgdSoFI7nI ), por lo que no puedo seguir corrigiendo localmente la funcionalidad de búsqueda. Recuerden configurar el backend de mail de consola para el proyecto localmente, así no reniegan con estas cosas.
-* [E5] La búsqueda de texto está solo permitiendo buscar por título de la publicación, y no por su contenido, que sería normalmente super importante (también podrían incluir otros campos más, no solo esos dos, pero el contenido como mínimo debería tenerse en cuenta). Puede que sea un error del template de búsqueda, que no está nombrando los campos como se llaman en el modelo (minúsculas vs primer letra en mayúsculas).
 * [E3] En el flujo de estados del contenido, dice que cuando el admin elimina la publicación la misma pasa a activa. Eso es correcto? No suena a que tenga mucho sentido.
 * [E3] El modelo de datos del contenido subido a la wiki es casi ilegible. Usen más pixeles :)
 * [E3] El uso de inputs de texto en modo solo lectura es bastante confuso para los usuarios. Piensen en cualquier sitio que usan normalmente: siempre que se muestra texto de solo lectura, no se hace en un input. Esto sigue pendiente.
