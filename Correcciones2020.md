@@ -63,8 +63,7 @@
 
 * [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 * [General] Se está rompiendo el editor de texto para los comentarios, expandiéndose fuera de su columna y quedando detrás de la columna lateral.
-* [E5] Al administrar las denuncias no es posible ver los motivos y explicaciones que les solicitan a los usuarios al denunciar.
-* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla de esta forma: http://linkode.org/#WfQ7wUgvvFDMnjta8lWlI3 , está pidiendo autenticarse a una db postgres que yo no tengo en mi máquina). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt), con lo que deberían dejar que por default use sqlite localmente (pueden después tener sus propios settings locales pisando eso para usar postgres si prefieren).
+* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla al intentar registrar un usuario con una db limpia, con este error: http://linkode.org/#TXWKrRUO9sqxMAXiKgBNu6 ). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt), y con una db de cero (la db que tienen no debería estar en el repo, por lo que para probar la estoy borrando y corriendo un migrate para que se vuelva a crear una limpia).
 * [E4] Los números de seguidores y seguidos no parecieran ser correctos (por ejemplo, seguí a una persona y en *su* perfil ahora seguidos dice 1).
 * [E4] Detalle: la puntuación media que se muestra debería estar redondeada a un decimal o quizás a entero.
 * [E4] Interesante la detección de lectura, ya pueden sacar el alert. Pero con que se le indique al usuario nos rereferíamos a que pueda saber qué cosas ya leyó y qué cosas no, para saber qué cosas tiene pendientes de leer (por ejemplo, en la lista de la home resaltar de alguna forma las cosas no leídas, etc).
@@ -93,7 +92,7 @@
 ### Correcciones pendientes:
 
 * [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.idea`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
-* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con este error: http://linkode.org/#oSLOn9nLJmrVo7MxMW7Qh2 , es una dependencia faltante, incluso después de haber instalado el requirements.txt: "jet"). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
+* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con este error: http://linkode.org/#2vXMTzLr64MdRcNnyxulN1 ). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt), con una db de cero (la db que está en el repo no debería estar tampoco, yo la estoy borrando para ejecutar todo de cero).
 * [E5] Falta algún mecanismo para que los moderadores o administradores puedan listar las denuncias y decidir qué hacer con cada una.
 * [E5] Es posible autodenunciarse, cosa que es rara. Revisen si querían hacerlo de verdad, o si es un bug.
 * [E4] Veo que puede indicar a quién seguimos y a quién no, pero la funcionalidad de seguir implicaba que en alguna parte uno vea las cosas de las personas a las que sigue. No pudimos encontrar eso, está muy escondido? Si no estaba y fue mal entendido respecto a hasta qué parte de la feature hacía falta hacer, acordemos que esté entonces para la próxima entrega.
@@ -119,9 +118,7 @@
 
 ### Correcciones pendientes:
 
-* [E5] El sitio no devuelve el contenido del robots.txt al entrar a "https://webchat-ucse.herokuapp.com/robots.txt" (recuerden que el robots.txt es algo que las arañas navegan haciendo requests al sitio de ustedes, no clonando el repo y accediendo al código, la araña del buscador no sabe dónde vive el código).
-* [E5] No existe mecanismo de realización de denuncias, ni de administración de denuncias.
-* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (no me deja registrar usuarios nuevos porque el captcha no funciona, diciendo que localhost no es un dominio registrado para esa key). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
+* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (no me deja registrar usuarios nuevos porque nunca llega el email de activación, aunque tampoco tira ningún error. Recuerden configurar el backend de mail de consola para el proyecto localmente, así no reniegan con estas cosas). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
 * [E4] Hay algún problema con uno de los chats, el "lets test", ya que cuando posteo un mensaje no se ve en mi propia ventana. Tengo que refrescar la pantalla para verlo, y además muchas veces aparecen desordenados, hay algunos comentarios que quedan siempre debajo por más que son viejos. Pero hasta donde pude ver, me pasa solo en ese chat.
 * [E4] Si los datos de login no son correctos, el form no lo indica de ninguna manera.
 * [E4] Debajo del chat hay dos inputs para subir archivos, pero no queda claro para qué es cada uno, si son cosas diferentes o no.
@@ -137,6 +134,8 @@
 * Felicitaciones! primer grupo del 2020 que aprueba una entrega al primer intento! :)
 * Pregunta: no hay forma de solo ver una sala de chat sin unirse?
 * Felicitaciones por tener el repo más libre de archivos incorrectos del 2020 :) (como la db, archivos pyc, etc).
+* Sería útil proveer algunos defaults razonables en los campos de límites de mensajes y duración de la sala, cosa de que el usuario no los tenga que "pensar" si no quiere. O incluso dejarlos vacíos para permitir crear una sala sin limitaciones ni duración.
+* En la indexación de las salas, podría ser útil incluir los nombres de los tags que tiene, para que si el usuario busca con una palabra que es un tag, le encuentre también salas tagueadas con ese tag.
 
 # Grupo 6 (Campings)
 
@@ -154,7 +153,7 @@
 * [General] En la parte de foro, los comentarios tienen unos textos de debug que seguro no deberían verse ("esto lo imprimo para ver nomás").
 * [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), varios virtualenvs (`env`, `venv`) y archivos de config de editores (`.idea`, `.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 * [E5] El proyecto localmente falla al actualizar o crear el índice de búsqueda de texto, por lo que no pude probar la búsqueda de texto completo (falla con este error: http://linkode.org/#iy0liaHuJVLNWN3KWU5zc5, probablemente porque en el directorio "Sitio" tienen una S mayúscula mientras que la app se llama "sitio" con minúscula). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
-* [E5] El listado de denuncias no estaría funcionando, o no está terminado, porque siempre está vacío.
+* [E5] En el listado de denuncias no es posible ver los motivos por los cuales fueron denunciadas las respuestas. Podría ser suficiente con un texto que muestre la cantidad total por cada tipo, o algo del estilo.
 * [E4] En un update reciente se rompió un poquito lo de los mensajes en la barra de arriba. Ahora es imposible cerrarlos, en su lugar al hacer click en la cruz, se despliega el menú de login.
 * [E4] Pareciera que el usuario que solicita una reserva no está recibiendo ningún tipo de notificación cuando la reserva es aceptada o rechazada. O no lo estoy encontrando?
 * [E4] Al crear una reserva, la web se recarga y sigue en el formulario de solicitar reserva, con todos los datos (y si vuelvo a hacer click en el submit, se vuelve a mandar otra solicitud nnueva). Lo ideal sería llevarlo a algún otro lado, con alguna indicación de que su reserva fue realizada. Quizás solucionar esto junto con lo anterior, teniendo una sección de "mis pedidos de reserva", donde las vea con su estado?
@@ -180,7 +179,8 @@
 ### Correcciones pendientes:
 
 * [General] Tienen los índices de whoosh (`whoosh_index`) agregados al repo. Esas cosas no se tienen que agregar al repo, son datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
-* [E5] Está fallando la registración en el sitio con un error de SMTP de gmail (revisen el consejo que dimos en el grupo de google respecto a cómo manejar la password de la cuenta de mail, para que no les estén bloqueando todo el tiempo el envío de mails). Esto impidió corregir todo lo referido a moderación.
+* [E5] Cualquier usuario puede simplemente reactivar su publicación por más que el moderador se la haya eliminado por recibir denuncias. Eso seguramente no está bien, porque haría que sea bastante poco útil denunciar y que cualquier usuario tenga tanto poder como para rechazar la decisión del moderador.
+* [E5] La registración no está funcionando localmente (con este error: http://linkode.org/#iAk08OWowxrpgdSoFI7nI ), por lo que no puedo seguir corrigiendo localmente la funcionalidad de búsqueda. Recuerden configurar el backend de mail de consola para el proyecto localmente, así no reniegan con estas cosas.
 * [E5] La búsqueda de texto está solo permitiendo buscar por título de la publicación, y no por su contenido, que sería normalmente super importante (también podrían incluir otros campos más, no solo esos dos, pero el contenido como mínimo debería tenerse en cuenta). Puede que sea un error del template de búsqueda, que no está nombrando los campos como se llaman en el modelo (minúsculas vs primer letra en mayúsculas).
 * [E3] En el flujo de estados del contenido, dice que cuando el admin elimina la publicación la misma pasa a activa. Eso es correcto? No suena a que tenga mucho sentido.
 * [E3] El modelo de datos del contenido subido a la wiki es casi ilegible. Usen más pixeles :)
