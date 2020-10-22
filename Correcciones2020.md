@@ -11,9 +11,8 @@
 
 ### Correcciones pendientes:
 
-* [General] Tienen archivos `.pyc` y directorios `__pycache__` agregados al repo. Esas cosas no se tienen que agregar al repo, son caches locales de cada máquina, y generan problemas a la hora de trabajar en otras máquinas.
-* [E5] Falta algún mecanismo para que los moderadores o administradores puedan listar las denuncias y decidir qué hacer con cada una.
-* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla con este error: http://linkode.org/#dIaSINV93QEfub0ZALRDx6 que seguramente pueden resolver poniendo un valor que funcione como default si no existe la variable de entorno). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt).
+* [General] Siguen teniendo archivos `.pyc` y directorios `__pycache__` agregados al repo (dijeron por mail que los sacaron, pero los sigo viendo ahí dentro). Esas cosas no se tienen que agregar al repo, son caches locales de cada máquina, y generan problemas a la hora de trabajar en otras máquinas.
+* [E5] Detallado por mail, faltaría un mecanismo usable de moderación de denuncias, porque lo que está asume que el moderador ve la matrix y construye la imagen en su cabeza a partir de las coordenadas en una lista :)
 * [E4] Al intentar comentar en un post del foro, el usuario no debería tener que elegir de un combo a cuál post quería comentar, sino que tiene que ser el post en el cual hizo click en comentar. Imaginen que esa lista va a crecer además muchísimo. Imaginen cómo sería por ejemplo en reddit, tener que elegir de un combo a qué post de reddit estabas queriendo comentar.
 * [E4] Al guardar el comentario, debería volverse al post que se estaba viendo, y no a la lista global y tener que volver a buscarlo a mano.
 * [E4] Sería muy importante mostrarle de alguna manera al usuario el tiempo que le queda para volver a pintar un pixel, o al menos un indicador de si ya puede o no hacerlo, para que no tenga que andar probando y viendo si pasa o no algo.
