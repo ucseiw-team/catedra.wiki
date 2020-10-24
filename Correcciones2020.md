@@ -99,7 +99,7 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | Aprobada                             |                                       |
 | 3       | No aprobada, detalles a corregir     | Aprobada                              |
-| 4       | No aprobada, correcciones pendientes | -                                     |
+| 4       | No aprobada, correcciones pendientes | Aprobada                              |
 | 5       | No aprobada, faltan items            | Aprobada                              |
 | 6       | -                                    | -                                     |
 
@@ -121,14 +121,14 @@ Ninguna.
 
 # Grupo 6 (Campings)
 
-| Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
-|---------|--------------------------------------|---------------------------------------|
-| 1       | No aprobada, correcciones pendientes | Aprobada                              |
-| 2       | No aprobada, detalles a corregir     | Aprobada                              |
-| 3       | No aprobada, correcciones pendientes | Aprobada                              |
-| 4       | No aprobada, detalles a corregir     | Aprobada, con un solo detalle menor   |
-| 5       | No aprobada, faltan items            | -                                     |
-| 6       | -                                    | -                                     |
+| Entrega | Estado en la primer fecha            | Estado en la segunda fecha               |
+|---------|--------------------------------------|------------------------------------------|
+| 1       | No aprobada, correcciones pendientes | Aprobada                                 |
+| 2       | No aprobada, detalles a corregir     | Aprobada                                 |
+| 3       | No aprobada, correcciones pendientes | Aprobada                                 |
+| 4       | No aprobada, detalles a corregir     | Aprobada, con un solo detalle a corregir |
+| 5       | No aprobada, faltan items            | -                                        |
+| 6       | -                                    | -                                        |
 
 ### Correcciones pendientes:
 
