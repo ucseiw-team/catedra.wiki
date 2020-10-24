@@ -33,7 +33,7 @@
 
 ### Correcciones pendientes:
 
-* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
+* Ninguna.
 
 ### Otras observaciones:
 
