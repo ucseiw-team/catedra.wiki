@@ -50,14 +50,12 @@
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | Aprobada, pero un detalle a corregir |                                       |
 | 4       | No aprobada, detalles a corregir     | Aprobada                              |
-| 5       | No aprobada, faltan items            | -                                     |
+| 5       | No aprobada, faltan items            | Aprobada                              |
 | 6       | -                                    | -                                     |
 
 ### Correcciones pendientes:
 
-* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), los índices de whoosh (`whoosh_index`) y archivos de config de editores (`.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
-* [General] Se está rompiendo el editor de texto para los comentarios, expandiéndose fuera de su columna y quedando detrás de la columna lateral.
-* [E5] El proyecto no corre localmente, por lo que no pude probar la búsqueda de texto completo (falla al intentar registrar un usuario con una db limpia, con este error: http://linkode.org/#TXWKrRUO9sqxMAXiKgBNu6 ). Recuerden que tiene que poder correr en un entorno nuevo localmente (luego de instalar las dependencias del requirements.txt), y con una db de cero (la db que tienen no debería estar en el repo, por lo que para probar la estoy borrando y corriendo un migrate para que se vuelva a crear una limpia).
+* [General] Siguen teniendo una db agregada en el repo (`mydatabase`). Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 
 ### Otras observaciones:
 
@@ -68,6 +66,7 @@
 * Genial que implementaron login con la cuenta de Google!
 * Quién es el usuario "unidad_de_simulacion_militar_latina"???
 * Me esmeré en uno de los comentarios.
+* Felicitaciones! Ya tienen todas las entregas necesarias para regularizar aprobadas (sin contar la de promoción) :)
 
 # Grupo 4 (Recetas)
 
