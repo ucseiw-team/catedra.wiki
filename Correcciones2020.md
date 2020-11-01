@@ -6,13 +6,12 @@
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | No aprobada, correcciones pendientes | Aprobada                              |
 | 4       | No aprobada, detalles a corregir     | Aprobada                              |
-| 5       | No aprobada, faltan items            | -                                     |
-| 6       | Aprobada                             | -                                     |
+| 5       | No aprobada, faltan items            | Aprobada                              |
+| 6       | Aprobada                             |                                       |
 
 ### Correcciones pendientes:
 
-* [General] Siguen teniendo archivos `.pyc` y directorios `__pycache__` agregados al repo (dijeron por mail que los sacaron, pero los sigo viendo ahí dentro). Esas cosas no se tienen que agregar al repo, son caches locales de cada máquina, y generan problemas a la hora de trabajar en otras máquinas.
-* [E5] Detallado por mail, faltaría un mecanismo usable de moderación de denuncias, porque lo que está asume que el moderador ve la matrix y construye la imagen en su cabeza a partir de las coordenadas en una lista :)
+Ninguna.
 
 ### Otras observaciones:
 
@@ -20,6 +19,7 @@
 * Felicitaciones por sacar andando la grilla sincronizada entre usuarios, es una feature bastante fuera de lo normal para lo que enseñamos en la materia, y lo lograron con bastante poca ayuda de nuestra parte :)
 * Genial la idea de denunciar regiones de la grilla!
 * Consejo: no se pedía en la consigna por lo que no hace falta que lo hagan, pero sería útil que la data de MEDIA también esté en /data al utilizar docker. Fue algo extra que muchos otros grupos hicieron, y por eso se los comento como cosa interesante.
+* Felicitaciones por cómo quedó funcionando el mecanismo de denuncias :)
 
 # Grupo 2 (Running)
 
@@ -29,8 +29,8 @@
 | 2       | No aprobada, detalles a corregir     | Aprobada                              |
 | 3       | No aprobada, correcciones pendientes | Aprobada                              |
 | 4       | No aprobada, detalles a corregir     | Aprobada                              |
-| 5       | Aprobada                             | -                                     |
-| 6       | Aprobada                             | -                                     |
+| 5       | Aprobada                             |                                       |
+| 6       | Aprobada                             |                                       |
 
 ### Correcciones pendientes:
 
@@ -52,11 +52,10 @@
 | 3       | Aprobada, pero un detalle a corregir |                                       |
 | 4       | No aprobada, detalles a corregir     | Aprobada                              |
 | 5       | No aprobada, faltan items            | Aprobada                              |
-| 6       | Aprobada                             | -                                     |
+| 6       | Aprobada                             |                                       |
 
 ### Correcciones pendientes:
 
-* [General] Siguen teniendo una db agregada en el repo (`mydatabase`). Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
 * [E6] El settings hace que cuando se corran las cosas en el container de docker, la url de todo lo que es media esté rota (porque setea incorrectamente el MEDIA_URL, que es una url web, no un path a archivos). Como es un detalle la entrega queda aprobada, pero estaría bueno que lo dejen arreglado.
 
 ### Otras observaciones:
@@ -72,19 +71,18 @@
 
 # Grupo 4 (Recetas)
 
-| Entrega | Estado en la primer fecha                        | Estado en la segunda fecha            |
-|---------|--------------------------------------------------|---------------------------------------|
-| 1       | No aprobada, correcciones pendientes             | Aprobada                              |
-| 2       | No aprobada, detalles a corregir                 | Aprobada                              |
-| 3       | No aprobada, correcciones y consignas pendientes | Aprobada                              |
-| 4       | No aprobada, detalles a corregir                 | Aprobada                              |
-| 5       | No aprobada, faltan items                        | -                                     |
-| 6       | No presentada (no es obligatoria)                | -                                     |
+| Entrega | Estado en la primer fecha                        | Estado en la segunda fecha            | Estado en extensión extraordinaria (solo 1) |
+|---------|--------------------------------------------------|---------------------------------------|---------------------------------------------|
+| 1       | No aprobada, correcciones pendientes             | Aprobada                              |                                             |
+| 2       | No aprobada, detalles a corregir                 | Aprobada                              |                                             |
+| 3       | No aprobada, correcciones y consignas pendientes | Aprobada                              |                                             |
+| 4       | No aprobada, detalles a corregir                 | Aprobada                              |                                             |
+| 5       | No aprobada, faltan items                        | No aprobada, faltan items             | -                                           |
+| 6       | No presentada (no es obligatoria)                |                                       |                                             |
 
 ### Correcciones pendientes:
 
-* [E5] Falta algún mecanismo para que los moderadores o administradores puedan listar las denuncias y decidir qué hacer con cada una.
-* [E5] Es posible autodenunciarse, cosa que es rara. Revisen si querían hacerlo de verdad, o si es un bug.
+* [E5] Falta algún mecanismo para que los moderadores o administradores puedan listar las denuncias y decidir qué hacer con cada una. En el admin se puede ver una lista de reportes, pero desde el reporte no se permite ni ver el contenido reportado, ni accionar con el mismo. Como charlamos, no es válido esperar que el usuario tenga que ir a mano a buscar cuál es el contenido reportado por cada denuncia, piensen que en un sitio activo va a haber miles de recetas.
 
 ### Otras observaciones:
 
@@ -130,15 +128,11 @@
 | 2       | No aprobada, detalles a corregir     | Aprobada                                 |
 | 3       | No aprobada, correcciones pendientes | Aprobada                                 |
 | 4       | No aprobada, detalles a corregir     | Aprobada, con un solo detalle a corregir |
-| 5       | No aprobada, faltan items            | -                                        |
+| 5       | No aprobada, faltan items            | Aprobada                                 |
 | 6       | No aprobada                          | -                                        |
 
 ### Correcciones pendientes:
 
-* [General] En la parte de foro, los comentarios tienen unos textos de debug que seguro no deberían verse ("esto lo imprimo para ver nomás").
-* [General] Tienen archivos `.pyc` y directorios `__pycache__`, la db local (`db.sqlite3`), varios virtualenvs (`env`, `venv`) y archivos de config de editores (`.idea`, `.vscode`) agregados al repo. Esas cosas no se tienen que agregar al repo, son caches y datos locales de cada máquina, y generan problemas a la hora de trabajar en varias máquinas.
-* [E5] En el listado de denuncias no es posible ver los motivos por los cuales fueron denunciadas las respuestas. Podría ser suficiente con un texto que muestre la cantidad total por cada tipo, o algo del estilo.
-* [E4] Detalle menor: pareciera que el usuario que solicita una reserva no está recibiendo ningún tipo de notificación cuando la reserva es aceptada o rechazada. O no lo estoy encontrando?
 * [E6] El container no puede iniciar, porque el script startdocker.sh no tiene permisos de ejecución, fallando entonces con este error (al hacer el docker start ...): http://linkode.org/#jRbvkP2XtlATqpP1DzDUV . Para solucionarlo deberían darle permisos de ejecución al script, o sacarlo directamente y poner el comando del runserver en el dockerfile.
 
 ### Otras observaciones:
