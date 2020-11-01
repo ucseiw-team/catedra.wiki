@@ -153,7 +153,7 @@ Ninguna.
 | 3       | No aprobada, correcciones y consignas pendientes | No aprobada, correcciones pendientes  | Aprobada                                    |
 | 4       | No aprobada, correcciones pendientes             | Aprobada                              |                                             |
 | 5       | No aprobada, faltan items                        | Aprobada                              |                                             |
-| 6       | Aprobada                                         | -                                     |                                             |
+| 6       | Aprobada                                         |                                       |                                             |
 
 ### Correcciones pendientes:
 
