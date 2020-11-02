@@ -77,12 +77,12 @@ Ninguna.
 | 2       | No aprobada, detalles a corregir                 | Aprobada                              |                                             |
 | 3       | No aprobada, correcciones y consignas pendientes | Aprobada                              |                                             |
 | 4       | No aprobada, detalles a corregir                 | Aprobada                              |                                             |
-| 5       | No aprobada, faltan items                        | No aprobada, faltan items             | -                                           |
+| 5       | No aprobada, faltan items                        | No aprobada, faltan items             | Aprobada                                    |
 | 6       | No presentada (no es obligatoria)                |                                       |                                             |
 
 ### Correcciones pendientes:
 
-* [E5] Falta algún mecanismo para que los moderadores o administradores puedan listar las denuncias y decidir qué hacer con cada una. En el admin se puede ver una lista de reportes, pero desde el reporte no se permite ni ver el contenido reportado, ni accionar con el mismo. Como charlamos, no es válido esperar que el usuario tenga que ir a mano a buscar cuál es el contenido reportado por cada denuncia, piensen que en un sitio activo va a haber miles de recetas.
+Ninguna.
 
 ### Otras observaciones:
 
@@ -100,13 +100,11 @@ Ninguna.
 | 3       | No aprobada, detalles a corregir     | Aprobada                              |
 | 4       | No aprobada, correcciones pendientes | Aprobada                              |
 | 5       | No aprobada, faltan items            | Aprobada                              |
-| 6       | No aprobada                          | -                                     |
+| 6       | No aprobada                          | Aprobada                              |
 
 ### Correcciones pendientes:
 
-* [E6] El container no puede iniciar, porque el script entrypoint.sh no tiene permisos de ejecución, fallando entonces con este error (al hacer el docker start ...): http://linkode.org/#P8HHJrGF4APIrFJHcTXBT . Para solucionarlo deberían darle permisos de ejecución al script, o sacarlo directamente y poner el comando del runserver en el dockerfile.
-* [E6] La imagen fuerza a que el container sea un ejecutable que sí o sí corre el runserver, por tener esa combinación de ENTRYPOINT=[lo que corre el runserver], y CMD=[run del entrypoint]. Para cosas como un container de una app web, lo ideal sería solo setear el CMD=[lo que corra el runserver], permitiendo de esa forma que el container se use también de otras maneras (por ejemplo, levantándolo pero no corriendo el runserver sino el migrate, al momento de necesitar crear una db).
-* [E6] El settings hace que cuando se corran las cosas en el container de docker, la url de todo lo que es media esté rota (porque setea incorrectamente el MEDIA_URL, que es una url web, no un path a archivos). Como es un detalle la entrega no se reprobaría por eso, pero estaría bueno que lo dejen arreglado.
+Ninguna.
 
 ### Otras observaciones:
 
@@ -129,11 +127,11 @@ Ninguna.
 | 3       | No aprobada, correcciones pendientes | Aprobada                                 |
 | 4       | No aprobada, detalles a corregir     | Aprobada, con un solo detalle a corregir |
 | 5       | No aprobada, faltan items            | Aprobada                                 |
-| 6       | No aprobada                          | -                                        |
+| 6       | No aprobada                          | Aprobada                                 |
 
 ### Correcciones pendientes:
 
-* [E6] El container no puede iniciar, porque el script startdocker.sh no tiene permisos de ejecución, fallando entonces con este error (al hacer el docker start ...): http://linkode.org/#jRbvkP2XtlATqpP1DzDUV . Para solucionarlo deberían darle permisos de ejecución al script, o sacarlo directamente y poner el comando del runserver en el dockerfile.
+Ninguna.
 
 ### Otras observaciones:
 
