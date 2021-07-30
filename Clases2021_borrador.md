@@ -174,7 +174,7 @@
 
 - [30 mins] Consultas para el recuperatorio
 
-## Clase 11 () 26/10
+## Clase 11 (recuperatorio) 26/10
 
 - **Recuperatorio**
 - **Entrega final**
