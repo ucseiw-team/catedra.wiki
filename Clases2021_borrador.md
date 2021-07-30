@@ -191,7 +191,7 @@
     - Licencia del contenido
     - Privacidad (de esto falta agregar, meter cosas como lo de cookies de terceros, privacidad de los datos guardados, etc)
 
-- **Exposición final de trabajos**
+- [2 horas] **Exposición final de trabajos**
 
 ## Se fueron estos temas:
 
