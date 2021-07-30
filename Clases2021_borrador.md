@@ -134,7 +134,7 @@
 - [1 hora] Búsqueda y urls amigables (hay slides, no cambia)
     - [todo lo que ya tenemos]
 
-- [1 hora] Práctica separados?: Full text search en Django / Full text search en .Net
+- [1 hora] Práctica separados?: Full text search en Django / .Net
 
 - Dar enunciado Entrega 5 (búsqueda, denuncias, board moderación)
     - tienen 1 semana
@@ -144,7 +144,7 @@
 - Suben Entrega 5, pero diría de no hacer exposición y debate de esto porque son solo las búsquedas
 
 - [menos de 2 horas] Escalabilidad (ya hay slides)
-    agregar a slides:
+    - [todo lo que ya tenemos, y agregar:]
     - Docker, virtualización
     - Desnormalización de db
 
