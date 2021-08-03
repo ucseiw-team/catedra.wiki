@@ -1,0 +1,24 @@
+= Entregas 2021 =
+
+Condiciones de regularización:
+
+ * Parcial o recuperatorio del parcial aprobado (práctica y teoría se evalúan por separado).
+ * Todas las entregas de regularización aprobadas:
+ ** Las consignas tienen una fecha de entrega, y una lista de items que se deben cumplir. El 60% es equivalente a todos los items funcionando, si un item no funciona no se aprueba la entrega.
+ ** Al corregir las entregas, se informa una fecha de recuperatorio para los grupos que no la hayan aprobado. Si la entrega no es corregida para esa fecha, se pierde la regularidad de la materia.
+
+Condiciones de promoción:
+
+ * Parcial o recuperatorio con más de 80% en ambas partes, teoría y práctica.
+ * Todas las entregas de regularización aprobadas (ver condiciones de regularización).
+ * Entrega de promoción aprobada (la entrega de promoción no tiene posibilidad de recuperarse, se tiene que aprobar en la primer fecha).
+
+
+|=Enunciado|=Requerido para |=Fecha de entrega|=Fecha de recorrección|=Método de entrega|
+|[[2021-Entrega0]]|Regularizar|29/07|-|Grupo de la asignatura, Wiki del grupo en URL {{{/Entrega0}}}|
+|[[2021-Entrega1]]|Regularizar|04/08|20/08|Wiki del grupo en URL {{{/Entrega1}}}|
+|[[2021-Entrega2]]|Regularizar|25/08|08/09|Servidor del grupo, wiki del grupo en URL {{{/Entrega2}}} y repo del grupo|
+|[[2021-Entrega3]]|Regularizar|08/09|29/09|Servidor del grupo, wiki del grupo en URL {{{/Entrega3}}} y repo del grupo|
+|[[2021-Entrega4]]|Regularizar|29/09|20/10|Servidor del grupo y repo del grupo|
+|[[2021-Entrega5]]|Regularizar|13/10|27/10|Servidor del grupo y repo del grupo|
+|[[2021-Entrega6]]|**Promocionar**|30/10|N/A|Servidor del grupo y repo del grupo|
