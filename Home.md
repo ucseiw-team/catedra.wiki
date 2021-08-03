@@ -1,8 +1,16 @@
 # Ingeniería Web - UCSE DAR
 
+ * **[Slides](https://drive.google.com/drive/folders/1f2Aqgn3UceAE-fZOUwiwC7LCVkllZEsX?usp=sharing) (se van a ir completando a medida que se dan)
  * **[Grupo de discusión](https://groups.google.com/group/ucse-seia)** (para consultas, debates, etc.)
  * **[Libro](http://philip.greenspun.com/seia/)**
  * [Material extra](MaterialExtra)
+
+# Curso 2021
+
+ * [Calendario de clases y temas](Clases2021) (en breve se actualizará)
+ * [Videos de las clases](https://drive.google.com/drive/folders/1055krb12MjnWgF_AN23Up_PVfPIq8wnx?usp=sharing)
+ * Entregas: [Enunciados](Entregas2021), [Correcciones](Correcciones2021)
+ * [Detalle de grupos](Grupos2021)
 
 # Curso 2020
 
