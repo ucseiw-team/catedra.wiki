@@ -24,7 +24,7 @@
 - [1 hora] Intro tecnologías de front-end: HTML, CSS y JS (hay slides)
     - jQuery básico
 
-- Dar enunciado Entrega 0 (definir grupos, repo e idea, decirles que elijan bien el nombre del repo, no es "entrega0", ni "webbla" si todavía no validaron bla)
+- Dar enunciado Entrega 0 (revisar tps del año pasado, definir grupos, repo e idea, decirles que elijan bien el nombre del repo, no es "entrega0", ni "webbla" si todavía no validaron bla)
     - dejemos que no elijan todavía tecnología hasta que vean las demos
     - tienen 1 semana
 
@@ -47,7 +47,7 @@
 - [1 hora] Intro Django (linux junto)
 - [1 hora] Introducción a .Net
 
-- Dar enunciado Entrega 1 (revisar tps año pasado, Justificación proyecto, alternativas, clases y perfiles de usuarios, escenarios de uso)
+- Dar enunciado Entrega 1 (justificación proyecto, alternativas, clases y perfiles de usuarios, escenarios de uso)
     - tienen 1 semana
 
 ## Clase 3 (expo, forms, deploys) 17/8
