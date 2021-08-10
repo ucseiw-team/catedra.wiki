@@ -16,7 +16,7 @@ Condiciones de promoción:
 
 |=Enunciado|=Requerido para |=Fecha de entrega|=Fecha de recorrección|=Método de entrega|
 |[[2021-Entrega0]]|Regularizar|10/08|-|Grupo de la asignatura, Wiki del grupo en URL {{{/Entrega0}}}|
-|[[2021-Entrega1]]|Regularizar|xx/xx|xx/xx|Wiki del grupo en URL {{{/Entrega1}}}|
+|[[2021-Entrega1]]|Regularizar|17/08|25/08|Wiki del grupo en URL {{{/Entrega1}}}|
 |[[2021-Entrega2]]|Regularizar|xx/xx|xx/xx|Servidor del grupo, wiki del grupo en URL {{{/Entrega2}}} y repo del grupo|
 |[[2021-Entrega3]]|Regularizar|xx/xx|xx/xx|Servidor del grupo, wiki del grupo en URL {{{/Entrega3}}} y repo del grupo|
 |[[2021-Entrega4]]|Regularizar|xx/xx|xx/xx|Servidor del grupo y repo del grupo|
