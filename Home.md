@@ -7,7 +7,7 @@
 
 # Curso 2021
 
- * [Calendario de clases y temas](Clases2021) (en breve se actualizará)
+ * [Calendario de clases y temas](Clases2021) (se actualiza en cada clase)
  * [Videos de las clases](https://drive.google.com/drive/folders/1055krb12MjnWgF_AN23Up_PVfPIq8wnx?usp=sharing)
  * Entregas: [Enunciados](Entregas2021), [Correcciones](Correcciones2021)
  * [Detalle de grupos](Grupos2021)
