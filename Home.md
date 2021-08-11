@@ -11,7 +11,7 @@
  * [Videos de las clases](https://drive.google.com/drive/folders/1055krb12MjnWgF_AN23Up_PVfPIq8wnx?usp=sharing)
  * Entregas: [Enunciados](Entregas2021), [Correcciones](Correcciones2021)
  * [Detalle de grupos](Grupos2021)
- * Ejemplo de Django dado en clases: [repo](https://github.com/fisadev/ejemplo_django_seia_2021)
+ * Ejemplo de Django dado en clases: [repo](https://github.com/ucseiw-team/ejemplo_django_seia_2021)
 
 # Curso 2020
 
