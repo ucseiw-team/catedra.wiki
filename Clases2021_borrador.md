@@ -30,7 +30,7 @@
 
 ## Clase 2 (usabilidad, intro frameworks) 10/8
 
-- [menos de 2 horas] Usabilidad (faltan slides)
+- [menos de 2 horas] Usabilidad (faltan slides)  <--  esto tomó 3 horas
     - Por qué es importante? (Y remarcar que vamos a ver solo algunas cosas sueltas para que se den idea, no profundizamos)
     - UX vs UI (explicar ambos conceptos, que abarca cómo presentar la info, las acciones, cómo informar de resultados, notificaciones, etc)
         - Mostrar ejemplo de "twitter como una tabla", con por ejemplo que responder un tweet sea "tildá primero el tweet que querés responder 
@@ -45,7 +45,7 @@
     - Tests de usabilidad, A/B testing
 
 - [1 hora] Intro Django (linux junto)
-- [1 hora] Introducción a .Net
+- [1 hora] Introducción a .Net  <-- no se llegó en clase 1
 
 - Dar enunciado Entrega 1 (justificación proyecto, alternativas, clases y perfiles de usuarios, escenarios de uso)
     - tienen 1 semana
