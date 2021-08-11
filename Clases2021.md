@@ -40,6 +40,5 @@
     - Tests de usabilidad, A/B testing
 
 - Introducción a Django (y mini intro a Linux)
-- Introducción a .Net
 
 - Enunciado Entrega 1
