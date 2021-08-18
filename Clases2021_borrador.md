@@ -45,26 +45,26 @@
     - Tests de usabilidad, A/B testing
 
 - [1 hora] Intro Django (linux junto)
-- [1 hora] Introducción a .Net  <-- no se llegó en clase 1
+- [1 hora] Introducción a .Net  <-- no se llegó en clase 1, se dio como video offline
 
 - Dar enunciado Entrega 1 (justificación proyecto, alternativas, clases y perfiles de usuarios, escenarios de uso)
     - tienen 1 semana
 
 ## Clase 3 (expo, forms, deploys) 17/8
 
-- [menos de 2 horas] Exposición Entrega 1 
+- [menos de 2 horas] Exposición Entrega 1   <-- tomó 2 horas y algo
     - y si hacemos debate y corrección en vivo? no les parece mejor? y ahí mismo tomamos nota de lo que falte arreglar, etc
 
 - Dar enunciado Entrega 2 (registro y login, flujos páginas y estados usuarios)
     - tienen 1 seman
 
-- [30 mins] Forms en HTML
+- [30 mins] Forms en HTML  <-- tomó el tiempo pensado
 
-- [30 mins] Práctica separados?: Forms en Django / .Net
+- [30 mins] Práctica separados?: Forms en Django / .Net  <-- tomó el tiempo pensado
 
-- [1 hora] Práctica separados?:
+- [1 hora] Práctica separados?:  <-- tomó el tiempo pensado
     - Deploys con Heroku+Django / .Net?
-    - Manejo de contenido estático en Django / .Net
+    - Manejo de contenido estático en Django / .Net  [no se llegó a dar por la demora en lo primero]
  
 ## Clase 4 (modularidad, queries y templates) 24/8
 
