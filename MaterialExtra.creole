@@ -57,4 +57,4 @@
 ** Tutorial de referencia: https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-5.0&tabs=visual-studio
 * Libro con ejemplos en .NET Core MVC: https://aspnetcoremaster.com/little-aspnetcore-book/
 * Conexión con una BBDD en Azure: https://docs.microsoft.com/en-us/azure/app-service/tutorial-dotnetcore-sqldb-app?pivots=platform-linux#create-production-sql-database
-* Edición de plantillas por defecto de Identity: https://docs.microsoft.com/en-us/aspnet/core/security/authentication/scaffold-identity?view=aspnetcore-5.0&tabs=visual-studio#scaffold-identity-into-a-razor-project-with-authorization
+* Edición de plantillas por defecto de Identity: https://docs.microsoft.com/en-us/aspnet/core/security/authentication/scaffold-identity?view=aspnetcore-5.0&tabs=visual-studio#scaffold-identity-into-an-mvc-project-with-authorization
