@@ -21,14 +21,14 @@
         - Requests y responses, partes
         - Falta de estado, mecanismos para lograrlo (cookies)
 
-- Intro tecnologías de front-end: HTML, CSS y JS (hay slides)
+- Intro tecnologías de front-end: HTML, CSS y JS
     - jQuery básico
 
 - Enunciado Entrega 0
 
 ## Clase 2 [10/8]
 
-- Usabilidad (faltan slides)
+- Usabilidad
     - Por qué es importante?
     - UX vs UI
         - Ejemplo: Registración y aceptación de usuarios
@@ -42,3 +42,14 @@
 - Introducción a Django (y mini intro a Linux)
 
 - Enunciado Entrega 1
+
+## Clase 3 [17/8]
+
+- Exposición Entrega 1
+
+- Enunciado Entrega 2
+
+- Forms en HTML
+- Forms en Django
+
+- Deploys con Heroku+Django
