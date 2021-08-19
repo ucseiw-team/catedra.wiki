@@ -26,6 +26,11 @@
 
 - Enunciado Entrega 0
 
+- Links videos youtube: 
+    - [Clase 1 - Parte 1 y 2 - Introducción y Justificación del proyecto](https://youtu.be/cSOOxRLMzyw)
+    - [Clase 1 - Parte 3 - Arquitectura de la Web](https://youtu.be/PX-OQZz7Jmg)
+    - [Clase 1 - Parte 4 - HTML, CSS, JS](https://youtu.be/rywEtu0jFd8)
+
 ## Clase 2 [10/8]
 
 - Usabilidad
@@ -42,6 +47,11 @@
 - Introducción a Django (y mini intro a Linux)
 
 - Enunciado Entrega 1
+
+- Links videos youtube: 
+    - [Clase 2 - Parte 1 - Usabilidad](https://youtu.be/LtUo6D5GHaE)    
+    - [Clase 2 - Parte 2 - Usabilidad](https://youtu.be/a0fy8CW9TLg)
+    - [Clase 2 - Parte 3 - Intro Django](https://youtu.be/-BfIl6L3XqA)
 
 ## Clase 3 [17/8]
 
