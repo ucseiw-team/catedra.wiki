@@ -63,3 +63,5 @@
 - Forms en Django
 
 - Deploys con Heroku+Django
+- Links videos youtube: 
+    - [Clase 3 - Parte 2 - Entrega 2 - Django - Deploy Heroku](https://youtu.be/I_5CFo3GUuU) 
