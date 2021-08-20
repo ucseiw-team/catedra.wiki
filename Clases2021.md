@@ -64,4 +64,4 @@
 
 - Deploys con Heroku+Django
 - Links videos youtube: 
-    - [Clase 3 - Parte 2 - Entrega 2 - Django - Deploy Heroku](https://youtu.be/I_5CFo3GUuU) 
+    - [Clase 3 - Parte 3 - Entrega 2 - Django - Deploy Heroku](https://youtu.be/I_5CFo3GUuU)
