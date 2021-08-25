@@ -74,7 +74,7 @@
 
 - Django - Migraciones
 - Django - Archivos estáticos 
-- Django - ORM
+- Django - Queries a la BD
 - .Net
 - Enunciado Entrega 3
 
