@@ -80,3 +80,4 @@
 
 - Links videos youtube: 
    - [Clase 4 - Parte 1 - Modularidad](https://youtu.be/BtAD09I3sBw)
+   - [Clase 4 - Parte 2 - Django](https://youtu.be/3-JqP4U0kC4)
