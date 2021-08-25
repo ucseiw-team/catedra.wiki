@@ -80,6 +80,6 @@
 
 - Links videos youtube: 
    - [Clase 4 - Parte 1 - Modularidad](https://youtu.be/BtAD09I3sBw)
-   - [Clase 4 - Parte 2 - Django](https://youtu.be/3-JqP4U0kC4)
+   - [Clase 4 - Parte 2 - Django - Migraciones - Archivos estáticos](https://youtu.be/3-JqP4U0kC4)
    - [Clase 4 - Parte 3 - Queries a la BD](https://youtu.be/XvnondhRlrk)
 
