@@ -75,7 +75,7 @@
 - Django - Migraciones
 - Django - Archivos estáticos 
 - Django - ORM
-- Net
+- .Net
 - Enunciado Entrega 3
 
 - Links videos youtube: 
