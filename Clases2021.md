@@ -67,3 +67,16 @@
    - [Clase 3 - Parte 1 - Presentaciones](https://youtu.be/-t0IYn2Z4pU)
    - [Clase 3 - Parte 2 - Presentación último grupo](https://youtu.be/RdguQg-ZYXI)
    - [Clase 3 - Parte 3 - Entrega 2 - Django - Deploy Heroku](https://youtu.be/I_5CFo3GUuU)
+
+## Clase 4 [24/8]
+
+- Modularidad
+
+- Django - Migraciones
+- Django - Archivos estáticos 
+- Django - ORM
+- Net
+- Enunciado Entrega 3
+
+- Links videos youtube: 
+   - [Clase 4 - Parte 1 - Modularidad](https://youtu.be/BtAD09I3sBw)
