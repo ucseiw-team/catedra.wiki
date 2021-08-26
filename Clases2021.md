@@ -68,8 +68,6 @@
    - [Clase 3 - Parte 2 - Presentación último grupo](https://youtu.be/RdguQg-ZYXI)
    - [Clase 3 - Parte 3 - Entrega 2 - Django - Deploy Heroku](https://youtu.be/I_5CFo3GUuU)
 
-<<<<<<< HEAD
- 
 ## Clase 4 (modularidad, queries y templates) 24/8
 
 - Adeudado de clase anterior:
