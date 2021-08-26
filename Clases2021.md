@@ -67,3 +67,26 @@
    - [Clase 3 - Parte 1 - Presentaciones](https://youtu.be/-t0IYn2Z4pU)
    - [Clase 3 - Parte 2 - Presentación último grupo](https://youtu.be/RdguQg-ZYXI)
    - [Clase 3 - Parte 3 - Entrega 2 - Django - Deploy Heroku](https://youtu.be/I_5CFo3GUuU)
+
+ 
+## Clase 4 (modularidad, queries y templates) 24/8
+
+- Adeudado de clase anterior:
+    - Manejo de contenido estático en Django / .Net
+
+- Modularidad de software
+    - Por qué es bueno separar
+    - Frontend vs backend
+        - Server side rendering vs client side rendering
+    - Separación en módulos
+        - Por qué
+        - Alternativas de implementación
+        - APIs intermódulos
+    - Mobile vs desktop
+    - Documentación, tipos y herramientas
+
+- Templates en Django (herencia, includes, tags y filters) / .Net
+
+- Queries en Django (filters, orden, select relateds, update, filtros con Q, laziness) / .Net
+
+- Entrega 3 (discusión y acuerdos de qué incluir en esta entrega para cada grupo)
