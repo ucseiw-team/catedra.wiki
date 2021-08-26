@@ -70,7 +70,7 @@
 
 - Suben Entrega 2, pero diría de no hacer exposición y debate de esto porque son logins nomás
 
-- [menos de 2 horas] Modularidad de software (faltan slides pero mucho se saca de varias que existen)
+- [menos de 2 horas] Modularidad de software (faltan slides pero mucho se saca de varias que existen)  <-- tomó casi 2 horas
     - Necesidad de separar código de lógica vs código de presentación
         - Por qué
         - Frontend vs backend, sistemas de templates vs todo pegado junto
@@ -85,13 +85,14 @@
             - Ecosistema de apps
     - Documentación, tipos y herramientas
 
-- [menos de 1 hora] Práctica separados?:
+- [menos de 1 hora] Práctica separados?:  <-- tomó casi 1 hora
     - Templates en Django (herencia, includes, tags y filters) / .Net
     - Queries en Django (filters, orden, select relateds, update, filtros con Q, laziness) / .Net
 
 - [30 mins] Dar enunciado Entrega 3 (manejo contenido/feature principal parte1 decidido por grupo, modelo datos de eso, flujos estados y páginas de eso)
     - tiempo para charlar con cada grupo lo que creemos que puede incluir la entrega
     - tienen 2 semanas, seguro les van a faltar cosas pero luego viene siguiente entrega que puede re-abarcar esas cosas y con mucho tiempo
+    <-- tomó 1 hora
 
 ## Clase 5 (frontend y apis) 31/8
 
