@@ -68,6 +68,7 @@
    - [Clase 3 - Parte 2 - Presentación último grupo](https://youtu.be/RdguQg-ZYXI)
    - [Clase 3 - Parte 3 - Entrega 2 - Django - Deploy Heroku](https://youtu.be/I_5CFo3GUuU)
 
+<<<<<<< HEAD
  
 ## Clase 4 (modularidad, queries y templates) 24/8
 
@@ -90,3 +91,8 @@
 - Queries en Django (filters, orden, select relateds, update, filtros con Q, laziness) / .Net
 
 - Entrega 3 (discusión y acuerdos de qué incluir en esta entrega para cada grupo)
+
+- Links videos youtube: 
+   - [Clase 4 - Parte 1 - Modularidad](https://youtu.be/BtAD09I3sBw)
+   - [Clase 4 - Parte 2 - Django - Migraciones - Archivos estáticos](https://youtu.be/3-JqP4U0kC4)
+   - [Clase 4 - Parte 3 - Queries a la BD](https://youtu.be/XvnondhRlrk)
