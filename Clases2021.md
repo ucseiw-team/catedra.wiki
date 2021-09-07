@@ -95,14 +95,29 @@
    - [Clase 4 - Parte 2 - Django - Migraciones - Archivos estáticos](https://youtu.be/3-JqP4U0kC4)
    - [Clase 4 - Parte 3 - Queries a la BD](https://youtu.be/XvnondhRlrk)
 
-## Clase 5 (apis, dns[clase 6], ajax)
+## Clase 5 (apis, dns[clase 6], ajax) 31/8
 
-- APIs Web
-    - REST
-    - JSON
-    - AJAX
-    - Integración con redes sociales
+- APIs web
+    - Un poco de historia
+    - API web en la actualidad
+      - JSON
+      - REST
+    - Consumir APIs web
 
-- DNS
+- AJAX
 
-- APIs Web y AJAX en frontend y Django.
+- Integración con redes sociales y OAuth
+    - Por qué integramos?
+    - OAuth
+
+- DNS (era de clase 6, intercambiado con el tema de frameworks de frontend)
+   - El problema que resuelve DNS
+   - Cómo funciona DNS?
+
+- Práctica de AJAX en frontend
+- Práctica de APIs web en Django
+
+- Links videos youtube: 
+  - [Clase 5 - Parte 1 - APIs web y AJAX](https://youtu.be/eN87nnDk8bY)
+  - [Clase 5 - Parte 2 - Integración con redes sociales y OAuth](https://youtu.be/Qon6ojpWTuw)
+  - [Clase 5 - Parte 3 - DNS](https://youtu.be/1MIi_JqGc6g)
