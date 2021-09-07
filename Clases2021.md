@@ -94,3 +94,37 @@
    - [Clase 4 - Parte 1 - Modularidad](https://youtu.be/BtAD09I3sBw)
    - [Clase 4 - Parte 2 - Django - Migraciones - Archivos estáticos](https://youtu.be/3-JqP4U0kC4)
    - [Clase 4 - Parte 3 - Queries a la BD](https://youtu.be/XvnondhRlrk)
+
+## Clase 5 [31/8]
+- APIs web
+    - Un poco de historia
+    - API web en la actualidad
+      - JSON
+      - REST
+    - Consumir APIs web
+- AJAX
+
+- Integración con redes sociales y OAuth
+    - Por qué integramos?
+    - Cómo sucede internamente?
+
+- OAuth
+
+    - Ventajas de utilizar OAuth 
+      - Mode: user
+      - Mode: developer
+      - Mode: otro sitio
+
+- DNS
+   - El problema que resuelve DNS
+   - Cómo funciona DNS?
+   - Servidores DNS autoritativos
+   - Problemas de caché
+   - DNS y privacidad
+   - Cómo registro un dominio?
+- Practica Django / .Net
+
+- Links videos youtube: 
+  - [Clase 5 - Parte 1 - APIs web y AJAX](https://youtu.be/eN87nnDk8bY)
+  - [Clase 5 - Parte 2 - Integración con redes sociales y OAuth](https://youtu.be/Qon6ojpWTuw)
+  - [Clase 5 - Parte 3 - DNS](https://youtu.be/1MIi_JqGc6g)
