@@ -102,24 +102,26 @@
     - REST
     - Integración con Redes Sociales y OAuth
     - AJAX
+    <-- tomó 2 horas 10
 
 - [1 hora] Frameworks de frontend MV/VM (hay slides, pero hay que separar lo de AJAX para llevarlo a lo anterior)
-    - [todo lo que ya tenemos]
+    - [todo lo que ya tenemos] <-- tomó xx
 
-- [1 hora] Práctica separados?:
-    - AJAX en Django / .Net
-    - API REST en Django / .Net
+- [30 mins] AJAX (principalmente frontend, con algo de backend solo para poder tener un ejemplo)
+- [30 mins] API REST en Django / .Net
+    <-- tomó 1 hora entre las dos cosas pero sin explicar DRF
 
 ## Clase 6 (expo, dns y encodings) 7/9
 
 - [menos de 2 horas] Exposición Entrega 3
     - y si hacemos debate y corrección en vivo? no les parece mejor? y ahí mismo tomamos nota de lo que falte arreglar, etc
+        <-- tomó 1 hora porque hubo menos grupos y bastante incompletos
 
 - [1 hora] DNS (hay slides, no cambia nada)
-    - [todo lo que ya tenemos]
+    - [todo lo que ya tenemos] <-- tomó más de 1 hora
 
 - [30 mins] Unicode y encodings (hay slides, no cambia nada, nomás asociar a "ya que vimos cómo cargar data...")
-    - [todo lo que ya tenemos]
+    - [todo lo que ya tenemos]  <-- tomó 1 hora
 
 - Dar enunciado Entrega 4 pero durante la semana, en base a lo que se vea en la expo, y seguro va a tener parte de re-entrega 
   de la entrega 3, pero tendrían tiempo (manejo contenido/feature principal parte2 decidido por grupo)
