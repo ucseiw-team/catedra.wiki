@@ -68,7 +68,7 @@
    - [Clase 3 - Parte 2 - Presentación último grupo](https://youtu.be/RdguQg-ZYXI)
    - [Clase 3 - Parte 3 - Entrega 2 - Django - Deploy Heroku](https://youtu.be/I_5CFo3GUuU)
 
-## Clase 4 (modularidad, queries y templates) 24/8
+## Clase 4 [24/8]
 
 - Adeudado de clase anterior:
     - Manejo de contenido estático en Django / .Net
@@ -95,7 +95,7 @@
    - [Clase 4 - Parte 2 - Django - Migraciones - Archivos estáticos](https://youtu.be/3-JqP4U0kC4)
    - [Clase 4 - Parte 3 - Queries a la BD](https://youtu.be/XvnondhRlrk)
 
-## Clase 5 (apis, dns[clase 6], ajax) 31/8
+## Clase 5 [31/8]
 
 - APIs web
     - Un poco de historia
@@ -121,3 +121,12 @@
   - [Clase 5 - Parte 1 - APIs web y AJAX](https://youtu.be/eN87nnDk8bY)
   - [Clase 5 - Parte 2 - Integración con redes sociales y OAuth](https://youtu.be/Qon6ojpWTuw)
   - [Clase 5 - Parte 3 - DNS](https://youtu.be/1MIi_JqGc6g)
+
+
+## Clase 6 [7/9]
+
+- Presentación Entrega 3
+
+- Unicode y Encodings
+
+- Frameworks de Frontend (era de clase 5, intercambiado con el tema de DNS)
