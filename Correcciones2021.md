@@ -8,7 +8,7 @@
 **Proyecto cancelado**
 
 
-# Grupo 2 (url no presentada)
+# Grupo 2 (url no presentada, proyecto cancelado)
 
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
@@ -28,6 +28,7 @@
 
 - No hacía falta hacer el flujo de páginas de todo lo demás aparte de la registración y activación, pero no hay drama con que lo hayan hecho :)
 
+**Proyecto cancelado**
 
 # Grupo 3: https://organizat.herokuapp.com/
 
