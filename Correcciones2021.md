@@ -8,7 +8,7 @@
 **Proyecto cancelado**
 
 
-# Grupo 2 (url no presentada)
+# Grupo 2 (url no presentada, proyecto cancelado)
 
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
@@ -16,6 +16,8 @@
 | 1       | No aprobada, correcciones pendientes |                                       |
 | 2       | No aprobada, no entregada en parte   |                                       |
 | 3       | *En desarrollo*                      |                                       |
+
+**Proyecto cancelado**
 
 ### Correcciones pendientes:
 
@@ -34,28 +36,29 @@
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
 | 0       | Aprobada                             | -                                     |
-| 1       | No aprobada, correcciones pendientes |                                       |
-| 2       | No aprobada, correcciones pendientes |                                       |
-| 3       | *En desarrollo*                      |                                       |
+| 1       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente *  |
+| 2       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente    |
+| 3       | No aprobada, correcciones pendientes |                                       |
+| 4       | *En desarrollo*                      |                                       |
 
 ### Correcciones pendientes:
 
-- En el análisis competitivo faltarían alternativas offline. Por ejemplo, la gente puede organizarse simplemente hablando y distribuyéndose el trabajo en persona.
-- En el análisis competitivo faltaría la alternativa online probablemente más usada para esto: apps de mensajería (whatsapp, facebook, mail, etc). Es lo que la gente usa casi siempre para resolver este problema, así que ustedes van a tener que convencerlos de dejar esas herramientas en favor de la de ustedes.
-- Faltaron los perfiles de usuarios de ejemplo. Quizás se olvidaron? Porque está el título, pero nada de texto dentro.
-- En los escenarios de uso es super importante que arranquen con la necesidad que el usuario viene a resolver. Ej: un usuario necesita organizar un viaje de pesca. Para ello, blablabla... Ustedes describieron lo que puede hacer en el sitio, pero no por qué, qué necesidad están resolviendo con eso.
-- En los escenarios de uso falta un poco de especificidad respecto a cómo el usuario hace lo que dicen en el sitio. Ej: "entra al menú bla, clickea la opción X, eso lo lleva al listado de Z".
-- La registración está fallando con problemas de autenticación de smtp. También en otros intentos no mostró ningún error, pero tampoco envió el mail de activación.
-- El link de administración no funciona cuando estamos logueados, probablemente le falta una "/" al inicio de la url.
-- El flujo de estados tiene varios problemas: 
-    - Visitante no sería un estado en la db, porque justamente es alguien que no intentó registrarse. Si quieren se puede incluir igual en el diagrama, pero márquenlo de forma diferente.
-    - La separación entre Registrado y En Proceso de Validación no existe en la realidad: son la misma cosa, ustedes no tienen un cambio de estado en la db cuando el usuario recibe el mail, no tienen forma de enterarse de que lo recibió. En la db solo van a tener un estado donde el usuario está pendiente de activar su cuenta, y luego cuando entre al link, ese usuario va a pasar a un estado ya activado. No hay un paso intermedio del que ustedes puedan enterarse para cambiar el estado en la db.
-    - Faltan los estados posibles después de Validado: no se lo puede banear? no se lo puede eliminar?
-- En el flujo de páginas, tienen un paso muy mágico que deberían  mostrar cómo se hace, cuáles son las páginas/botones/links para eso: el paso que dice "el usuario activa su cuenta". Ahí "escondieron" una parte no menor del diagrama.
+- Si intentamos loguearnos sin confirmar la cuenta o con datos erroneos, no deja entrar pero no muestra ningún mensaje.
+- Los perfiles de usuario no son perfiles de usuarios como vimos en clases.
+- En el flujo de estado de usuarios, faltaría el estado eliminado (que técnicamente es un cambio de estado en la db, porque antes antes había un dato y ahora ya no).
+- En el flujo de estado de usuarios, no se puede desbanear a un usuario.
+- No es posible unirse a un grupo, al entrar al link no hace nada y el usuario nunca aparece en la lista del evento (quizás lo rompieron? porque en la demo lo habían hecho)
+- Al cargar un evento se permiten elegir estados que no debería poder ver el usuario.
+- Al cargar un evento no se valida que la fecha de cierre sea posterior a la de inicio.
+- Al intentar ingresar a un evento con un link, el sitio crashea con un error.
+- No están entregados los modelos y flujos del contenido en la wiki.
 
 ### Otras observaciones:
 
 - 👍🏻  (no sabía que se podía hacer esto!)
+- La validación de usuario logeado muestra un "alert" de JS en lugar de redirigir a la pantalla correspondiente, es poco amigable para el usuario.
+- Mejora: no está bueno que muestren a todos los usuarios opciones en el menú que solo están habilitadas para usuarios de tipo "administrador".
+- El segundo diagrama que se pide, el de página, lo hacemos con recángulos y no con elipses. Estaría bueno que respeten el mismo formato para evitar confusiones.
 
 
 # Grupo 4: https://rafaelacolabora.azurewebsites.net/
@@ -63,17 +66,13 @@
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
 | 0       | Aprobada                             | -                                     |
-| 1       | No aprobada, correcciones pendientes |                                       |
-| 2       | No aprobada, correcciones pendientes |                                       |
-| 3       | *En desarrollo*                      |                                       |
+| 1       | No aprobada, correcciones pendientes | Aprobada                              |
+| 2       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
+| 3       | No aprobada (no entregada)           |                                       |
+| 4       | *En desarrollo*                      |                                       |
 
 ### Correcciones pendientes:
 
-- El segundo escenario de uso parte con esto: "El usuario tiene como necesidad comentar una publicación". Esto no es muy real, la gente no se levanta con ganas de comentar en algún post :) En vez, la necesidad probablemente sea algo como "Después de ver una publicación, el usuario necesita consultar por detalles respecto a cómo colaborar"... Etc. Una necesidad real, y luego cómo se resuelve con alguna feature del sitio.
-- En el primer escenario pasa lo mismo pero menos grave. La necesidad es probablemente algo como "conseguir dinero para X causa", y la feature que ustedes dan para resolver esa necesidad es publicar una publicación. El usuario no tiene necesidad de hacer una publicación, sino de conseguir donaciones.
-- No hay ningún escenario de uso de alguien que quiera donar/ayudar, y por eso entre al sitio a ver en qué puede colaborar? No sería uno de los principales?
-- Algo que no nos quedó claro: en qué momento y cómo usan la activación de la cuenta? En el flujo de páginas pareciera que es un paso extra opcional que el usuario hace si quiere. Y en la registración pareciera que no requiere activar la cuenta para usar el sitio. Esto es así?
-- En el flujo de páginas de la activación, qué es la flecha que va desde la última página hacia la primera? Qué acción genera eso?
 - Faltó un link que se vea no estando logueado pero que lleve a una página que requiera login, para probar que redirecciona al login y luego de vuelta a la página automáticamente si el usuario no estaba logueado.
 - El flujo de páginas y estados de la wiki no es el mismo que está implementado en el sitio.
 
@@ -88,26 +87,24 @@
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
 | 0       | Aprobada                             | -                                     |
-| 1       | No aprobada, correcciones pendientes |                                       |
-| 2       | No aprobada, correcciones pendientes |                                       |
-| 3       | *En desarrollo*                      |                                       |
+| 1       | No aprobada, correcciones pendientes | Aprobada pero detalle a corregir      |
+| 2       | No aprobada, correcciones pendientes | Aprobada pero correcciones pendientes |
+| 3       | No aprobada, correcciones pendientes |                                       |
+| 4       | *En desarrollo*                      |                                       |
 
 ### Correcciones pendientes:
 
-- Como alternativa offline falta probablemente la forma más común de canje: entre conocidos (amigos, familia, etc), intercambiando cosas que saben que el otro tiene y les interesa.
-- Otra alternativa offline importante que existe y faltaría, son las ferias de trueque.
-- Los perfiles de usuarios no son una descripción genérica de usuarios, sino ejemplos concretos como vimos en clases, para ayudarnos a ponernos en el lugar del usuario y sus necesidades (incluyendo datos que nos ayuden a entenderlo, como edad, conocimientos, gustos, necesidad que quiere resolver con el sitio, etc).
-- Faltaría un escenario de uso importante que probablemente exista mucho: la persona que está buscando para "ver qué encuentra", como cuando la gente va a una feria de trueque a ver si encuentra algo interesante.
-- En los escenarios de uso falta un poco de especificidad respecto a cómo el usuario hace lo que dicen en el sitio. Ej: "entra al menú bla, clickea la opción X, eso lo lleva al listado de Z".
-- En el flujo de estados: un usuario activo no puede eliminar su cuenta?
-- El flujo de páginas no es un flujo de páginas, sino un diagrama de flujo (de los de programación, etc). La idea de un diagrama de flujo de páginas es ver las páginas del sitio y las acciones que van haciendo que el usuario se mueva entre ellas para lograr algo (en este caso, registrarse). Pueden ver un buen ejemplo de esto resuelto en el grupo 2 (aunque ellos agregaron bastante más de lo que hacía falta, porque abarcaron más features, como recuperar contraseña).
-- Faltó un link que se vea no estando logueado pero que lleve a una página que requiera login, para probar que redirecciona al login y luego de vuelta a la página automáticamente si el usuario no estaba logueado.
+- En los perfiles de usuarios faltaría especificar el dispositivo desde el que accede.
+- En el flujo de páginas de la entrega 2, faltan acciones como por ejemplo lo que sucede si el usuario se intenta loguear o registrar con datos incorrectos.
+- Cuando se intenta ingresar sin validar la cuenta da un error de credenciales (lo mismo que si se ingresan datos incorrectos) que está en inglés y con un formato difícil de ver (texto negro sobre fondo oscuro).
+- Faltaría algún mecanismo para filtrar artículos.
+- Las imágenes con diferentes tamaños no deberían romper la página de detalle.
+- Los campos en el formulario de carga aparecen en inglés mientras el resto del sitio es en español.
+- No están entregados los modelos y flujos del contenido en la wiki.
 
 ### Otras observaciones:
 
 - Ojo con las desventajas que listan de truequeweb.com, no vaya a ser que caigan en la misma :)
-- En la registración se están pidiendo bastantes datos, quizás podría simplificarse y pedir solo mail y password, o nombre de usuario y password, etc.
-- El link de recuperar contraseña no está funcionando. No era parte de la entrega, pero avisamos por las dudas.
 
 
 # Grupo 6: https://sacatuturno.herokuapp.com/
@@ -115,17 +112,23 @@
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
 | 0       | Aprobada                             | -                                     |
-| 1       | No aprobada, detalles a corregir     |                                       |
-| 2       | No aprobada, correcciones pendientes |                                       |
-| 3       | *En desarrollo*                      |                                       |
+| 1       | No aprobada, detalles a corregir     | Aprobada con detalle a corregir       |
+| 2       | No aprobada, correcciones pendientes | Aprobada pero correcciones pendientes |
+| 3       | No aprobada, correcciones pendientes |                                       |
+| 4       | *En desarrollo*                      |                                       |
 
 ### Correcciones pendientes:
 
-- En el análisis competitivo haría falta considerar competidores desde el lado del manejo de la agenda de turnos, ya que el sitio de ustedes reemplazaría también esa función, que la gente resuelve con otras herramientas hoy en día.
-- En los perfiles de usuarios se podría agregar un poco más de info que describa a la persona, para tener una idea más concreta de cómo es.
-- En los escenarios de uso falta un poco de especificidad respecto a cómo el usuario hace lo que dicen en el sitio. Ej: "entra al menú bla, clickea la opción X, eso lo lleva al listado de Z".
-- La registración está fallando con un error de SMTP, impidiendo que creemos y activemos usuarios.
-- Faltó un link que se vea no estando logueado pero que lleve a una página que requiera login, para probar que redirecciona al login y luego de vuelta a la página automáticamente si el usuario no estaba logueado.
+- En los perfiles de usuarios habría que agregar dispositivo desde el que accede, y conocimientos técnicos/de informática.
+- El enlace "Registrate" desde el formulario de login está roto.
+- Si intentamos ingresar sin confirmar la cuenta, no nos deja entrar pero no muestra ningún mensaje.
+- Dar feedback al usuario de los errores en el formulario de registración (si hay un error en el correo por ejemplo, no se informa).
+- El sitio no tiene una home page útil.
+- No es posible editar el servicio ofrecido una vez creado.
+- No es posible entrar a ver el detalle de un servicio que aparece en el listado.
+- No hay filtros más allá de las categorías (ej: fechas, lugar, etc).
+- No están entregados los modelos y flujos del contenido en la wiki.
+
 
 ### Otras observaciones:
 
@@ -137,17 +140,21 @@ Ninguna.
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
 | 0       | Aprobada                             | -                                     |
-| 1       | Aprobada con un detalle a corregir   |                                       |
-| 2       | No aprobada, correcciones pendientes |                                       |
-| 3       | *En desarrollo*                      |                                       |
+| 1       | Aprobada con un detalle a corregir   | Aprobada con detalle a corregir       |
+| 2       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
+| 3       | No aprobada, correcciones pendientes |                                       |
+| 4       | *En desarrollo*                      |                                       |
 
 ### Correcciones pendientes:
 
-- En los perfiles de usuarios se podría agregar un poco más de info que describa a la persona, para tener una idea más concreta de cómo es.
-- Faltó un link que se vea no estando logueado pero que lleve a una página que requiera login, para probar que redirecciona al login y luego de vuelta a la página automáticamente si el usuario no estaba logueado.
-- La registración no tiene activación por mail, ni login con cuentas de redes sociales. Cómo planean evitar la creación en masa de usuarios falsos? Algún mecanismo que prevenga eso deberían tener.
+- En los perfiles de usuarios habría que agregar dispositivo desde el que accede, y conocimientos técnicos/de informática. Y en el último perfil faltaría la edada.
+- No es posible crear publicaciones desde la UI (al clickear en guardar, se refresca la página y no se ve nada y tampoco se muestra un error).
+- Si creamos publicaciones desde el admin, el sitio se rompe completamente (errores de React y se ve una página en blanco).
 - El flujo de estados de usuarios seguro está muy incompleto: no se lo puede banear? no se lo puede eliminar? Si deciden agregar activación por mail, también faltaría.
+- El sitio no funciona en Firefox (también queda en blanco).
+- Al no haber publicaciones cargadas y no poder cargar nuevas, no podemos corregir nada de la entrega 3.
+- No están entregados los modelos y flujos del contenido en la wiki.
 
 ### Otras observaciones:
 
-Ninguna.
+- Muy bueno que incorporaron chequeo del dominio del mail.
