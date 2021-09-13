@@ -30,6 +30,7 @@
 
 - No hacía falta hacer el flujo de páginas de todo lo demás aparte de la registración y activación, pero no hay drama con que lo hayan hecho :)
 
+**Proyecto cancelado**
 
 # Grupo 3: https://organizat.herokuapp.com/
 
