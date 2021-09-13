@@ -17,8 +17,6 @@
 | 2       | No aprobada, no entregada en parte   |                                       |
 | 3       | *En desarrollo*                      |                                       |
 
-**Proyecto cancelado**
-
 ### Correcciones pendientes:
 
 - Tienen dos competidores enormes que no tuvieron en cuenta: Amazon (por medio de sus ebook readers, donde la gente compra libros para leer), y Book Depository (venta de libros con envío global, mucha gente en Argentina compra por ahí). Deberían incluírlos en el análisis competitivo, porque son una parte grande de la compra y venta de libros actualmente.
