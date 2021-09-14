@@ -130,3 +130,7 @@
 - Unicode y Encodings
 
 - Frameworks de Frontend (era de clase 5, intercambiado con el tema de DNS)
+
+- Links videos youtube: 
+  - [Clase 6 - Parte 1 - Unicode y Encodings](https://youtu.be/WSYhwsT-z5U)
+  - [Clase 6 - Parte 2 - Frameworks JS - Vue.js](https://youtu.be/00bDaRNZZb0)
