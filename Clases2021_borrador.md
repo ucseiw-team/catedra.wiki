@@ -139,7 +139,7 @@
 
 - [1 hora] Práctica separados?: Full text search en Django / .Net
 
-- Dar enunciado Entrega 5 (búsqueda, denuncias, board moderación)
+- Dar enunciado Entrega 5 (búsqueda, denuncias, board moderación)  <-- movida una semana porque ellos venían mal, era posible venir bien
     - tienen 1 semana
 
 ## Clase 8 (escalabilidad, virtualización) 5/10
