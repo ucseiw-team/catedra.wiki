@@ -144,3 +144,6 @@
 - Práctica de full text search en Django / .Net
 
 - Postergadas las fechas de entregas: Recuperatorio Entrega 3, Entrega 4, consigna de Entrega 5
+- Links videos youtube: 
+  - [Clase 7 - Parte 1 - Búsqueda](https://youtu.be/6YWC8JrMtGE)
+  - [Clase 7 - Parte 2 - Búsqueda practica Django](https://youtu.be/XxgmhcKPwKs)
