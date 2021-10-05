@@ -134,3 +134,13 @@
 - Links videos youtube: 
   - [Clase 6 - Parte 1 - Unicode y Encodings](https://youtu.be/WSYhwsT-z5U)
   - [Clase 6 - Parte 2 - Frameworks JS - Vue.js](https://youtu.be/00bDaRNZZb0)
+
+## Clase 7 [28/9]
+
+- Presentación Entrega 4
+
+- Búsqueda y urls amigables
+
+- Práctica de full text search en Django / .Net
+
+- Postergadas las fechas de entregas: Recuperatorio Entrega 3, Entrega 4, consigna de Entrega 5
