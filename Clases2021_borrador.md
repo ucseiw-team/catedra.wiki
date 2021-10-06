@@ -146,12 +146,12 @@
 
 - Suben Entrega 5, pero diría de no hacer exposición y debate de esto porque son solo las búsquedas
 
-- [menos de 2 horas] Escalabilidad (ya hay slides)
+- [menos de 2 horas] Escalabilidad (ya hay slides) <-- llevó 2 horas y algo
     - [todo lo que ya tenemos, y agregar:]
     - Docker, virtualización
     - Desnormalización de db
 
-- [menos de 1 hora] Práctica:
+- [menos de 1 hora] Práctica:  <-- llevó 1 hora
     - Ejemplo docker
 
 - Dar enunciado Entrega 6 de promoción (escalabilidad con docker)
