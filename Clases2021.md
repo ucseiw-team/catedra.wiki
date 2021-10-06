@@ -147,3 +147,14 @@
 - Links videos youtube: 
   - [Clase 7 - Parte 1 - Búsqueda](https://youtu.be/6YWC8JrMtGE)
   - [Clase 7 - Parte 2 - Búsqueda practica Django](https://youtu.be/XxgmhcKPwKs)
+
+## Clase 8 [5/10]
+
+- Escalabilidad 
+- Virtualización y Docker
+
+- Práctica de Docker y Docker-compose
+
+- Enunciados entregas 5 y 6
+
+- Consultas para el parcial
