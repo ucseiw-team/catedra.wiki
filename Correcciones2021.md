@@ -106,7 +106,7 @@
 | 1       | No aprobada, detalles a corregir     | Aprobada con detalle a corregir       |
 | 2       | No aprobada, correcciones pendientes | Aprobada pero correcciones pendientes |
 | 3       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
-| 4       | *Corrección pendiente*               |                                       |
+| 4       | No aprobada, correcciones pendientes | *En desarrollo*                       |
 | 5       | *En desarrollo*                      |                                       |
 
 ### Correcciones pendientes:
@@ -115,6 +115,11 @@
 - En los forms de registración y de login, si hay algún problema, se vuelve al form pero sin mostrar los problemas en ninguna parte (ej: si las passwords no coinciden, o el nombre de usuario es inválido, o no tenemos la cuenta activada, etc).
 - No es posible entrar a ver el detalle de un servicio que aparece en el listado (y tampoco se ven todos los campos en el listado, porque el nombre del servicio no se ve ahí).
 - No hay filtros más allá de las categorías (ej: fechas, lugar, etc).
+- Al sacar un turno, el paso de elegir el rango de fechas pide dos fechas sin indicar si se trata del inicio/fin del turno que uno quiere tener, o si es un rango de fechas dentro del cual nos van a asignar un turno.
+- Al sacar un turno, luego del paso de elegir el rango de fechas, nos redirige a una página de perfil donde vemos el servicio del otro usuario, y podemos editarlo!!! (o sea, el usuario que pide el turno puede agarrar y cambiarle la descripción a la doctora a la que se lo pide). Por las dudas, esto lo probamos con el super usuario que ustedes nos dieron, porque al no poder registrar nuevos usuarios, no pudimos probar con un usuario normal.
+- Al sacar turno, lo que se ve como calendario no son los momentos disponibles del profesional, sino un calendario con cosas hardcodeadas. Se nota que está en desarrollo todavía, porque al hacerle click además aparecen alerts con data de debug.
+- No pudimos corregir la feature de aceptar turno por no poder registrar un segundo usuario.
+- No encontramos la feature de cargar manualmente turnos siendo profesional.
 - El modelo de datos en la entrega 3 apunta a una url que tira un 404, con lo que no estaría entregado.
 - En los flujos de páginas faltarían las flechas de los casos donde los usuarios ingresan data incorrecta (bastante simple de arreglar).
 - En los flujos de estados del contenido no pudimos corregir buena parte de lo que dicen las flechas porque la resolución de las imágenes no lo permite. Los estados y la estructura en general parecen bien, pero nos falta ver lo que dicen la mayoría de las flechas porque no se llega a leer. Usen más pixeles, que no son caros :p
@@ -124,6 +129,7 @@
 
 ### Otras observaciones:
 
+- Al eliminar un servicio sería importante tener algún tipo de confirmación. Es fácil hacer clicks sin querer :)
 
 
 # Grupo 7: https://ingweb2021g7.herokuapp.com/
