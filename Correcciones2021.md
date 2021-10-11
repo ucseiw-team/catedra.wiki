@@ -31,7 +31,7 @@
 ### Correcciones pendientes:
 
 - La feature de unirse al evento todavía es bastante tosca. Si se genera un link para invitar gente, al entrar a ese link el usuario debería ver algo que le permita unirse al evento. En vez ve el detalle, pero no tiene nada que le deje unirse fácilmente (tiene que volver a la home a mano, clickear en unirse, pegar el link, etc). Debería simplemente al entrar a ese link que le compartieron, ver algo como "querés unirte a este evento? (detalles del evento) [botones sí / no]", y si hace click en "sí", se une y listo.
-- La registración a veces está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para qu eso no suceda.
+- La registración a veces está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para que eso no suceda.
 - Tienen la password de gmail en el settings.py, público. En el grupo explicamos cómo no hacer eso, haganlo porque es super peligroso dejar esa data pública, y es bien simple resolverlo, además de que si google lo detecta les puede bloquear la cuenta.
 - Si hay un problema en el form de registración (ej: password muy similar al usuario), redirige a la home mostrando el error, en lugar de volver al formulario mostrando el error.
 - Al invitar a un usuario a un evento, no deberían verse los usuarios que ya son parte del evento (permite re-invitar a alguien que ya está dentro).
@@ -78,7 +78,7 @@
 
 ### Correcciones pendientes:
 
-- La registración está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para qu eso no suceda.
+- La registración está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para que eso no suceda.
 - Tienen la password de gmail en el settings.py, público. En el grupo explicamos cómo no hacer eso, haganlo porque es super peligroso dejar esa data pública, y es bien simple resolverlo, además de que si google lo detecta les puede bloquear la cuenta o impedirles enviar mails, como está sucediendo.
 - Si hay un problema en el form de registración, se ven los errores pero se vacían todos los campos. Debería conservar lo que el usuario haya ingresado (exceptuando la password, que puede borrarse).
 - En el modelo de datos las flechas no están bien (son todas bidireccionales, cuando en realidad son relaciones de 1 a muchos).
@@ -111,7 +111,6 @@
 
 ### Correcciones pendientes:
 
-- En los perfiles de usuarios habría que agregar dispositivo desde el que accede, y conocimientos técnicos/de informática.
 - El enlace "Registrate" desde el formulario de login está roto.
 - Si intentamos ingresar sin confirmar la cuenta, no nos deja entrar pero no muestra ningún mensaje.
 - Dar feedback al usuario de los errores en el formulario de registración (si hay un error en el correo por ejemplo, no se informa).
@@ -120,11 +119,16 @@
 - No es posible entrar a ver el detalle de un servicio que aparece en el listado.
 - No hay filtros más allá de las categorías (ej: fechas, lugar, etc).
 - No están entregados los modelos y flujos del contenido en la wiki.
+- La registración a veces está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para que eso no suceda.
+- En los forms de registración y de login, si hay algún problema, se vuelve al form pero sin mostrar los problemas en ninguna parte (ej: si las passwords no coinciden, o el nombre de usuario es inválido, etc).
+- El modelo de datos en la entrega 3 apunta a una url que tira un 404, con lo que no estaría entregado.
 
 
 ### Otras observaciones:
 
-Ninguna.
+- Los pixeles no son tan caros, pueden usar algunos más en las imágenes de los flujos de estado y páginas. Sobre todo porque fue suuuper difícil de leer:
+
+![](https://i.imgur.com/L5PAcnI.png)
 
 
 # Grupo 7: https://ingweb2021g7.herokuapp.com/
