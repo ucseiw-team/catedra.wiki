@@ -25,7 +25,7 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente    |
 | 2       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente    |
 | 3       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
-| 4       | *Corrección pendiente*               |                                       |
+| 4       | No aprobada, correcciones pendientes |                                       |
 | 5       | *En desarrollo*                      |                                       |
 
 ### Correcciones pendientes:
