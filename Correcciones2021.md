@@ -43,6 +43,7 @@
 - 👍🏻  (no sabía que se podía hacer esto!)
 - La validación de usuario logeado muestra un "alert" de JS en lugar de redirigir a la pantalla correspondiente, es poco amigable para el usuario.
 - El segundo diagrama que se pide, el de flujos de páginas, lo hacemos con rectángulos y no con elipses. Estaría bueno que respeten el mismo formato para evitar confusiones.
+- Es raro el tema de permisos de edición de las tareas: si el dueño del evento te asigna una tarea a vos, vos podés editarla y asignársela a otra persona. Y entonces luego de guardarla, vos ya no podés editarla. O todos deberían poder editarla, o no debería poder asignarle mi tarea a otro.
 
 
 # Grupo 4: https://rafaelacolabora.azurewebsites.net/
@@ -68,8 +69,6 @@
 
 ### Correcciones pendientes:
 
-- En los perfiles de usuarios faltaría especificar el dispositivo desde el que accede.
-- En el flujo de páginas de la entrega 2, faltan acciones como por ejemplo lo que sucede si el usuario se intenta loguear o registrar con datos incorrectos.
 - Cuando se intenta ingresar sin validar la cuenta da un error de credenciales (lo mismo que si se ingresan datos incorrectos) que está en inglés y con un formato difícil de ver (texto negro sobre fondo oscuro).
 - Faltaría algún mecanismo para filtrar artículos.
 - Las imágenes con diferentes tamaños no deberían romper la página de detalle.
