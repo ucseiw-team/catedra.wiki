@@ -105,7 +105,7 @@
 | 0       | Aprobada                             | -                                     |
 | 1       | No aprobada, detalles a corregir     | Aprobada con detalle a corregir       |
 | 2       | No aprobada, correcciones pendientes | Aprobada pero correcciones pendientes |
-| 3       | No aprobada, correcciones pendientes |                                       |
+| 3       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
 | 4       | *Corrección pendiente*               |                                       |
 | 5       | *En desarrollo*                      |                                       |
 
@@ -113,10 +113,11 @@
 
 - La registración a veces está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para que eso no suceda.
 - En los forms de registración y de login, si hay algún problema, se vuelve al form pero sin mostrar los problemas en ninguna parte (ej: si las passwords no coinciden, o el nombre de usuario es inválido, o no tenemos la cuenta activada, etc).
-- No es posible entrar a ver el detalle de un servicio que aparece en el listado.
+- No es posible entrar a ver el detalle de un servicio que aparece en el listado (y tampoco se ven todos los campos en el listado, porque el nombre del servicio no se ve ahí).
 - No hay filtros más allá de las categorías (ej: fechas, lugar, etc).
 - El modelo de datos en la entrega 3 apunta a una url que tira un 404, con lo que no estaría entregado.
-- En los flujos de estados y de páginas del contenido, no pudimos corregir buena parte de lo que dicen las flechas porque la resolución de las imágenes no lo permite. Usen más pixeles, que no son caros :p
+- En los flujos de páginas faltarían las flechas de los casos donde los usuarios ingresan data incorrecta (bastante simple de arreglar).
+- En los flujos de estados del contenido no pudimos corregir buena parte de lo que dicen las flechas porque la resolución de las imágenes no lo permite. Los estados y la estructura en general parecen bien, pero nos falta ver lo que dicen la mayoría de las flechas porque no se llega a leer. Usen más pixeles, que no son caros :p
 
 ![](https://i.imgur.com/L5PAcnI.png)
 
