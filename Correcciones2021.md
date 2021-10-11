@@ -32,10 +32,6 @@
 - La registración a veces está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para qu eso no suceda.
 - Si hay un problema en el form de registración (ej: password muy similar al usuario), redirige a la home mostrando el error, en lugar de volver al formulario mostrando el error.
 - Los perfiles de usuario no son perfiles de usuarios como vimos en clases.
-- No es posible unirse a un grupo, al entrar al link no hace nada y el usuario nunca aparece en la lista del evento (quizás lo rompieron? porque en la demo lo habían hecho)
-- Al cargar un evento se permiten elegir estados que no debería poder ver el usuario.
-- Al cargar un evento no se valida que la fecha de cierre sea posterior a la de inicio.
-- Al intentar ingresar a un evento con un link, el sitio crashea con un error.
 - El diagrama presentado como flujo de estados del contenido, no es un flujo de estados.
 - En los flujos de páginas del contenido faltan todas las interacciones alternativas (cuando hay datos incorrectos, cuando el usuario cancela algo, etc). Solo está el "camino feliz".
 
