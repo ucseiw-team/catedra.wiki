@@ -151,6 +151,7 @@
 - En los flujos de páginas del contenido faltan todas las interacciones alternativas (cuando hay datos incorrectos, cuando el usuario cancela algo, etc). Solo está el "camino feliz".
 - No es posible comentar en las publicaciones ni proponer cambios.
 - No es posible seguir a un usuario ni ver sus publicaciones.
+- Al entrar a una publicación, se deja de ver el usuario al que pertenece, que es un dato importante.
 
 ### Otras observaciones:
 
