@@ -87,6 +87,7 @@
 - Las especificaciones están hardcodeadas. Si las van a mostrar deberían poder editarse, y si no por el momento dejen algo que indique que no se pueden cargar, etc.
 - No estando logueado, se ve el formulario de comentar pero el sitio crashea al intentar usarlo (debería o no verse, o funcionar pidiendo login en el medio).
 - Cuando se trata de postear un comentario muy largo, el sitio crashea.
+- Al no poder registrarnos con usuarios nuevos, no pudimos corregir la feature de canjear (que igual pareciera que no está terminada, ya que el botón "Canjear" no hace nada).
 
 ### Otras observaciones:
 
