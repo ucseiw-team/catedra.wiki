@@ -45,6 +45,8 @@
 ### Otras observaciones:
 
 - Sería muy útil que las invitaciones que uno recibe también se vean dentro de la web en alguna parte (no solo por mail).
+- Sería muy útil ver el total de gastos en alguna parte.
+- Sería muy útil ver cuánto tiene que pagar cada usuario, en base a cuánto gastó ya en sus tareas.
 - 👍🏻  (no sabía que se podía hacer esto!)
 - La validación de usuario logeado muestra un "alert" de JS en lugar de redirigir a la pantalla correspondiente, es poco amigable para el usuario.
 - El segundo diagrama que se pide, el de flujos de páginas, lo hacemos con rectángulos y no con elipses. Estaría bueno que respeten el mismo formato para evitar confusiones.
