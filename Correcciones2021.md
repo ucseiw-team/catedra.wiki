@@ -33,7 +33,6 @@
 - La registración a veces está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para qu eso no suceda.
 - Si hay un problema en el form de registración (ej: password muy similar al usuario), redirige a la home mostrando el error, en lugar de volver al formulario mostrando el error.
 - Al invitar a un usuario a un evento, no deberían verse los usuarios que ya son parte del evento (permite re-invitar a alguien que ya está dentro).
-- Los invitados pueden borrarte el evento.
 - Los perfiles de usuario no son perfiles de usuarios como vimos en clases.
 - El diagrama presentado como flujo de estados del contenido, no es un flujo de estados.
 - En los flujos de páginas del contenido faltan todas las interacciones alternativas (cuando hay datos incorrectos, cuando el usuario cancela algo, etc). Solo está el "camino feliz".
