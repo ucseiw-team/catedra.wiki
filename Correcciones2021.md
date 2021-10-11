@@ -36,6 +36,10 @@
 - Los perfiles de usuario entregados no son perfiles de usuarios como vimos en clases.
 - El diagrama presentado como flujo de estados del contenido, no es un flujo de estados.
 - En los flujos de páginas del contenido faltan todas las interacciones alternativas (cuando hay datos incorrectos, cuando el usuario cancela algo, etc). Solo está el "camino feliz".
+- El tema de asignaciones de tareas se rompe bastante fácil, al poder editar todo con combos:
+    - Si se crea una tarea sin usuario asignado, al intentar editarla el sitio crashea.
+    - Si se edita una tarea y se la pone en estado "por hacer, no asignada", e igual se le deja un usuario asignado, luego de guardarla no se la puede editar más porque también crashea. 
+    - Normalmente este tipo de cosas no deberían ser "editar una linea de la db con combos por cada campo". En vez, deberían ser cosas como un botón de asignar que te diga a qué usuario, y que el estado entonces se actualiza solo cuando se realiza la asignación, etc. Los estatos normalmente no son cosas que un usuario elige en un combo, sino que son cosas que se van cambiando por detrás en base a acciones que los usuarios hacen (ej: click en "desasignar", y eso actualiza el estado, etc).
 
 ### Otras observaciones:
 
