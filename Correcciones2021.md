@@ -29,6 +29,7 @@
 
 ### Correcciones pendientes:
 
+- La feature de unirse al evento todavía es bastante tosca. Si se genera un link para invitar gente, al entrar a ese link el usuario debería ver algo que le permita unirse al evento. En vez ve el detalle, pero no tiene nada que le deje unirse fácilmente (tiene que volver a la home a mano, clickear en unirse, pegar el link, etc). Debería simplemente al entrar a ese link que le compartieron, ver algo como "querés unirte a este evento? (detalles del evento) [botones sí / no]", y si hace click en "sí", se une y listo.
 - La registración a veces está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para qu eso no suceda.
 - Si hay un problema en el form de registración (ej: password muy similar al usuario), redirige a la home mostrando el error, en lugar de volver al formulario mostrando el error.
 - Los perfiles de usuario no son perfiles de usuarios como vimos en clases.
