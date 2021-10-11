@@ -4,8 +4,7 @@
 |---------|--------------------------------------|---------------------------------------|
 | 0       | Aprobada                             | -                                     |
 | 1       | Aprobada con detalles mejorables     |                                       |
-
-**Proyecto cancelado**
+|         | **PROYECTO CANCELADO**               |                                       |
 
 
 # Grupo 2 (url no presentada, proyecto cancelado)
@@ -15,20 +14,8 @@
 | 0       | Aprobada                             | -                                     |
 | 1       | No aprobada, correcciones pendientes |                                       |
 | 2       | No aprobada, no entregada en parte   |                                       |
-| 3       | *En desarrollo*                      |                                       |
+|         | **PROYECTO CANCELADO**               |                                       |
 
-### Correcciones pendientes:
-
-- Tienen dos competidores enormes que no tuvieron en cuenta: Amazon (por medio de sus ebook readers, donde la gente compra libros para leer), y Book Depository (venta de libros con envío global, mucha gente en Argentina compra por ahí). Deberían incluírlos en el análisis competitivo, porque son una parte grande de la compra y venta de libros actualmente.
-- En los perfiles de usuario no hace falta poner un mail, pero sí faltarían cosas que ayuden a entender cómo son y cómo van a usar el sitio. Edad, conocimientos de uso de pc, si va a entrar desde el celular o una computadora de escritorio, gustos y cosas relacionadas con el tema del sitio, etc.
-- No entregaron la url y datos de usuario administrador para poder corregir la Entrega 2.
-- Usuario No Registrado no sería un estado en la db, porque justamente es alguien que no intentó registrarse. Si quieren se puede incluir igual en el diagrama, pero márquenlo de forma diferente.
-
-### Otras observaciones:
-
-- No hacía falta hacer el flujo de páginas de todo lo demás aparte de la registración y activación, pero no hay drama con que lo hayan hecho :)
-
-**Proyecto cancelado**
 
 # Grupo 3: https://organizat.herokuapp.com/
 
@@ -68,17 +55,7 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada                              |
 | 2       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
 | 3       | No aprobada (no entregada)           |                                       |
-| 4       | *En desarrollo*                      |                                       |
-
-### Correcciones pendientes:
-
-- Faltó un link que se vea no estando logueado pero que lleve a una página que requiera login, para probar que redirecciona al login y luego de vuelta a la página automáticamente si el usuario no estaba logueado.
-- El flujo de páginas y estados de la wiki no es el mismo que está implementado en el sitio.
-
-### Otras observaciones:
-
-- Es realmente necesario pedir el cuil en la registración?
-- Si la contraseña tiene requerimientos de caracteres a incluir, sería bueno clarificar al usuario como debe ser la contraseña desde la primera instancia, no dejar que vaya probando y fallando y recién ahí decirle qué requiere.
+|         | **PROYECTO CANCELADO**               |                                       |
 
 
 # Grupo 5: https://canjea.herokuapp.com/
