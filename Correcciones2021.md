@@ -85,7 +85,6 @@
 - El diagrama presentado como flujo de estados del contenido, no es un flujo de estados. Por ejemplo, qué sería que algo esté en estado "modificar"? Modificar es una acción, que puede o no generar un cambio de estado (y de hecho habitualmente no lo haría), pero no es un estado. Los estados son los diferentes estados en los que algo puede estar y que guardamos en la db. Por ejemplo: está en borrador (guardado pero no visible todavía), está publicado, está baneado, etc. Además cada tipo de contenido tiene un flujo de estados, no varios. Puede haver varios flujos de estados si tienen varios tipos de contenido diferentes (ej: el flujo de estado de una Noticia puede ser diferente al flujo de estados de un ArtículoCanjeable, etc).
 - En el flujo de páginas del contenido, luego de crear un artículo no se puede volver a la home (es un detalle, seguro se les pasó esa flecha).
 - Las especificaciones están hardcodeadas. Si las van a mostrar deberían poder editarse, y si no por el momento dejen algo que indique que no se pueden cargar, etc.
-- Falta la feature de likear artículos.
 - No estando logueado, se ve el formulario de comentar pero el sitio crashea al intentar usarlo (debería o no verse, o funcionar pidiendo login en el medio).
 - Cuando se trata de postear un comentario muy largo, el sitio crashea.
 
