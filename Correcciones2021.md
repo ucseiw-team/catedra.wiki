@@ -126,7 +126,7 @@
 
 ### Otras observaciones:
 
-- Los pixeles no son tan caros, pueden usar algunos más en las imágenes de los flujos de estado y páginas. Sobre todo porque fue suuuper difícil de leer:
+- Los pixeles no son tan caros, pueden usar algunos más en las imágenes de los flujos de estado y páginas :D. Sobre todo porque fue suuuper difícil de leer:
 
 ![](https://i.imgur.com/L5PAcnI.png)
 
