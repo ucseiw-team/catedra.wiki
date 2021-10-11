@@ -111,24 +111,18 @@
 
 ### Correcciones pendientes:
 
-- El enlace "Registrate" desde el formulario de login está roto.
-- Si intentamos ingresar sin confirmar la cuenta, no nos deja entrar pero no muestra ningún mensaje.
-- Dar feedback al usuario de los errores en el formulario de registración (si hay un error en el correo por ejemplo, no se informa).
-- El sitio no tiene una home page útil.
-- No es posible editar el servicio ofrecido una vez creado.
+- La registración a veces está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para que eso no suceda.
+- En los forms de registración y de login, si hay algún problema, se vuelve al form pero sin mostrar los problemas en ninguna parte (ej: si las passwords no coinciden, o el nombre de usuario es inválido, o no tenemos la cuenta activada, etc).
 - No es posible entrar a ver el detalle de un servicio que aparece en el listado.
 - No hay filtros más allá de las categorías (ej: fechas, lugar, etc).
-- No están entregados los modelos y flujos del contenido en la wiki.
-- La registración a veces está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para que eso no suceda.
-- En los forms de registración y de login, si hay algún problema, se vuelve al form pero sin mostrar los problemas en ninguna parte (ej: si las passwords no coinciden, o el nombre de usuario es inválido, etc).
 - El modelo de datos en la entrega 3 apunta a una url que tira un 404, con lo que no estaría entregado.
+- En los flujos de estados y de páginas del contenido, no pudimos corregir buena parte de lo que dicen las flechas porque la resolución de las imágenes no lo permite. Usen más pixeles, que no son caros :p
+
+![](https://i.imgur.com/L5PAcnI.png)
 
 
 ### Otras observaciones:
 
-- Los pixeles no son tan caros, pueden usar algunos más en las imágenes de los flujos de estado y páginas :D. Sobre todo porque fue suuuper difícil de leer:
-
-![](https://i.imgur.com/L5PAcnI.png)
 
 
 # Grupo 7: https://ingweb2021g7.herokuapp.com/
