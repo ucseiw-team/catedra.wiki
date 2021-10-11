@@ -22,7 +22,7 @@
 | Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
 |---------|--------------------------------------|---------------------------------------|
 | 0       | Aprobada                             | -                                     |
-| 1       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente    |
+| 1       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente    
 | 2       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente    |
 | 3       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
 | 4       | No aprobada, correcciones pendientes | *En desarrollo*                       |
@@ -134,25 +134,27 @@
 
 # Grupo 7: https://ingweb2021g7.herokuapp.com/
 
-| Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
-|---------|--------------------------------------|---------------------------------------|
-| 0       | Aprobada                             | -                                     |
-| 1       | Aprobada con un detalle a corregir   | Aprobada con detalle a corregir       |
-| 2       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
-| 3       | No aprobada, correcciones pendientes |                                       |
-| 4       | *Corrección pendiente*               |                                       |
-| 5       | *En desarrollo*                      |                                       |
+| Entrega | Estado en la primer fecha            | Estado en la segunda fecha            | Estado en entrega extraordinaria          |
+|---------|--------------------------------------|---------------------------------------|-------------------------------------------|
+| 0       | Aprobada                             | -                                     |                                           |
+| 1       | Aprobada con un detalle a corregir   | Aprobada con detalle a corregir       |                                           |
+| 2       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  | Aprobada con detalle a corregir           |
+| 3       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |                                           |
+| 4       | No aprobada, correcciones pendientes | *En desarrollo*                       |                                           |
+| 5       | *En desarrollo*                      |                                       |                                           |
 
 ### Correcciones pendientes:
 
-- En los perfiles de usuarios habría que agregar dispositivo desde el que accede, y conocimientos técnicos/de informática. Y en el último perfil faltaría la edada.
-- No es posible crear publicaciones desde la UI (al clickear en guardar, se refresca la página y no se ve nada y tampoco se muestra un error).
-- Si creamos publicaciones desde el admin, el sitio se rompe completamente (errores de React y se ve una página en blanco).
-- El flujo de estados de usuarios seguro está muy incompleto: no se lo puede banear? no se lo puede eliminar? Si deciden agregar activación por mail, también faltaría.
-- El sitio no funciona en Firefox (también queda en blanco).
-- Al no haber publicaciones cargadas y no poder cargar nuevas, no podemos corregir nada de la entrega 3.
-- No están entregados los modelos y flujos del contenido en la wiki.
+- En los perfiles de usuarios habría que agregar conocimientos técnicos/de informática.
+- En el flujo de estado de usuarios, "Registrado" y "No verificado" suena a que son exáctamente el mismo estado en la db. Hay algo que haga pasar de uno de esos al otro? Qué evento dispara ese cambio en la db?
+- No es posible editar una publicación una vez creada.
+- En los flujos de páginas del contenido faltan todas las interacciones alternativas (cuando hay datos incorrectos, cuando el usuario cancela algo, etc). Solo está el "camino feliz".
+- No es posible comentar en las publicaciones ni proponer cambios.
+- No es posible seguir a un usuario ni ver sus publicaciones.
 
 ### Otras observaciones:
 
 - Muy bueno que incorporaron chequeo del dominio del mail.
+- Estaría bueno no deformar (estirar) la imagen de portada de las publicaciones, en vez mostrarla centrada o algo similar.
+- El link de volver al inicio funciona, pero está bastante escondido. Estaría bueno al menos poder volver clickeando en el logo/nombre de la página, como la mayoría de los sitios.
+- No es posible elegir el año de la publicación al crearla, están seguros de que quieren que sea así? No puede entrar un alumno a cargar su trabajo final hecho el año pasado? Como está funcionando el sitio, si te olvidás de cargar tu tesis el año en el que la hiciste, fuiste.
