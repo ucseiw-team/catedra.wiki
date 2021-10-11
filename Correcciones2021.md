@@ -25,17 +25,18 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente    |
 | 2       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente    |
 | 3       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
-| 4       | No aprobada, correcciones pendientes |                                       |
+| 4       | No aprobada, correcciones pendientes | *En desarrollo*                       |
 | 5       | *En desarrollo*                      |                                       |
 
 ### Correcciones pendientes:
 
 - La feature de unirse al evento todavía es bastante tosca. Si se genera un link para invitar gente, al entrar a ese link el usuario debería ver algo que le permita unirse al evento. En vez ve el detalle, pero no tiene nada que le deje unirse fácilmente (tiene que volver a la home a mano, clickear en unirse, pegar el link, etc). Debería simplemente al entrar a ese link que le compartieron, ver algo como "querés unirte a este evento? (detalles del evento) [botones sí / no]", y si hace click en "sí", se une y listo.
 - La registración a veces está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para qu eso no suceda.
+- Tienen la password de gmail en el settings.py, público. En el grupo explicamos cómo no hacer eso, haganlo porque es super peligroso dejar esa data pública, y es bien simple resolverlo, además de que si google lo detecta les puede bloquear la cuenta.
 - Si hay un problema en el form de registración (ej: password muy similar al usuario), redirige a la home mostrando el error, en lugar de volver al formulario mostrando el error.
 - Al invitar a un usuario a un evento, no deberían verse los usuarios que ya son parte del evento (permite re-invitar a alguien que ya está dentro).
 - Los perfiles de usuario entregados no son perfiles de usuarios como vimos en clases.
-- El diagrama presentado como flujo de estados del contenido, no es un flujo de estados.
+- El diagrama presentado como flujo de estados del contenido, no es un flujo de estados. Los estados son los diferentes estados en los que algo puede estar y que guardamos en la db. Por ejemplo: está en borrador (guardado pero no visible todavía), está publicado, está baneado, etc. En el diagrama en vez ustedes están poniendo páginas del sitio, no estados, y acciones de UI, que no necesariamente cambian el estado de las cosas.
 - En los flujos de páginas del contenido faltan todas las interacciones alternativas (cuando hay datos incorrectos, cuando el usuario cancela algo, etc). Solo está el "camino feliz".
 - El tema de asignaciones de tareas se rompe bastante fácil, al poder editar todo con combos:
     - Si se crea una tarea sin usuario asignado, al intentar editarla el sitio crashea.
@@ -77,11 +78,14 @@
 
 ### Correcciones pendientes:
 
-- Cuando se intenta ingresar sin validar la cuenta da un error de credenciales (lo mismo que si se ingresan datos incorrectos) que está en inglés y con un formato difícil de ver (texto negro sobre fondo oscuro).
+- La registración está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para qu eso no suceda.
+- Tienen la password de gmail en el settings.py, público. En el grupo explicamos cómo no hacer eso, haganlo porque es super peligroso dejar esa data pública, y es bien simple resolverlo, además de que si google lo detecta les puede bloquear la cuenta o impedirles enviar mails, como está sucediendo.
+- Si hay un problema en el form de registración, se ven los errores pero se vacían todos los campos. Debería conservar lo que el usuario haya ingresado (exceptuando la password, que puede borrarse).
 - Faltaría algún mecanismo para filtrar artículos.
 - Las imágenes con diferentes tamaños no deberían romper la página de detalle.
 - Los campos en el formulario de carga aparecen en inglés mientras el resto del sitio es en español.
-- No están entregados los modelos y flujos del contenido en la wiki.
+- En el modelo de datos las flechas no están bien (son todas bidireccionales, cuando en realidad son relaciones de 1 a muchos).
+- El diagrama presentado como flujo de estados del contenido, no es un flujo de estados. Por ejemplo, qué sería que algo esté en estado "modificar"? Modificar es una acción, que puede o no generar un cambio de estado (y de hecho habitualmente no lo haría), pero no es un estado. Los estados son los diferentes estados en los que algo puede estar y que guardamos en la db. Por ejemplo: está en borrador (guardado pero no visible todavía), está publicado, está baneado, etc.
 
 ### Otras observaciones:
 
