@@ -25,7 +25,8 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente    |
 | 2       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente    |
 | 3       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
-| 4       | *En desarrollo*                      |                                       |
+| 4       | *Corrección pendiente*               |                                       |
+| 5       | *En desarrollo*                      |                                       |
 
 ### Correcciones pendientes:
 
@@ -69,7 +70,8 @@
 | 1       | No aprobada, correcciones pendientes | Aprobada pero detalle a corregir      |
 | 2       | No aprobada, correcciones pendientes | Aprobada pero correcciones pendientes |
 | 3       | No aprobada, correcciones pendientes |                                       |
-| 4       | *En desarrollo*                      |                                       |
+| 4       | *Corrección pendiente*               |                                       |
+| 5       | *En desarrollo*                      |                                       |
 
 ### Correcciones pendientes:
 
@@ -92,7 +94,8 @@
 | 1       | No aprobada, detalles a corregir     | Aprobada con detalle a corregir       |
 | 2       | No aprobada, correcciones pendientes | Aprobada pero correcciones pendientes |
 | 3       | No aprobada, correcciones pendientes |                                       |
-| 4       | *En desarrollo*                      |                                       |
+| 4       | *Corrección pendiente*               |                                       |
+| 5       | *En desarrollo*                      |                                       |
 
 ### Correcciones pendientes:
 
@@ -120,7 +123,8 @@ Ninguna.
 | 1       | Aprobada con un detalle a corregir   | Aprobada con detalle a corregir       |
 | 2       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
 | 3       | No aprobada, correcciones pendientes |                                       |
-| 4       | *En desarrollo*                      |                                       |
+| 4       | *Corrección pendiente*               |                                       |
+| 5       | *En desarrollo*                      |                                       |
 
 ### Correcciones pendientes:
 
