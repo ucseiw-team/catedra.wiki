@@ -158,3 +158,8 @@
 - Enunciados entregas 5 y 6
 
 - Consultas para el parcial
+
+- Links videos youtube: 
+  - [Clase 8 - Parte 1 - Escalabilidad](https://youtu.be/rkeXgvzqhKM)
+  - [Clase 8 - Parte 2 - Escalabilidad y Virtualizacion](https://youtu.be/1dQfQ-p2aZA)
+  - [Clase 8 - Parte 3 - Virtualizacion - Practica](https://youtu.be/i9S_eAvIirs)
