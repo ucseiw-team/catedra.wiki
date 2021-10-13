@@ -161,7 +161,7 @@
 
 ## Clase 9 (parcial) 12/10
 
-- **Parcial**
+- **Parcial** <-- movido al 19/10
 
 ## Clase 10 (CI, TDD) 19/10
 
@@ -171,9 +171,11 @@
 
 - [1 hora] Unit testing / TDD (faltan slides) (les parece que empecemos a evaluar esto y que sea tema "en serio" ya?)
     - Darlo con python como ejemplo, pero avisando que se puede en ambos? Porque se entiende viendo código, si no es jodido
+    <-- dado como tema real que se evalua, tomó 1 hora, se adelantó al 12/10
 
 - [1 hora] Integración Continua (faltan slides) (les parece que empecemos a evaluar esto y que sea tema "en serio" ya?)
     - Demo no práctica, mostrando algo de nuestros laburos
+    <-- dado como tema real que se evalua, tomó 1 hora, se adelantó al 12/10
 
 - [30 mins] Consultas para el recuperatorio
 
@@ -188,6 +190,7 @@
 
 - [1 hora] Seguridad (ya hay slides)
     - [todo lo que ya tenemos]
+    <-- dado como tema real que se evalua, tomó 1 hora, se adelantó al 12/10
 
 - [1 hora o menos?] Propiedad de información (reacomodar slides tomando de lo que hay)
     - Licencias de Software 
@@ -202,3 +205,10 @@
 - Fat vs Skinny (outdated, poca utilidad)
 - Modelo de datos de contenido: una tabla vs muchas (outdated, poca utilidad)
 - Foros de discusión (outdated, poca utilidad)
+
+
+## Problema entregas y demoras
+
+Nueva fecha para todas las entregas de regularización: 26/10. Luego de eso tenemos que hacer corrección rápida para que lleguen a arreglar, y nosotros a volver a re-corregir antes del fin de la materia.
+
+La entrega de promoción se puede entregar un poco después pero sin bucle de corrección. Si se entrega antes, tiene re-corrección.
