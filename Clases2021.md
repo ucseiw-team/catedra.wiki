@@ -171,3 +171,7 @@
 - Unit testing, Test Driven Development, y Continuous Integration
 
 - Práctica de Unit Testing
+
+- Links videos youtube: 
+  - [Clase 9 - Parte 1 - Seguridad](https://youtu.be/Ax6nwHtWdfk)
+  - [Clase 9 - Parte 2 - Unit testing, TDD, CI]()
