@@ -175,3 +175,11 @@
 - Links videos youtube: 
   - [Clase 9 - Parte 1 - Seguridad](https://youtu.be/Ax6nwHtWdfk)
   - [Clase 9 - Parte 2 - Unit testing, TDD, CI](https://youtu.be/DaTihderK6k)
+
+## Clase 10 [19/10]
+
+- Parcial
+
+## Clase 11 [26/10]
+
+- Recuperatorio
