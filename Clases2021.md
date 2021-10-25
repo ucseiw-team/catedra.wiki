@@ -175,6 +175,8 @@
 - Links videos youtube: 
   - [Clase 9 - Parte 1 - Seguridad](https://youtu.be/Ax6nwHtWdfk)
   - [Clase 9 - Parte 2 - Unit testing, TDD, CI](https://youtu.be/DaTihderK6k)
+  - [Nuevas fechas - Unit testing, TDD, CI](https://youtu.be/gq9S5YI_8fw)
+
 
 ## Clase 10 [19/10]
 
