@@ -1,32 +1,23 @@
 # Grupo 1 (sin url, proyecto cancelado)
 
-| Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
-|---------|--------------------------------------|---------------------------------------|
-| 0       | Aprobada                             | -                                     |
-| 1       | Aprobada con detalles mejorables     |                                       |
-|         | **PROYECTO CANCELADO**               |                                       |
+**PROYECTO CANCELADO**
 
 
 # Grupo 2 (url no presentada, proyecto cancelado)
 
-| Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
-|---------|--------------------------------------|---------------------------------------|
-| 0       | Aprobada                             | -                                     |
-| 1       | No aprobada, correcciones pendientes |                                       |
-| 2       | No aprobada, no entregada en parte   |                                       |
-|         | **PROYECTO CANCELADO**               |                                       |
+**PROYECTO CANCELADO**
 
 
 # Grupo 3: https://organizat.herokuapp.com/
 
-| Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
-|---------|--------------------------------------|---------------------------------------|
-| 0       | Aprobada                             | -                                     |
-| 1       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente    
-| 2       | No aprobada, correcciones pendientes | Aprobada pero corrección pendiente    |
-| 3       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
-| 4       | No aprobada, correcciones pendientes | *En desarrollo*                       |
-| 5       | *En desarrollo*                      |                                       |
+| Entrega | Estado                               |
+|---------|--------------------------------------|
+| 0       | Aprobada                             |
+| 1       | Aprobada pero corrección pendiente   |
+| 2       | Aprobada pero corrección pendiente   |
+| 3       | No aprobada, correcciones pendientes |
+| 4       | No aprobada, correcciones pendientes |
+| 5       | *Sin corregir*                       |
 
 ### Correcciones pendientes:
 
@@ -56,25 +47,19 @@
 
 # Grupo 4: https://rafaelacolabora.azurewebsites.net/
 
-| Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
-|---------|--------------------------------------|---------------------------------------|
-| 0       | Aprobada                             | -                                     |
-| 1       | No aprobada, correcciones pendientes | Aprobada                              |
-| 2       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
-| 3       | No aprobada (no entregada)           |                                       |
-|         | **PROYECTO CANCELADO**               |                                       |
+**PROYECTO CANCELADO**
 
 
 # Grupo 5: https://canjea.herokuapp.com/
 
-| Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
-|---------|--------------------------------------|---------------------------------------|
-| 0       | Aprobada                             | -                                     |
-| 1       | No aprobada, correcciones pendientes | Aprobada pero detalle a corregir      |
-| 2       | No aprobada, correcciones pendientes | Aprobada pero correcciones pendientes |
-| 3       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
-| 4       | No aprobada, correcciones pendientes | *En desarrollo*                       |
-| 5       | *En desarrollo*                      |                                       |
+| Entrega | Estado en la primer fecha            |
+|---------|--------------------------------------|
+| 0       | Aprobada                             |
+| 1       | Aprobada pero detalle a corregir     |
+| 2       | Aprobada pero correcciones pendientes|
+| 3       | No aprobada, correcciones pendientes |
+| 4       | No aprobada, correcciones pendientes |
+| 5       | *Sin corregir*                       |
 
 ### Correcciones pendientes:
 
@@ -100,14 +85,14 @@
 
 # Grupo 6: https://sacatuturno.herokuapp.com/
 
-| Entrega | Estado en la primer fecha            | Estado en la segunda fecha            |
-|---------|--------------------------------------|---------------------------------------|
-| 0       | Aprobada                             | -                                     |
-| 1       | No aprobada, detalles a corregir     | Aprobada con detalle a corregir       |
-| 2       | No aprobada, correcciones pendientes | Aprobada pero correcciones pendientes |
-| 3       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |
-| 4       | No aprobada, correcciones pendientes | *En desarrollo*                       |
-| 5       | *En desarrollo*                      |                                       |
+| Entrega | Estado en la primer fecha            |
+|---------|--------------------------------------|
+| 0       | Aprobada                             |
+| 1       | Aprobada con detalle a corregir      |
+| 2       | Aprobada pero correcciones pendientes|
+| 3       | No aprobada, correcciones pendientes |
+| 4       | No aprobada, correcciones pendientes |
+| 5       | *Sin corregir*                       |
 
 ### Correcciones pendientes:
 
@@ -129,14 +114,14 @@
 
 # Grupo 7: https://ingweb2021g7.herokuapp.com/
 
-| Entrega | Estado en la primer fecha            | Estado en la segunda fecha            | Estado en entrega extraordinaria          |
-|---------|--------------------------------------|---------------------------------------|-------------------------------------------|
-| 0       | Aprobada                             | -                                     |                                           |
-| 1       | Aprobada con un detalle a corregir   | Aprobada con detalle a corregir       |                                           |
-| 2       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  | Aprobada con detalle a corregir           |
-| 3       | No aprobada, correcciones pendientes | No aprobada, correcciones pendientes  |                                           |
-| 4       | No aprobada, correcciones pendientes | *En desarrollo*                       |                                           |
-| 5       | *En desarrollo*                      |                                       |                                           |
+| Entrega | Estado en la primer fecha            |
+|---------|--------------------------------------|
+| 0       | Aprobada                             |
+| 1       | Aprobada con un detalle a corregir   |
+| 2       | Aprobada con detalle a corregir      |
+| 3       | No aprobada, correcciones pendientes |
+| 4       | No aprobada, correcciones pendientes |
+| 5       | *Sin corregir*                       |
 
 ### Correcciones pendientes:
 
