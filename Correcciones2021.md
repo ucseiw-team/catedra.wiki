@@ -111,25 +111,20 @@
 
 ### Correcciones pendientes:
 
-- La registración a veces está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para que eso no suceda.
-- En los forms de registración y de login, si hay algún problema, se vuelve al form pero sin mostrar los problemas en ninguna parte (ej: si las passwords no coinciden, o el nombre de usuario es inválido, o no tenemos la cuenta activada, etc).
-- No es posible entrar a ver el detalle de un servicio que aparece en el listado (y tampoco se ven todos los campos en el listado, porque el nombre del servicio no se ve ahí).
+- Tienen la password de gmail en el settings.py, público. En el grupo explicamos cómo no hacer eso, haganlo porque es super peligroso dejar esa data pública, y es bien simple resolverlo, además de que si google lo detecta les puede bloquear la cuenta.
 - No hay filtros más allá de las categorías (ej: fechas, lugar, etc).
-- Al sacar un turno, el paso de elegir el rango de fechas pide dos fechas sin indicar si se trata del inicio/fin del turno que uno quiere tener, o si es un rango de fechas dentro del cual nos van a asignar un turno.
-- Al sacar un turno, luego del paso de elegir el rango de fechas, nos redirige a una página de perfil donde vemos el servicio del otro usuario, y podemos editarlo!!! (o sea, el usuario que pide el turno puede agarrar y cambiarle la descripción a la doctora a la que se lo pide). Por las dudas, esto lo probamos con el super usuario que ustedes nos dieron, porque al no poder registrar nuevos usuarios, no pudimos probar con un usuario normal.
-- Al sacar turno, lo que se ve como calendario no son los momentos disponibles del profesional, sino un calendario con cosas hardcodeadas. Se nota que está en desarrollo todavía, porque al hacerle click además aparecen alerts con data de debug.
-- No pudimos corregir la feature de aceptar turno por no poder registrar un segundo usuario.
+- Al aceptar o rechazar turnos, el usuario que los solicitó no se entera de ninguna manera.
 - No encontramos la feature de cargar manualmente turnos siendo profesional.
-- El modelo de datos en la entrega 3 apunta a una url que tira un 404, con lo que no estaría entregado.
-- En los flujos de páginas faltarían las flechas de los casos donde los usuarios ingresan data incorrecta (bastante simple de arreglar).
-- En los flujos de estados del contenido no pudimos corregir buena parte de lo que dicen las flechas porque la resolución de las imágenes no lo permite. Los estados y la estructura en general parecen bien, pero nos falta ver lo que dicen la mayoría de las flechas porque no se llega a leer. Usen más pixeles, que no son caros :p
-
-![](https://i.imgur.com/L5PAcnI.png)
-
+- El flujo de páginas de login y registración es considerablemente distinto a lo que tienen implementado en el sitio (las acciones no van llevando a las páginas que dicen que llevan).
+- En los flujos de páginas de la entrega 3 faltarían las flechas de los casos donde los usuarios ingresan data incorrecta (bastante simple de arreglar).
+- El flujo de estado de los turnos diferentes a lo que tienen en la web y pareciera estar mal porque le falta un estado al menos. En la web un turno se crea y desde ese estado ("pedido?", "pendiente?") luego puede pasar a aceptarse o rechazarse, que serían otros dos estados diferentes a ese. En el flujo en cambio pareciera que el turno nunca pasa por el primer estado, o nunca puede ser aceptado, una de dos.
+- En el flujo de estados tanto de turnos como de servicios, no se contempla ningún tipo de moderación, que seguramente sería necesaria (ej: que los admins puedan eliminar o banear servicios falsos creados como spam, etc).
 
 ### Otras observaciones:
 
 - Al eliminar un servicio sería importante tener algún tipo de confirmación. Es fácil hacer clicks sin querer :)
+- Para ofrecer un servicio, la UI de tener apretado shift para seleccionar muchos días es re poco intuitiva. Al menos un mensaje, pero idealmente eso deberían ser aunque sea checkboxes.
+- La pantalla de iniciar sesion a veces queda mostrando errores de campos que estaban mal en pantalla de registro.
 
 
 # Grupo 7: https://ingweb2021g7.herokuapp.com/
