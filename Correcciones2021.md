@@ -96,7 +96,6 @@
 
 ### Correcciones pendientes:
 
-- Tienen la password de gmail en el settings.py, público. En el grupo explicamos cómo no hacer eso, haganlo porque es super peligroso dejar esa data pública, y es bien simple resolverlo, además de que si google lo detecta les puede bloquear la cuenta.
 - No hay filtros más allá de las categorías (ej: fechas, lugar, etc).
 - Al aceptar o rechazar turnos, el usuario que los solicitó no se entera de ninguna manera.
 - No encontramos la feature de cargar manualmente turnos siendo profesional.
