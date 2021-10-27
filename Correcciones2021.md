@@ -85,7 +85,6 @@
 - Al aceptar o rechazar turnos, el usuario que los solicitó no se entera de ninguna manera.
 - Al cargar un turno manual, aparece un texto que dice "cliente aux" que probablemente es de debug o algo similar? (debajo del campo donde se carga el horario)
 - Al cargar un turno manual y al pedir un turno a un profesional, ambas acciones te terminan redirigiendo a la home y sin ningún mensaje de que lo que se intentó hacer funcionó. Tendría mucho más sentido volver a los calendarios del usuario/servicio, con algún mensaje de que fue creado correctamente.
-- La búsqueda en el sitio no es búsqueda de texto completo, sino búsqueda con SQL usando LIKE. Tienen parte de lo necesario implementado (un search index, configs de haystack, etc), pero no lo están usando en la UI que ve el usuario, y en vez le están ofreciendo una búsqueda que usa SQL.
 
 ### Correcciones necesarias para promocionar (incluye a las anteriores):
 
