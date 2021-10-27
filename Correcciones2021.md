@@ -105,28 +105,25 @@
 
 # Grupo 7: https://ingweb2021g7.herokuapp.com/
 
-| Entrega | Estado en la primer fecha            |
-|---------|--------------------------------------|
-| 0       | Aprobada                             |
-| 1       | Aprobada con un detalle a corregir   |
-| 2       | Aprobada con detalle a corregir      |
-| 3       | No aprobada, correcciones pendientes |
-| 4       | No aprobada, correcciones pendientes |
-| 5       | *Sin corregir*                       |
+### Correcciones necesarias para regularizar:
 
-### Correcciones pendientes:
-
-- En los perfiles de usuarios habría que agregar conocimientos técnicos/de informática.
-- En el flujo de estado de usuarios, "Registrado" y "No verificado" suena a que son exáctamente el mismo estado en la db. Hay algo que haga pasar de uno de esos al otro? Qué evento dispara ese cambio en la db?
-- No es posible editar una publicación una vez creada.
-- En los flujos de páginas del contenido faltan todas las interacciones alternativas (cuando hay datos incorrectos, cuando el usuario cancela algo, etc). Solo está el "camino feliz".
-- No es posible comentar en las publicaciones ni proponer cambios.
+- Al crear una publicación el sitio crashea. Los datos quedan guardados y luego se pueden ver, pero el sitio explota: https://i.imgur.com/bTpRxzo.png
+- No es posible proponer cambios subiendo versiones modificadas a una publicación (que tenían que decidir ustedes cómo iba a ser la UI).
 - No es posible seguir a un usuario ni ver sus publicaciones.
 - Al entrar a una publicación, se deja de ver el usuario al que pertenece, que es un dato importante.
+- La búsqueda de texto no permite ingresar a los resultados encontrados.
+
+### Correcciones necesarias para promocionar (incluye a las anteriores):
+
+- Entrega 6 no presentada hasta el momento
+
+### Correcciones que afectan a la nota pero no impiden regularizar:
+
+- Tienen unos cuantos controles en la UI que no hacen nada, como los menúes en las esquinas de las publicaciones, los íconos de like, y de share.
 
 ### Otras observaciones:
 
 - Muy bueno que incorporaron chequeo del dominio del mail.
-- Estaría bueno no deformar (estirar) la imagen de portada de las publicaciones, en vez mostrarla centrada o algo similar.
+- Muy bueno el tema de comentar por medio de AJAX, sin refrescar la página.
 - El link de volver al inicio funciona, pero está bastante escondido. Estaría bueno al menos poder volver clickeando en el logo/nombre de la página, como la mayoría de los sitios.
 - No es posible elegir el año de la publicación al crearla, están seguros de que quieren que sea así? No puede entrar un alumno a cargar su trabajo final hecho el año pasado? Como está funcionando el sitio, si te olvidás de cargar tu tesis el año en el que la hiciste, fuiste.
