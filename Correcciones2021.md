@@ -16,7 +16,6 @@
 - En el flujo de estados del contenido, no se puede mover un evento entre los estados de activo y oculto?
 - El robots.txt tiene una directiva Host con un dominio que no es el de ustedes (y además, saben lo que hace esa directiva? sospecho que la agregaron sin pensar, copiando de algún lado)
 - En el robots.txt no excluyeron nada. Seguramente hay cosas que quieran excluir, como el admin.
-- Si uno comete errores en el form de registración, y luego los resuelve, cuando termina la registración y se redirige a la home, se ve el mensaje de registración exitosa pero también se ven los mensajes de error anteriores otra vez.
 
 ### Correcciones necesarias para promocionar (incluye a las anteriores):
 
@@ -28,6 +27,7 @@
 - Tienen un typo en el mail de invitación: dice "invintado".
 - Seria bueno detectar que si el usuario ya esta unido al evento, no mostrar el boton "unirse al evento".
 - Si el usuario creador del evento borra el evento, y uno de los participantes entra al link, la web explota. Debería mostrarse un error 404 más amigable.
+- Si uno comete errores en el form de registración, y luego los resuelve, cuando termina la registración y se redirige a la home, se ve el mensaje de registración exitosa pero también se ven los mensajes de error anteriores otra vez.
 
 ### Otras observaciones:
 
@@ -80,31 +80,28 @@
 
 # Grupo 6: https://sacatuturno.herokuapp.com/
 
-| Entrega | Estado en la primer fecha            |
-|---------|--------------------------------------|
-| 0       | Aprobada                             |
-| 1       | Aprobada con detalle a corregir      |
-| 2       | Aprobada pero correcciones pendientes|
-| 3       | No aprobada, correcciones pendientes |
-| 4       | No aprobada, correcciones pendientes |
-| 5       | *Sin corregir*                       |
+### Correcciones necesarias para regularizar:
 
-### Correcciones pendientes:
-
-- No hay filtros más allá de las categorías (ej: fechas, lugar, etc).
 - Al aceptar o rechazar turnos, el usuario que los solicitó no se entera de ninguna manera.
-- No encontramos la feature de cargar manualmente turnos siendo profesional.
-- El flujo de páginas de login y registración es considerablemente distinto a lo que tienen implementado en el sitio (las acciones no van llevando a las páginas que dicen que llevan).
-- En los flujos de páginas de la entrega 3 faltarían las flechas de los casos donde los usuarios ingresan data incorrecta (bastante simple de arreglar).
-- El flujo de estado de los turnos diferentes a lo que tienen en la web y pareciera estar mal porque le falta un estado al menos. En la web un turno se crea y desde ese estado ("pedido?", "pendiente?") luego puede pasar a aceptarse o rechazarse, que serían otros dos estados diferentes a ese. En el flujo en cambio pareciera que el turno nunca pasa por el primer estado, o nunca puede ser aceptado, una de dos.
+- Al cargar un turno manual, aparece un texto que dice "cliente aux" que probablemente es de debug o algo similar? (debajo del campo donde se carga el horario)
+- Al cargar un turno manual y al pedir un turno a un profesional, ambas acciones te terminan redirigiendo a la home y sin ningún mensaje de que lo que se intentó hacer funcionó. Tendría mucho más sentido volver a los calendarios del usuario/servicio, con algún mensaje de que fue creado correctamente.
+- La búsqueda en el sitio no es búsqueda de texto completo, sino búsqueda con SQL usando LIKE. Tienen parte de lo necesario implementado (un search index, configs de haystack, etc), pero no lo están usando en la UI que ve el usuario, y en vez le están ofreciendo una búsqueda que usa SQL.
+
+### Correcciones necesarias para promocionar (incluye a las anteriores):
+
+- Entrega 6 no presentada hasta el momento
+
+### Correcciones que afectan a la nota pero no impiden regularizar:
+
+- Tienen un typo en el link de la feature de carga manual de turno: "Truno"
 - En el flujo de estados tanto de turnos como de servicios, no se contempla ningún tipo de moderación, que seguramente sería necesaria (ej: que los admins puedan eliminar o banear servicios falsos creados como spam, etc).
+- La pantalla de iniciar sesion a veces queda mostrando errores de campos que estaban mal en pantalla de registro.
 
 ### Otras observaciones:
 
-- Al eliminar un servicio sería importante tener algún tipo de confirmación. Es fácil hacer clicks sin querer :)
 - Para ofrecer un servicio, la UI de tener apretado shift para seleccionar muchos días es re poco intuitiva. Al menos un mensaje, pero idealmente eso deberían ser aunque sea checkboxes.
-- La pantalla de iniciar sesion a veces queda mostrando errores de campos que estaban mal en pantalla de registro.
-
+- Al eliminar un servicio sería importante tener algún tipo de confirmación. Es fácil hacer clicks sin querer :)
+- Sería importante tratar de mantener un poco el estilo en la UI, en algunas partes incluso controles dentro del mismo form tienen estilos re diferentes, como los filtros en la sección de buscar servicios.
 
 # Grupo 7: https://ingweb2021g7.herokuapp.com/
 
