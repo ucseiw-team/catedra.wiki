@@ -101,6 +101,7 @@
 - Para ofrecer un servicio, la UI de tener apretado shift para seleccionar muchos días es re poco intuitiva. Al menos un mensaje, pero idealmente eso deberían ser aunque sea checkboxes.
 - Al eliminar un servicio sería importante tener algún tipo de confirmación. Es fácil hacer clicks sin querer :)
 - Sería importante tratar de mantener un poco el estilo en la UI, en algunas partes incluso controles dentro del mismo form tienen estilos re diferentes, como los filtros en la sección de buscar servicios.
+- En vez de tener dos búsquedas diferentes, sería más útil que la búsqueda que tiene filtros también funcione como búsqueda de texto completo. Es posible, aunque hay que trabajar un poco más.
 
 # Grupo 7: https://ingweb2021g7.herokuapp.com/
 
