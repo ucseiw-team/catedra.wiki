@@ -10,39 +10,34 @@
 
 # Grupo 3: https://organizat.herokuapp.com/
 
-| Entrega | Estado                               |
-|---------|--------------------------------------|
-| 0       | Aprobada                             |
-| 1       | Aprobada pero corrección pendiente   |
-| 2       | Aprobada pero corrección pendiente   |
-| 3       | No aprobada, correcciones pendientes |
-| 4       | No aprobada, correcciones pendientes |
-| 5       | *Sin corregir*                       |
+### Correcciones necesarias para regularizar:
 
-### Correcciones pendientes:
+- En el flujo de estados del contenido separaron estados de acuerdo a si es privado o público, pero eso no sería un estado, sino más bien un campo aparte.
+- En el flujo de estados del contenido, no se puede mover un evento entre los estados de activo y oculto?
+- El robots.txt tiene una directiva Host con un dominio que no es el de ustedes (y además, saben lo que hace esa directiva? sospecho que la agregaron sin pensar, copiando de algún lado)
+- En el robots.txt no excluyeron nada. Seguramente hay cosas que quieran excluir, como el admin.
+- Si uno comete errores en el form de registración, y luego los resuelve, cuando termina la registración y se redirige a la home, se ve el mensaje de registración exitosa pero también se ven los mensajes de error anteriores otra vez.
 
-- La feature de unirse al evento todavía es bastante tosca. Si se genera un link para invitar gente, al entrar a ese link el usuario debería ver algo que le permita unirse al evento. En vez ve el detalle, pero no tiene nada que le deje unirse fácilmente (tiene que volver a la home a mano, clickear en unirse, pegar el link, etc). Debería simplemente al entrar a ese link que le compartieron, ver algo como "querés unirte a este evento? (detalles del evento) [botones sí / no]", y si hace click en "sí", se une y listo.
-- La registración a veces está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para que eso no suceda.
-- Tienen la password de gmail en el settings.py, público. En el grupo explicamos cómo no hacer eso, haganlo porque es super peligroso dejar esa data pública, y es bien simple resolverlo, además de que si google lo detecta les puede bloquear la cuenta.
-- Si hay un problema en el form de registración (ej: password muy similar al usuario), redirige a la home mostrando el error, en lugar de volver al formulario mostrando el error.
-- Al invitar a un usuario a un evento, no deberían verse los usuarios que ya son parte del evento (permite re-invitar a alguien que ya está dentro).
-- Los perfiles de usuario entregados no son perfiles de usuarios como vimos en clases.
-- El diagrama presentado como flujo de estados del contenido, no es un flujo de estados. Los estados son los diferentes estados en los que algo puede estar y que guardamos en la db. Por ejemplo: está en borrador (guardado pero no visible todavía), está publicado, está baneado, etc. En el diagrama en vez ustedes están poniendo páginas del sitio, no estados, y acciones de UI, que no necesariamente cambian el estado de las cosas.
-- En los flujos de páginas del contenido faltan todas las interacciones alternativas (cuando hay datos incorrectos, cuando el usuario cancela algo, etc). Solo está el "camino feliz".
-- El tema de asignaciones de tareas se rompe bastante fácil, al poder editar todo con combos:
-    - Si se crea una tarea sin usuario asignado, al intentar editarla el sitio crashea.
-    - Si se edita una tarea y se la pone en estado "por hacer, no asignada", e igual se le deja un usuario asignado, luego de guardarla no se la puede editar más porque también crashea. 
-    - Normalmente este tipo de cosas no deberían ser "editar una linea de la db con combos por cada campo". En vez, deberían ser cosas como un botón de asignar que te diga a qué usuario, y que el estado entonces se actualiza solo cuando se realiza la asignación, etc. Los estatos normalmente no son cosas que un usuario elige en un combo, sino que son cosas que se van cambiando por detrás en base a acciones que los usuarios hacen (ej: click en "desasignar", y eso actualiza el estado, etc).
+### Correcciones necesarias para promocionar (incluye a las anteriores):
+
+- Cuando la aplicación corre con Docker, los datos no se están guardando en el directorio /data del container sino dentro de un dir de la aplicación. Esto hace que la db no sea persistente, y que no se use el volumen creado para persistirla.
+
+### Correcciones que afectan a la nota pero no impiden regularizar:
+
+- El flujo de estados del contenido incluye un estado "Suspendido", que en el sitio no pudimos encontrar. Pero al suspender un evento, no se puede volver a activar?
+- Tienen un typo en el mail de invitación: dice "invintado".
+- Seria bueno detectar que si el usuario ya esta unido al evento, no mostrar el boton "unirse al evento".
+- Si el usuario creador del evento borra el evento, y uno de los participantes entra al link, la web explota. Debería mostrarse un error 404 más amigable.
 
 ### Otras observaciones:
 
-- Sería muy útil que las invitaciones que uno recibe también se vean dentro de la web en alguna parte (no solo por mail).
-- Sería muy útil ver el total de gastos en alguna parte.
-- Sería muy útil ver cuánto tiene que pagar cada usuario, en base a cuánto gastó ya en sus tareas.
+- Sería muy útil que las notificaciones de ser invitado o de que te asignan una tarea, también se vean dentro de la web en alguna parte (no solo por mail).
+- Sería útil ver el total de gastos en alguna parte.
 - 👍🏻  (no sabía que se podía hacer esto!)
-- La validación de usuario logeado muestra un "alert" de JS en lugar de redirigir a la pantalla correspondiente, es poco amigable para el usuario.
-- El segundo diagrama que se pide, el de flujos de páginas, lo hacemos con rectángulos y no con elipses. Estaría bueno que respeten el mismo formato para evitar confusiones.
 - Es raro el tema de permisos de edición de las tareas: si el dueño del evento te asigna una tarea a vos, vos podés editarla y asignársela a otra persona. Y entonces luego de guardarla, vos ya no podés editarla. O todos deberían poder editarla, o no debería poder asignarle mi tarea a otro.
+- Los botones de "atrás" suelen ir a la izquierda, cosa que puede confundir un poco si se hace al revés, como en el caso del form de creación de evento.
+- Al invitar a usuarios el mail dice "el usuarioX te ha invitado", usando el nombre del usuario creador del evento. Pero si es otro el usuario enviando el mail, en realidad no es el creador del evento quien te está invitando, sino el otro usuario.
+- En el repo sería bueno meter todo lo que es documentación en un directorio, no suelto en la raiz.
 
 
 # Grupo 4: https://rafaelacolabora.azurewebsites.net/
