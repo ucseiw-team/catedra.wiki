@@ -47,35 +47,35 @@
 
 # Grupo 5: https://canjea.herokuapp.com/
 
-| Entrega | Estado en la primer fecha            |
-|---------|--------------------------------------|
-| 0       | Aprobada                             |
-| 1       | Aprobada pero detalle a corregir     |
-| 2       | Aprobada pero correcciones pendientes|
-| 3       | No aprobada, correcciones pendientes |
-| 4       | No aprobada, correcciones pendientes |
-| 5       | *Sin corregir*                       |
+### Correcciones necesarias para regularizar:
 
-### Correcciones pendientes:
+- En el flujo de estados del contenido, es bastante confuso el hecho de que haya dos caminos posibles para ir de un artículo cargado, a un artículo canjeado. En el sitio no sucede realmente eso, no hay dos caminos posibles en el que uno de ellos tenga un paso intermedio "publicado", ya que apenas se cargan las cosas ya están públicas, y de algo cargado (que ya es públco) solo puede pasarse a que se haya canjeado.
+- En el modelo de datos falta el campo que relaciona a un artículo con su dueño.
+- Si se intenta cargar un artículo sin imagen, el sitio crashea. Y no es que falla la carga. Queda guardado, pero todo el sitio deja de funcionar (pude arreglarlo entrando al admin y borrando el artículo a mano desde ahí).
+- Al cargar un artículo con una descripción muy larga, falla la carga y vuelve al form sin ninguna indicación o mensaje.
+- La registración está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para que eso no suceda (además de lo que ya hicieron correctamente de usar una variable de entorno).
+- El sitio está fallando al intentar realizar un canje, con lo que no pudimos probar nada de lo que viene después de eso: https://i.imgur.com/lvbtOhE.png
+  Un error similar se ve al intentar acceder a "Mis canjes". Suena a que faltan migraciones.
+- Al editar un artículo, se resetean las categorías elegidas y no figuran las fotos tampoco. Pueden dejar lo de las fotos sin andar por el problema de que se pierdan en Heroku, pero las categorías no deberían tener ese problema.
+- No hay datos indexados en el motor de búsqueda, ninguna búsqueda arroja resultados, con lo que no pudimos corregir la feature. No hay problema con que los índices no se actualicen solos cuando cargamos data nueva nosotros, pero dejen indexada data de ustedes al menos para que podamos probar la búsqueda, si no no podemos ver si está andando bien.
 
-- La registración está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para que eso no suceda.
-- Tienen la password de gmail en el settings.py, público. En el grupo explicamos cómo no hacer eso, haganlo porque es super peligroso dejar esa data pública, y es bien simple resolverlo, además de que si google lo detecta les puede bloquear la cuenta o impedirles enviar mails, como está sucediendo.
-- Si hay un problema en el form de registración, se ven los errores pero se vacían todos los campos. Debería conservar lo que el usuario haya ingresado (exceptuando la password, que puede borrarse).
-- En el modelo de datos las flechas no están bien (son todas bidireccionales, cuando en realidad son relaciones de 1 a muchos).
-- El diagrama presentado como flujo de estados del contenido, no es un flujo de estados. Por ejemplo, qué sería que algo esté en estado "modificar"? Modificar es una acción, que puede o no generar un cambio de estado (y de hecho habitualmente no lo haría), pero no es un estado. Los estados son los diferentes estados en los que algo puede estar y que guardamos en la db. Por ejemplo: está en borrador (guardado pero no visible todavía), está publicado, está baneado, etc. Además cada tipo de contenido tiene un flujo de estados, no varios. Puede haver varios flujos de estados si tienen varios tipos de contenido diferentes (ej: el flujo de estado de una Noticia puede ser diferente al flujo de estados de un ArtículoCanjeable, etc).
-- En el flujo de páginas del contenido, luego de crear un artículo no se puede volver a la home (es un detalle, seguro se les pasó esa flecha).
-- Las especificaciones están hardcodeadas. Si las van a mostrar deberían poder editarse, y si no por el momento dejen algo que indique que no se pueden cargar, etc.
-- No estando logueado, se ve el formulario de comentar pero el sitio crashea al intentar usarlo (debería o no verse, o funcionar pidiendo login en el medio).
-- Cuando se trata de postear un comentario muy largo, el sitio crashea.
-- Al no poder registrarnos con usuarios nuevos, no pudimos corregir la feature de canjear (que igual pareciera que no está terminada, ya que el botón "Canjear" no hace nada).
+### Correcciones necesarias para promocionar (incluye a las anteriores):
+
+- Entrega 6 no presentada hasta el momento
+
+### Correcciones que afectan a la nota pero no impiden regularizar:
+
+- Al registrarte y al activar la cuenta, no se ve ningún tipo de mensaje que diga que esas acciones acaban de suceder. Se redirige a la home o a la pantalla de login sin ninguna indicación extra, lo que puede hacer pensar que no anduvo.
+- Al comentar siempre te redirige a la tab de descripción del artículo, sería bueno que siga en la tab de comentarios, pero no es grave.
+- Cuando se trata de postear un comentario muy largo, el sitio ya no crashea pero no nos dice nada tampoco, y no guarada el comentario.
+- No deberían mezclar inglés con español en la UI, el sitio debería mostrarse en un solo idioma a la vez.
 
 ### Otras observaciones:
 
+- Muy bien pulida la visual, hicieron un muy buen trabajo en ese aspecto! Un detalle nomás es que no es muy responsive (adaptable a diferentes medidas de pantallas), y se rompe con algunas cosas de largos grandes (como en las categorías).
 - Ojo con las desventajas que listan de truequeweb.com, no vaya a ser que caigan en la misma :)
 - En el flujo de páginas del contenido no hacía falta volver a incluir todo lo de login y registración, pero no hay drama con que esté.
-- No es tan obvio que las imágenes se puedan pasar arrastrando. Quizás sería bueno agregar un par de flechas o algo visual que permita que el usuario se de cuenta fácil.
-- Quizás sería mejor no mostrar nada en lugar de mostrar "AnonymousUser", cuando el usuario no está logueado.
-- Al comentar siempre te redirige a la tab de descripción del artículo, sería bueno que siga en la tab de comentarios, pero no es grave.
+- En el repo sería bueno meter todo lo que es documentación en un directorio, no suelto en la raiz.
 
 
 # Grupo 6: https://sacatuturno.herokuapp.com/
