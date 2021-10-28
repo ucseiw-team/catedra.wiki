@@ -45,18 +45,14 @@
 **PROYECTO CANCELADO**
 
 
-# Grupo 5: https://canjea.herokuapp.com/
+# Grupo 5: http://canjea.ddns.net/
 
 ### Correcciones necesarias para regularizar:
 
 - En el flujo de estados del contenido, es bastante confuso el hecho de que haya dos caminos posibles para ir de un artículo cargado, a un artículo canjeado. En el sitio no sucede realmente eso, no hay dos caminos posibles en el que uno de ellos tenga un paso intermedio "publicado", ya que apenas se cargan las cosas ya están públicas, y de algo cargado (que ya es públco) solo puede pasarse a que se haya canjeado.
 - En el modelo de datos falta el campo que relaciona a un artículo con su dueño.
 - Si se intenta cargar un artículo sin imagen, el sitio crashea. Y no es que falla la carga. Queda guardado, pero todo el sitio deja de funcionar (pude arreglarlo entrando al admin y borrando el artículo a mano desde ahí).
-- Al cargar un artículo con una descripción muy larga, falla la carga y vuelve al form sin ninguna indicación o mensaje.
-- La registración está fallando al intentar enviar mails. Revisen el grupo, en un hilo comentamos lo de activar passwords específicas de aplicación, que necesitarían para que eso no suceda (además de lo que ya hicieron correctamente de usar una variable de entorno).
-- El sitio está fallando al intentar realizar un canje, con lo que no pudimos probar nada de lo que viene después de eso: https://i.imgur.com/lvbtOhE.png
-  Un error similar se ve al intentar acceder a "Mis canjes". Suena a que faltan migraciones.
-- Al editar un artículo, se resetean las categorías elegidas y no figuran las fotos tampoco. Pueden dejar lo de las fotos sin andar por el problema de que se pierdan en Heroku, pero las categorías no deberían tener ese problema.
+- Al editar un artículo se resetean las categorías elegidas y no figuran las fotos tampoco. Pueden dejar lo de las fotos sin mostrarse, pero las categorías no deberían tener ese problema.
 - No hay datos indexados en el motor de búsqueda, ninguna búsqueda arroja resultados, con lo que no pudimos corregir la feature. No hay problema con que los índices no se actualicen solos cuando cargamos data nueva nosotros, pero dejen indexada data de ustedes al menos para que podamos probar la búsqueda, si no no podemos ver si está andando bien.
 
 ### Correcciones necesarias para promocionar (incluye a las anteriores):
@@ -69,10 +65,12 @@
 - Al comentar siempre te redirige a la tab de descripción del artículo, sería bueno que siga en la tab de comentarios, pero no es grave.
 - Cuando se trata de postear un comentario muy largo, el sitio ya no crashea pero no nos dice nada tampoco, y no guarada el comentario.
 - No deberían mezclar inglés con español en la UI, el sitio debería mostrarse en un solo idioma a la vez.
+- Al aceptar o rechazar un canje no se le avisa al usuario que propuso el canje. Estaría bueno recibir una notificación de la misma manera que cuando te proponen un canje.
+- En el sitio están solo soportando http, que es inseguro, y no https (que en Heroku funcionaba por default).
 
 ### Otras observaciones:
 
-- Muy bien pulida la visual, hicieron un muy buen trabajo en ese aspecto! Un detalle nomás es que no es muy responsive (adaptable a diferentes medidas de pantallas), y se rompe con algunas cosas de largos grandes (como en las categorías).
+- Muy bien pulida la visual, hicieron un muy buen trabajo en ese aspecto! Un detalle nomás es que no es muy responsive (adaptable a diferentes medidas de pantallas), y se rompe con algunas cosas de largos grandes (como en las categorías). Genial el chat también.
 - Ojo con las desventajas que listan de truequeweb.com, no vaya a ser que caigan en la misma :)
 - En el flujo de páginas del contenido no hacía falta volver a incluir todo lo de login y registración, pero no hay drama con que esté.
 - En el repo sería bueno meter todo lo que es documentación en un directorio, no suelto en la raiz.
