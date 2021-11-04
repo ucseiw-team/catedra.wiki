@@ -49,11 +49,7 @@
 
 ### Correcciones necesarias para regularizar:
 
-- En el flujo de estados del contenido, es bastante confuso el hecho de que haya dos caminos posibles para ir de un artículo cargado, a un artículo canjeado. En el sitio no sucede realmente eso, no hay dos caminos posibles en el que uno de ellos tenga un paso intermedio "publicado", ya que apenas se cargan las cosas ya están públicas, y de algo cargado (que ya es públco) solo puede pasarse a que se haya canjeado.
-- En el modelo de datos falta el campo que relaciona a un artículo con su dueño.
-- Si se intenta cargar un artículo sin imagen, el sitio crashea. Y no es que falla la carga. Queda guardado, pero todo el sitio deja de funcionar (pude arreglarlo entrando al admin y borrando el artículo a mano desde ahí).
-- Al editar un artículo se resetean las categorías elegidas y no figuran las fotos tampoco. Pueden dejar lo de las fotos sin mostrarse, pero las categorías no deberían tener ese problema.
-- No hay datos indexados en el motor de búsqueda, ninguna búsqueda arroja resultados, con lo que no pudimos corregir la feature. No hay problema con que los índices no se actualicen solos cuando cargamos data nueva nosotros, pero dejen indexada data de ustedes al menos para que podamos probar la búsqueda, si no no podemos ver si está andando bien.
+- Ninguna! Felicitaciones :)
 
 ### Correcciones necesarias para promocionar (incluye a las anteriores):
 
