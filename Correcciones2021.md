@@ -12,14 +12,11 @@
 
 ### Correcciones necesarias para regularizar:
 
-- En el flujo de estados del contenido separaron estados de acuerdo a si es privado o público, pero eso no sería un estado, sino más bien un campo aparte.
-- En el flujo de estados del contenido, no se puede mover un evento entre los estados de activo y oculto?
-- El robots.txt tiene una directiva Host con un dominio que no es el de ustedes (y además, saben lo que hace esa directiva? sospecho que la agregaron sin pensar, copiando de algún lado)
-- En el robots.txt no excluyeron nada. Seguramente hay cosas que quieran excluir, como el admin.
+- Ninguna! Felicitaciones :)
 
 ### Correcciones necesarias para promocionar (incluye a las anteriores):
 
-- Cuando la aplicación corre con Docker, los datos no se están guardando en el directorio /data del container sino dentro de un dir de la aplicación. Esto hace que la db no sea persistente, y que no se use el volumen creado para persistirla.
+- Ninguna! Felicitaciones :)
 
 ### Correcciones que afectan a la nota pero no impiden regularizar:
 
@@ -53,7 +50,7 @@
 
 ### Correcciones necesarias para promocionar (incluye a las anteriores):
 
-- Entrega 6 no presentada hasta el momento
+- Entrega 6 no presentada
 
 ### Correcciones que afectan a la nota pero no impiden regularizar:
 
@@ -76,17 +73,15 @@
 
 ### Correcciones necesarias para regularizar:
 
-- Al aceptar o rechazar turnos, el usuario que los solicitó no se entera de ninguna manera.
-- Al cargar un turno manual, aparece un texto que dice "cliente aux" que probablemente es de debug o algo similar? (debajo del campo donde se carga el horario)
-- Al cargar un turno manual y al pedir un turno a un profesional, ambas acciones te terminan redirigiendo a la home y sin ningún mensaje de que lo que se intentó hacer funcionó. Tendría mucho más sentido volver a los calendarios del usuario/servicio, con algún mensaje de que fue creado correctamente.
+- Al rechazar turnos, el sitio se rompe con un error de una variable inexistente: http://linkode.org/#1WtJCVACAkFU0HrndSSKc7
+- Dejaron de funcionar los calendarios del perfil de los usuarios, sus turnos ya no son visibles (el profesional puede verlos en el calendario del servicio, pero el usuario cliente no ve su turno en su calendario).
 
 ### Correcciones necesarias para promocionar (incluye a las anteriores):
 
-- Entrega 6 no presentada hasta el momento
+- Entrega 6 no presentada
 
 ### Correcciones que afectan a la nota pero no impiden regularizar:
 
-- Tienen un typo en el link de la feature de carga manual de turno: "Truno"
 - En el flujo de estados tanto de turnos como de servicios, no se contempla ningún tipo de moderación, que seguramente sería necesaria (ej: que los admins puedan eliminar o banear servicios falsos creados como spam, etc).
 - La pantalla de iniciar sesion a veces queda mostrando errores de campos que estaban mal en pantalla de registro.
 
@@ -101,15 +96,11 @@
 
 ### Correcciones necesarias para regularizar:
 
-- Al crear una publicación el sitio crashea. Los datos quedan guardados y luego se pueden ver, pero el sitio explota: https://i.imgur.com/bTpRxzo.png
-- No es posible proponer cambios subiendo versiones modificadas a una publicación (que tenían que decidir ustedes cómo iba a ser la UI).
-- No es posible seguir a un usuario ni ver sus publicaciones.
-- Al entrar a una publicación, se deja de ver el usuario al que pertenece, que es un dato importante.
-- La búsqueda de texto no permite ingresar a los resultados encontrados.
+- Ninguna! Felicitaciones :)
 
 ### Correcciones necesarias para promocionar (incluye a las anteriores):
 
-- Entrega 6 no presentada hasta el momento
+- Entrega 6 no presentada
 
 ### Correcciones que afectan a la nota pero no impiden regularizar:
 
@@ -117,6 +108,8 @@
 
 ### Otras observaciones:
 
+- Muy bien manejados los comentarios y respuestas.
+- Probablemente la parte de revisiones debería ser administrable por quien hizo la publicación, para aceptar o rechazar revisiones y demás. Si no pueden muy fácil llenarle la publicación de revisiones con las que no está de acuerdo.
 - Muy bueno que incorporaron chequeo del dominio del mail.
 - Muy bueno el tema de comentar por medio de AJAX, sin refrescar la página.
 - El link de volver al inicio funciona, pero está bastante escondido. Estaría bueno al menos poder volver clickeando en el logo/nombre de la página, como la mayoría de los sitios.
