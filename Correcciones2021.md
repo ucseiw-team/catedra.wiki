@@ -74,7 +74,6 @@
 ### Correcciones necesarias para regularizar:
 
 - Al rechazar turnos, el sitio se rompe con un error de una variable inexistente: http://linkode.org/#1WtJCVACAkFU0HrndSSKc7
-- Dejaron de funcionar los calendarios del perfil de los usuarios, sus turnos ya no son visibles (el profesional puede verlos en el calendario del servicio, pero el usuario cliente no ve su turno en su calendario).
 
 ### Correcciones necesarias para promocionar (incluye a las anteriores):
 
@@ -82,6 +81,7 @@
 
 ### Correcciones que afectan a la nota pero no impiden regularizar:
 
+- Dejaron de funcionar los calendarios del perfil de los usuarios, sus turnos ya no son visibles (el profesional puede verlos en el calendario del servicio, pero el usuario cliente no ve su turno en su calendario).
 - En el flujo de estados tanto de turnos como de servicios, no se contempla ningún tipo de moderación, que seguramente sería necesaria (ej: que los admins puedan eliminar o banear servicios falsos creados como spam, etc).
 - La pantalla de iniciar sesion a veces queda mostrando errores de campos que estaban mal en pantalla de registro.
 
