@@ -5,6 +5,13 @@
  * **[Libro](http://philip.greenspun.com/seia/)**
  * [Material extra](MaterialExtra)
 
+# Curso 2022
+
+ * [Calendario de clases y temas](Clases2022) (se actualiza en cada clase)
+ * Entregas: [Enunciados](Entregas2022), [Correcciones](Correcciones2022)
+ * [Detalle de grupos](Grupos2022)
+ * Ejemplo de Django dado en clases: [repo](https://github.com/ucseiw-team/ejemplo_django_seia_2022)
+
 # Curso 2021
 
  * [Calendario de clases y temas](Clases2021) (se actualiza en cada clase)
