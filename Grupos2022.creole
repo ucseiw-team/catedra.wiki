@@ -1,0 +1,5 @@
+== Grupos de trabajo 2022 ==
+
+|=Nro|=Integrantes|=Descripción|=Tecnología|=Repositorio|=Web|
+|0|ints|desc|tec|repo|web|
+
