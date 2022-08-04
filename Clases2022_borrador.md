@@ -20,6 +20,7 @@
 - [3 horas] Usabilidad
 
 - [1 hora] Intro Django (linux junto)
+    - sumar ejemplos de modelado
 
 - Dar enunciado Entrega 1 (justificación proyecto, alternativas, clases y perfiles de usuarios, escenarios de uso)
     - tienen 1 semana
