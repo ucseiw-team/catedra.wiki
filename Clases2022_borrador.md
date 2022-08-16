@@ -32,6 +32,7 @@
     - hacemos debate y corrección en vivo, y ahí mismo tomamos nota de lo que falte arreglar, etc, y lo subimos a la wiki
 
 - Práctica:
+    - [15 min] Virtualenvs
     - [1 hora] Forms en HTML+Django
     - [1 hora] Deploys con Heroku+Django, manejo de contenido estático en Django
 
