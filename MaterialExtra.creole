@@ -3,6 +3,7 @@
  * Tutorial de uso de git: https://try.github.io/levels/1/challenges/1
  * Tutorial de terminal de linux: http://goo.gl/w6uMN
  * Tutorial para generar clave ssh y evitar ingresar la contraseña en cada commit/pull/push: [[https://help.github.com/articles/generating-ssh-keys]]
+ * Tutorial de virtualenvs en python: http://blog.fisadev.com/posts/virtualenvs-simplest-tutorial/
  * Buenos editores para python:
  ** Sublime Text 2: [[https://www.sublimetext.com]] simple, muy lindo, rápido
  ** Visual Studio Code: [[https://code.visualstudio.com/]] parecido a Sublime, pero libre y gratuito
