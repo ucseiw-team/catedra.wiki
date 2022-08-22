@@ -3,26 +3,32 @@
 
 ## Clase 1 [2/8]
 
-- Introducción a la asignatura
-    - Por qué estamos en esta clase?
-    - Dinámica general, etc
-    - Revisión planificación y condiciones
+- Introducción a la asignatura (teoría, slides)
 
-- Justificación del proyecto
-    - Análisis competitivo, alternativas online/offline
-    - Entender a los usuarios
-        - Perfiles de usuarios
-        - Clases de usuarios
-    - Escenarios de uso
-    - Sustentabilidad de comunidades online
+- Justificación del proyecto (teoría, slides)
 
-- Arquitectura web
-    - Client/server
-    - Protocolo HTTP
-        - Requests y responses, partes
-        - Falta de estado, mecanismos para lograrlo (cookies)
+- Arquitectura web (teoría, slides)
 
-- Intro tecnologías de front-end: HTML, CSS y JS
+- Intro tecnologías de front-end: HTML, CSS y JS (práctica)
     - jQuery básico
 
 - Enunciado Entrega 0
+
+## Clase 2 [9/8]
+
+- Usabilidad (teoría, slides)
+
+- Intro Django (práctica)
+
+- Enunciado Entrega 1
+
+## Clase 3 [16/8]
+
+- Exposición Entrega 1 
+
+- Práctica:
+    - Virtualenvs
+    - Deploys con Heroku+Django
+    - Forms en HTML+Django (parte completada por mail)
+
+- Entrega 2 (avisado por mail)
