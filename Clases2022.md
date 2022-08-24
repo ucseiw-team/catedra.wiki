@@ -32,3 +32,14 @@
     - Forms en HTML+Django (parte completada por mail)
 
 - Entrega 2 (avisado por mail)
+
+## Clase 4 [23/8]
+
+- Modularidad de software
+
+- Práctica:
+    - Templates en Django (herencia, includes, tags y filters)
+    - Queries en Django (filters, orden, select relateds, update, filtros con Q, laziness)
+    - Manejo de statics
+
+- Entrega 3 (con discusión de features a incluir por cada grupo)
