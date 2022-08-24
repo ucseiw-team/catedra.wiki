@@ -14,7 +14,7 @@ No es necesario que la estética del sitio esté muy desarrollada, pero sí que 
 * **Grupo 2**: crear perfil de lavadero incluyendo imagen, listarlos con algún filtro, y poder entrar al detalle del lavadero.
 * **Grupo 3**: crear ejercicios desde la web incluyendo media, listar ejercicios de las secciones con algún filtro, y entrar al detalle de los ejercicios.
 * **Grupo 4**: crear torneos incluyendo imagen, listar torneos con algún tipo de filtro, entrar al detalle del torneo.
-* **Grupo 5**: [definir]
+* **Grupo 5**: crear Hits incluyendo subir archivo de audio, listar Hits de un usuario, y entrar al detalle de un Hit (está bien si por ahora solo se puede bajar el archivo de audio y no se reproduce online).
 * **Grupo 6**: crear publicaciones, listar publicaciones con algún filtro (barrio, tipo), entrar al detalle de una publicación. Asumimos que el barrio del usuario se setea por admin.
 * **Grupo 7**: crear viajes, listar viajes con filtros, entrar al detalle de un viaje viendo incluso imagen del usuario conductor y su auto (las imágenes se suben por admin). Asumimos que por admin se setea un flag de conductor o no en cada usuario.
     
