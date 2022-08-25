@@ -1,13 +1,15 @@
 # Grupo 1: (artesanos) (url de la web pendiente)
 
 - Entrega 0 aprobada
-- Entrega 1 realizada, con correcciones pendientes
+- Entrega 1 aprobada
 
 ### Correcciones pendientes:
 
-- Al compararse con las redes sociales mencionan como desventaja tener que registrarse para comentar. En el sitio de ustedes no sucedería lo mismo? Si sucede lo mismo, no es una desventaja de las redes en comparación. Y de la misma forma, mencionan como ventajas cosas que el sitio de ustedes también tendría. Así que no se están comparando con ellos, que era mayormente la idea al analizar alternativas al sitio que proponen. En algunas de las otras alternativas también hay algunos temas similares, pero no graves, en esta es donde se nota mucho y haría falta corregirlo.
-- A los perfiles de usuario les faltan el nivel de conocimientos técnicos y dispositivos desde los que suelen acceder.
-- Hmm, muy discutible que el escenario de uso 2 sea realmente un escenario de uso. La persona va a tener una necesidad de "crearse un perfil"? O cuál es realmente su necesidad? La necesidad no sería en realidad algo como "darse a conocer", "compartir su trabajo para obtener clientes", etc? Y se resuelve simplemente creándose un perfil o hace falta más?
+- Ninguna.
+
+### Comentarios (no obligaciones):
+
+- 50 años? No parece! :D
 
 # Grupo 2: (lavaderos) (url de la web pendiente)
 
