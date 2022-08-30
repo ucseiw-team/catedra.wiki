@@ -1,7 +1,7 @@
 == Grupos de trabajo 2022 ==
 
 |=Nro|=Integrantes|=Descripción|=Tecnología|=Repositorio|=Web|
-|1|Florencia Giay, Paula Cassina, Gonzalo Knoll, Mauro Cominotti|Artesanos y ferias|django|[[https://github.com/FlorenciaGiay/TP_IW_Cassina_Cominotti_Giay_Knoll|https://github.com/FlorenciaGiay/TP_IW_Cassina_Cominotti_Giay_Knoll]]|web|
+|1|Florencia Giay, Paula Cassina, Gonzalo Knoll, Mauro Cominotti|Artesanos y ferias|django|[[https://github.com/FlorenciaGiay/TP_IW_Cassina_Cominotti_Giay_Knoll|https://github.com/FlorenciaGiay/TP_IW_Cassina_Cominotti_Giay_Knoll]]| https://rafaela-emprende.herokuapp.com/|
 |2|Nicolás Domínguez, Emiliano Marzioni, Juan Ignacio Schaberger, Matías Williner|Lavaderos|django|[[https://github.com/MatiasWilliner/TP-IW-Dominguez-Marzioni-Schaberger-Williner|https://github.com/MatiasWilliner/TP-IW-Dominguez-Marzioni-Schaberger-Williner]]|https://lavaderos-online.herokuapp.com/|
 |3|Majluf, Carignano, Pablo Fontanessi|Aprender inglés|django|[[https://github.com/pablofontanessi/IngWeb2022_Majluf_Carignano_Fontanessi.git|https://github.com/pablofontanessi/IngWeb2022_Majluf_Carignano_Fontanessi.git]]|web|
 |4|Alejandro Aiassa, Juan Bacchetta, Nicolas Clementz, Gastón Leonardi|E-sports|django|[[https://github.com/Ale-Aiassa/TP-IW-Aiassa-Bacchetta-Clementz-Leonardi|https://github.com/Ale-Aiassa/TP-IW-Aiassa-Bacchetta-Clementz-Leonardi]]|web|
