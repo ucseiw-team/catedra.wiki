@@ -6,5 +6,5 @@
 |3|Majluf, Carignano, Pablo Fontanessi|Aprender inglés|django|[[https://github.com/pablofontanessi/IngWeb2022_Majluf_Carignano_Fontanessi.git|https://github.com/pablofontanessi/IngWeb2022_Majluf_Carignano_Fontanessi.git]]| https://englishwebsitegroup3.herokuapp.com/ |
 |4|Alejandro Aiassa, Juan Bacchetta, Nicolas Clementz, Gastón Leonardi|E-sports|django|[[https://github.com/Ale-Aiassa/TP-IW-Aiassa-Bacchetta-Clementz-Leonardi|https://github.com/Ale-Aiassa/TP-IW-Aiassa-Bacchetta-Clementz-Leonardi]]|web|
 |5|Ezequiel Bitschin, Ignacio Palmieri|Música|django|[[https://github.com/nachopalmieri/TP-IW-Bitschin-Palmieri/|https://github.com/nachopalmieri/TP-IW-Bitschin-Palmieri/]]|https://tuneup-social.herokuapp.com/|
-|6|Pedro Fassanelli, Guillermo Monier, Yair Lastra, Diego Bressan|Barrios|django|[[https://github.com/PedroFassanelli/TP_IW_2022|https://github.com/PedroFassanelli/TP_IW_2022]]|web|
-|7|Manero Facundo, Merlo Santiago, Sabena Juana|Carpooling|django|[[https://github.com/SantiagoMerlo1337/manero-merlo-sabena|https://github.com/SantiagoMerlo1337/manero-merlo-sabena]]| viajando-ando-heroku.herokuapp.com|
+|6|Pedro Fassanelli, Guillermo Monier, Yair Lastra, Diego Bressan|Barrios|django|[[https://github.com/PedroFassanelli/TP_IW_2022|https://github.com/PedroFassanelli/TP_IW_2022]]|https://noti-barrios.herokuapp.com/|
+|7|Manero Facundo, Merlo Santiago, Sabena Juana|Carpooling|django|[[https://github.com/SantiagoMerlo1337/manero-merlo-sabena|https://github.com/SantiagoMerlo1337/manero-merlo-sabena]]| https://viajando-ando-heroku.herokuapp.com|
