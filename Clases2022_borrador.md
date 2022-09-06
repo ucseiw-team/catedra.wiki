@@ -68,8 +68,9 @@
 
 ## Clase 6 (expo, dns y encodings) 6/9
 
-- [2 horas] Exposición Entrega 3
-    - hacemos debate y corrección en vivo, y ahí mismo tomamos nota de lo que falte arreglar, etc, y lo subimos a la wiki
+- [1 hora] Propiedad de información
+
+- [1 hora] Seguridad
 
 - [1 hora] DNS
 
@@ -83,13 +84,12 @@
 
 ## Clase 7 (búsqueda, seguridad, propiedad) 20/9
 
+- [2 horas] Exposición Entrega 3
+    - hacemos debate y corrección en vivo, y ahí mismo tomamos nota de lo que falte arreglar, etc, y lo subimos a la wiki
+
 - [1 hora] Búsqueda y urls amigables
 
 - [1 hora] Práctica: Full text search en Django
-
-- [1 hora] Propiedad de información
-
-- [1 hora] Seguridad
 
 ## Clase 8 (expo, testing, ci) 27/9
 
