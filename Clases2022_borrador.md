@@ -67,14 +67,15 @@
     - [30 mins] AJAX (principalmente frontend, con algo de backend solo para poder tener un ejemplo)
     - [30 mins] API REST en Django
 
-## Clase 6 (expo, dns y encodings) 6/9
-
-- [2 horas] Exposición Entrega 3
-    - hacemos debate y corrección en vivo, y ahí mismo tomamos nota de lo que falte arreglar, etc, y lo subimos a la wiki
+## Clase 6 (dns, encodings, propiedad, seguridad) 6/9
 
 - [1 hora] DNS
 
 - [1 hora] Unicode y encodings
+
+- [1 hora] Propiedad de información
+
+- [1 hora] Seguridad
 
 - Dar enunciado Entrega 4 pero durante la semana, en base a lo que se vea en la expo, y seguro va a tener parte de re-entrega 
   de la entrega 3, pero tendrían tiempo (manejo contenido/feature principal parte2 decidido por grupo)
@@ -82,15 +83,14 @@
 
 ## 1 SEMANA DE EXAMENES EN EL MEDIO
 
-## Clase 7 (búsqueda, seguridad, propiedad) 20/9
+## Clase 7 (expo, búsqueda) 20/9
+
+- [2 horas] Exposición Entrega 3
+    - hacemos debate y corrección en vivo, y ahí mismo tomamos nota de lo que falte arreglar, etc, y lo subimos a la wiki
 
 - [1 hora] Búsqueda y urls amigables
 
 - [1 hora] Práctica: Full text search en Django
-
-- [1 hora] Propiedad de información
-
-- [1 hora] Seguridad
 
 ## Clase 8 (expo, testing, ci) 27/9
 
