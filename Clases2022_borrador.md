@@ -44,11 +44,12 @@
 
 - Suben Entrega 2, pero diría de no hacer exposición y debate de esto porque son logins nomás
 
-- [2 horas] Modularidad de software
+- [2 horas] Modularidad de software [tomó 1 hora y media]
 
 - [1 hora] Práctica:
     - Templates en Django (herencia, includes, tags y filters)
     - Queries en Django (filters, orden, select relateds, update, filtros con Q, laziness)
+    - AGREGADO PORQUE FALTÓ: statics, linux
 
 - [1 hora] Dar enunciado Entrega 3 (manejo contenido/feature principal parte1 decidido por grupo, modelo datos de eso, flujos estados y páginas de eso)
     - tiempo para charlar con cada grupo lo que creemos que puede incluir la entrega
