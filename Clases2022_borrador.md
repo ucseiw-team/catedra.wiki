@@ -88,12 +88,13 @@
 - [2 horas] Exposición Entrega 3
     - hacemos debate y corrección en vivo, y ahí mismo tomamos nota de lo que falte arreglar, etc, y lo subimos a la wiki
 
-- [1 hora] Búsqueda y urls amigables
+- [1 hora] Búsqueda de texto interna y externa
 
 - [1 hora] Práctica: Full text search en Django
 
 ## Clase 8 (expo, testing, ci) 27/9
 
+VAMOS A TENER QUE CAMBIAR ESTO CON VIRTUALIZACIÓN
 - [2 horas] Exposición Entrega 4
     - hacemos debate y corrección en vivo, y ahí mismo tomamos nota de lo que falte arreglar, etc, y lo subimos a la wiki
 
