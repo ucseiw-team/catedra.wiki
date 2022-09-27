@@ -94,13 +94,12 @@
 
 - Entrega 0 aprobada
 - Entrega 1 aprobada
-- Entrega 2 realizada, correcciones pendientes (extensión hasta el 30/9)
+- Entrega 2 aprobada
 - Entrega 3 realizada, pendiente de corregir por los profes
 
 ### Correcciones pendientes:
 
 - (detalle) Falta una ventaja de la alternativa offline de boca a boca. No es grave, solo se los pedimos para mantener el mismo criterio con todos :)
-- Se está haciendo validación del mail, pero están permitiendo que el usuario se loguee sin antes haber validado el mail.
 
 ### Comentarios:
 
