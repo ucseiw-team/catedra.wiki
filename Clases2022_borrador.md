@@ -92,9 +92,19 @@
 
 - [1 hora] Práctica: Full text search en Django
 
-## Clase 8 (expo, testing, ci) 27/9
+## Clase 8 (escalabilidad, virtualización) 27/9
 
-VAMOS A TENER QUE CAMBIAR ESTO CON VIRTUALIZACIÓN
+- [2 horas y media] Escalabilidad y virtualización
+
+- [1 hora] Práctica: docker y docker-compose
+
+- Dar enunciado Entrega 5 (búsqueda, denuncias, board moderación)
+    - tienen 1 semana
+
+## Clase 9 (expo, testing, ci) 4/10
+
+- Suben Entrega 5, pero diría de no hacer exposición y debate de esto porque son solo las búsquedas
+
 - [2 horas] Exposición Entrega 4
     - hacemos debate y corrección en vivo, y ahí mismo tomamos nota de lo que falte arreglar, etc, y lo subimos a la wiki
 
@@ -102,17 +112,6 @@ VAMOS A TENER QUE CAMBIAR ESTO CON VIRTUALIZACIÓN
 
 - [1 hora] Integración Continua
     - Demo no práctica, mostrando algo de nuestros laburos
-
-- Dar enunciado Entrega 5 (búsqueda, denuncias, board moderación)
-    - tienen 1 semana
-
-## Clase 9 (escalabilidad, virtualización) 4/10
-
-- Suben Entrega 5, pero diría de no hacer exposición y debate de esto porque son solo las búsquedas
-
-- [2 horas y media] Escalabilidad y virtualización
-
-- [1 hora] Práctica: docker y docker-compose
 
 - Dar enunciado Entrega 6 de promoción (escalabilidad con docker)
     - tienen 2 semanas (porque hay parcial en el medio)
