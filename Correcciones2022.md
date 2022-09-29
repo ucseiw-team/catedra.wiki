@@ -73,7 +73,7 @@
 - Traten de hacer la Entrega 3 y presentarla cuanto antes, vienen muy atrasados y ya arriesgándose mucho a no llegar y recursar la materia.
 - No se presentaron a la clase donde se exponía la Entrega 3 (avisamos por mail e indicamos que si no podían, tenían que avisar y justificarlo). Van a tener que realizar esa misma exposición como recuperatorio entonces para la fecha donde se expone la Entrega 4. No falten, porque les quedaría sin aprobar y ya pasado el recuperatorio.
 
-# Grupo 5: (música) https://ingweb2022-audio-social.herokuapp.com/
+# Grupo 5: (música) (url removida por problemas de seguridad)
 
 - Entrega 0 aprobada
 - Entrega 1 aprobada
@@ -82,7 +82,7 @@
 
 ### Correcciones pendientes:
 
-- No funciona más el usuario administrador que nos habían creado. Lo necesitamos para las correcciones.
+-
 
 ### Comentarios:
 
