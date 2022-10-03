@@ -4,6 +4,9 @@
 - Entrega 1 aprobada
 - Entrega 2 aprobada
 - Entrega 3 aprobada
+- Entrega 4 en proceso
+- Entrega 5 en proceso
+- Entrega 6 en proceso
 
 ### Correcciones pendientes:
 
@@ -23,6 +26,9 @@
 - Entrega 1 aprobada
 - Entrega 2 aprobada
 - Entrega 3 con correcciones pendientes para aprobar
+- Entrega 4 en proceso
+- Entrega 5 en proceso
+- Entrega 6 en proceso
 
 ### Correcciones pendientes:
 
@@ -45,6 +51,9 @@
 - Entrega 1 aprobada
 - Entrega 2 con un detalle pendiente
 - Entrega 3 con correcciones y partes pendientes de entregar
+- Entrega 4 en proceso
+- Entrega 5 en proceso
+- Entrega 6 en proceso
 
 ### Correcciones pendientes:
 
@@ -88,6 +97,9 @@
 - Entrega 1 aprobada
 - Entrega 2 aprobada
 - Entrega 3 con correcciones y partes pendientes de entregar (incluyendo falta de presentación en clases)
+- Entrega 4 en proceso
+- Entrega 5 en proceso
+- Entrega 6 en proceso
 
 ### Correcciones pendientes:
 
@@ -106,6 +118,9 @@
 - Entrega 1 aprobada
 - Entrega 2 aprobada
 - Entrega 3 con detalles a corregir
+- Entrega 4 en proceso
+- Entrega 5 en proceso
+- Entrega 6 en proceso
 
 ### Correcciones pendientes:
 
@@ -125,6 +140,9 @@
 - Entrega 1 aprobada
 - Entrega 2 aprobada
 - Entrega 3 con correcciones pendientes para aprobar
+- Entrega 4 en proceso
+- Entrega 5 en proceso
+- Entrega 6 en proceso
 
 ### Correcciones pendientes:
 
