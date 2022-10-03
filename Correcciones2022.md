@@ -42,19 +42,15 @@
 # Grupo 3: (aprender inglés) https://englishwebsitegroup3.herokuapp.com/
 
 - Entrega 0 aprobada
-- Entrega 1 realizada, falta un detalle para estar aprobada
-- Entrega 2 realizada, correcciones pendientes (extensión hasta el 30/9)
+- Entrega 1 aprobada
+- Entrega 2 con un detalle pendiente
 - Entrega 3 con correcciones y partes pendientes de entregar
 
 ### Correcciones pendientes:
 
 - Recuerden hacer lo de que no esté la data de la cuenta de mail en el settings, que comentamos en clases (el detalle de cómo está en un mail viejo del grupo: https://groups.google.com/g/ucse-seia/c/papWoSUFhkc/m/UG_MmISMAgAJ )
-- Les faltó todavía una alternativa offline.
-- Tienen algún problema en el admin, donde figuran dos secciones de Users. En una están realmente los usuarios, y la otra está vacía.
 - La falta de un template base que unifique un poco el estilo del sitio se está haciendo un problema. Mucas páginas no permiten volver fácil a la home, o quedan en "dead ends" donde no se puede hacer nada (ej: después de la registración). Van a tener que organizar un poco este tema.
-- En la entrega 2 mezclaron los nombres de los diagramas con sus títulos intercambiados.
-- En el flujo de estado de usuarios mezclaron cosas que no son estados del usuario en la db. Login y logout no son estados que tengamos que trackear en la db y modifiquen lo que el usuario tiene permisos para hacer, ver, etc. Sí faltaría un estado de pendiente de activación, ya que la cuenta hasta no ser activada no permite hacer nada.
-- En el flujo de páginas de registración no se abarca la parte que se hace por mail, y faltan muchos de los caminos "no felices" (cuando hay datos incorrectos, cuando se vuelve para atrás, etc).
+- (detalle) En el flujo de páginas de registración faltan los caminos "no felices" (cuando hay datos incorrectos). No es grave, solo se los pedimos para mantener el mismo criterio con todos :)
 - No hay flujo de estados del contenido.
 - El flujo de páginas del contenido está incompleto (faltan qué acciones llevan entre páginas, y los caminos de acciones con datos inválidos).
 - En diferentes momentos que intentamos corregir la funcionalidad de cargar y ver ejercicios, fallaba con diferentes errores. En una primera instancia podíamos listarlos, pero fallaban al entrar al detalle. Y luego ya directamente dejaron de andar los listados de ejercicios, con lo que tampoco podemos volver a ver los detalles.
@@ -62,7 +58,7 @@
 
 ### Comentarios:
 
-- Les damos una extensión para corregir las cosas pendientes de la Entrega 2.
+- Arreglen la pavada que quedó de la Entrega 2, pero ya no los apuramos con un plazo porque es un re detalle que sale en 5 mins.
 - En los escenarios de uso todavía la cosa está muy genérica, lo que no los ayuda a ustedes mismos al no quedar claro bien cómo van a resolver las necesidades de los usuarios. Sería importante si pueden, que lo acomoden para que sea más específico.
 - Ningún usuario va a acceder desde el celular? Por ejemplo, la gente que tiene horas de viaje al trabajo, no podría aprovecharlas para practicar inglés con el celu durante el viaje?
 - Recuerden probar las cosas localmente antes de deployarlas, y deployar siempre versiones que funcionen. No dejen el server roto, porque cuando corrijamos no podemos probar las features que quizás ya tenían hechas en una versión anterior y se les rompieron con cosas nuevas a medias.
@@ -119,27 +115,25 @@
 
 ### Comentarios:
 
-- Les damos una extensión para corregir el tema pendientes de la Entrega 2.
+- Arreglen la pavada que quedó de la Entrega 1, pero ya no los apuramos con un plazo porque es un re detalle que sale en 5 mins.
 - Las noticias permiten subir fotos, pero luego no se ven en ninguna parte?
 - Traten de mantener todo en un solo idioma.
 
 # Grupo 7: (carpooling) https://viajando-ando-heroku.herokuapp.com/
 
 - Entrega 0 aprobada
-- Entrega 1 realizada, con correcciones pendientes (extensión hasta el 30/9)
+- Entrega 1 aprobada
 - Entrega 2 aprobada
 - Entrega 3 con correcciones pendientes para aprobar
 
 ### Correcciones pendientes:
 
 - Recuerden hacer lo de que no esté la data de la cuenta de mail en el settings, que comentamos en clases (el detalle de cómo está en un mail viejo del grupo: https://groups.google.com/g/ucse-seia/c/papWoSUFhkc/m/UG_MmISMAgAJ )
-- Siguen faltando alternativas offline, y estamos seguros de que hay! Piensen de qué otras formas la gente resuelve esta misma necesidad. Ej: alumnos que se organizan de palabra, remiseros que podés contratar por teléfono, etc.
 - En el flujo de estado de viajes seguramente falta un estado de baneado o denunciado, y el admin probablemente puede hacer acciones que ahí no figuran (como eliminar un viaje). Y no se puede des-completar también?
 - La sección de mis viajes falla con un error para cualquier usuario que no sea conductor. Si no la pueden usar usuarios no-conductores, no se la muestren. O si no, dejen que entre pero que no falle (probablemente la necesiten para la entrega 4, ya que sería útil ver los pedidos de viajes que uno tiene pendiente).
 
 ### Comentarios:
 
-- Les damos una extensión para corregir el tema pendientes de la Entrega 1.
 - En los escenarios de uso todavía la cosa está muy genérica, lo que no los ayuda a ustedes mismos al no quedar claro bien cómo van a resolver las necesidades de los usuarios. Sería importante si pueden, que lo acomoden para que sea más específico.
 - Se puede crear más de un usuario con el mismo mail, eso puede ser peligroso (fácil de abusar, y fácil de que aparezcan bugs relacionados a cosas como envío de mails con notificaciones, respuestas, etc).
 - En las notificaciones están usando HTML pero mostrándolo como texto. Ej: `Estimado <b>fisa2</b>, ingresa en tu mail <b>fisadev+2@gmail.com</b> y verifica la bandeja...`
