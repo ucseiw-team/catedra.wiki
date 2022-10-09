@@ -25,16 +25,14 @@
 - Entrega 0 aprobada
 - Entrega 1 aprobada
 - Entrega 2 aprobada
-- Entrega 3 con correcciones pendientes para aprobar
+- Entrega 3 aprobada
 - Entrega 4 en proceso
 - Entrega 5 en proceso
 - Entrega 6 en proceso
 
 ### Correcciones pendientes:
 
-- Recuerden hacer lo de que no esté la data de la cuenta de mail en el settings, que comentamos en clases (el detalle de cómo está en un mail viejo del grupo: https://groups.google.com/g/ucse-seia/c/papWoSUFhkc/m/UG_MmISMAgAJ )
-- El flujo de estados del contenido tiene parte que no es de un flujo de estados. Recuerden que un estado es algo que cambia en la db el estado de ese elemento, y con ello cambia la forma en la que se muestra en la UI, los permisos de acciones que se pueden hacer con eso, etc. Algo que todavía no está en la db, no existe dentro de nuestro sistema. El estado "pendiente de validación" tendría sentido si ustedes le permiten al usuario crear un lavadero y guardarlo, pero el mismo queda a espera de que alguien lo valide y active. Estaría en la db, con un estado diferente al estado que luego tiene una vez que fue validado. Y falta casi seguro también un estado de "baneado" (qué pasa si se banea al usuario? o quizás directamente eliminan su lavadero?). Si quieren inspiración, el grupo 1 tiene un buen set de flujos de estado de contenido.
-- En el flujo de páginas faltan los casos de datos inválidos.
+-
 
 ### Comentarios:
 
@@ -49,7 +47,7 @@
 
 - Entrega 0 aprobada
 - Entrega 1 aprobada
-- Entrega 2 con un detalle pendiente
+- Entrega 2 aprobada
 - Entrega 3 con correcciones y partes pendientes de entregar
 - Entrega 4 en proceso
 - Entrega 5 en proceso
@@ -57,10 +55,8 @@
 
 ### Correcciones pendientes:
 
-- Recuerden hacer lo de que no esté la data de la cuenta de mail en el settings, que comentamos en clases (el detalle de cómo está en un mail viejo del grupo: https://groups.google.com/g/ucse-seia/c/papWoSUFhkc/m/UG_MmISMAgAJ )
 - La falta de un template base que unifique un poco el estilo del sitio se está haciendo un problema. Mucas páginas no permiten volver fácil a la home, o quedan en "dead ends" donde no se puede hacer nada (ej: después de la registración). Van a tener que organizar un poco este tema.
-- (detalle) En el flujo de páginas de registración faltan los caminos "no felices" (cuando hay datos incorrectos). No es grave, solo se los pedimos para mantener el mismo criterio con todos :)
-- No hay flujo de estados del contenido.
+- El flujo de estados del contenido habla de usuarios y mezclan luego páginas con estados.
 - El flujo de páginas del contenido está incompleto (faltan qué acciones llevan entre páginas, y los caminos de acciones con datos inválidos).
 - En diferentes momentos que intentamos corregir la funcionalidad de cargar y ver ejercicios, fallaba con diferentes errores. En una primera instancia podíamos listarlos, pero fallaban al entrar al detalle. Y luego ya directamente dejaron de andar los listados de ejercicios, con lo que tampoco podemos volver a ver los detalles.
 - Al crear los ejercicios se da a elegir el usuario en un combo. Eso no debería nunca ser así, el usuario que está logueado debería ser el autor.
@@ -81,16 +77,14 @@
 - Entrega 0 aprobada
 - Entrega 1 aprobada
 - Entrega 2 aprobada
-- Entrega 3 con detalles a corregir
+- Entrega 3 aprobada
 - Entrega 4 en proceso
 - Entrega 5 en proceso
 - Entrega 6 en proceso
 
 ### Correcciones pendientes:
 
-- (detalle) Falta una ventaja de la alternativa offline de boca a boca. No es grave, solo se los pedimos para mantener el mismo criterio con todos :)
-- No tiene mucho sentido tener la home con las noticias públicas, y otra página más de noticias públicas separada, que muestra lo mismo pero con capacidad de filtrar. Ambas páginas muestran lo mismo, solo que una permite filtrar y la otra no.
-- El flujo de estados del contenido tiene parte que no es de un flujo de estados. Recuerden que un estado es algo que cambia en la db el estado de ese elemento, y con ello cambia la forma en la que se muestra en la UI, los permisos de acciones que se pueden hacer con eso, etc. Algo que todavía no está en la db, no existe dentro de nuestro sistema, y mientras el usuario está editando en el form, también son cosas que están en ram, no estamos cambiando ninguna cosa en la db porque el usuario tenga el form de edición abierto. El estado "borrador" tendría sentido si ustedes le permiten al usuario guardar algo como "en borrador" sin publicarse, para dejarlo guardado y seguir editándolo y publicarlo en otro momento.
+- 
 
 ### Comentarios:
 
