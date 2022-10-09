@@ -19,7 +19,7 @@ Condiciones de promoción:
 |[[2022-Entrega1]]|Regularizar|09/08|16/08|23/08|30/08 | Wiki del grupo en URL {{{/Entrega1}}}|
 |[[2022-Entrega2]]|Regularizar|16/08|23/08|02/09|09/09|Servidor del grupo, wiki del grupo en URL {{{/Entrega2}}} y repo del grupo|
 |[[2022-Entrega3]]|Regularizar|23/08|06/09|02/10|10/10|Servidor del grupo, wiki del grupo en URL {{{/Entrega3}}} y repo del grupo|
-|[[2022-Entrega4]]|Regularizar|09/09|30/09|xx/xx|xx/xx|Servidor del grupo y repo del grupo|
+|[[2022-Entrega4]]|Regularizar|09/09|30/09|09/10|17/10|Servidor del grupo y repo del grupo|
 |[[2022-Entrega5]]|Regularizar|04/10|11/10|xx/xx|xx/xx|Servidor del grupo y repo del grupo|
 |[[2022-Entrega6]]|**Promocionar**|04/10|18/10|25/10|01/11|Servidor del grupo y repo del grupo|
 
