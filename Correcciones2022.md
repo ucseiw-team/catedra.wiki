@@ -74,43 +74,7 @@
 
 # Grupo 4: (e-sports) https://torneosgod.herokuapp.com/  PROYECTO CANCELADO
 
-- Entrega 0 aprobada
-- Entrega 1 aprobada
-- Entrega 2 realizada, correcciones pendientes (extensión hasta el 30/9)
-- Entrega 3 no realizada
-
-### Correcciones pendientes:
-
-- En la registración no hay ningún tipo de validación del mail o de la cuenta usando redes sociales, lo que es muy peligroso. Deberían aunque sea validar el mail. Además así lo plantearon en el flujo de estados de usuarios y en el flujo de páginas de registración (que están correctos).
-- El flujo de páginas de registración habla de varias cosas que no existen en el sitio (como recuperar contraseña, y cambiar contraseña).
-- No fue presentada la Entrega 3 en la wiki, el server, y tampoco en clases.
-
-### Comentarios:
-
-- Les damos una extensión para corregir las cosas pendientes de la Entrega 2.
-- Traten de hacer la Entrega 3 y presentarla cuanto antes, vienen muy atrasados y ya arriesgándose mucho a no llegar y recursar la materia.
-- No se presentaron a la clase donde se exponía la Entrega 3 (avisamos por mail e indicamos que si no podían, tenían que avisar y justificarlo). Van a tener que realizar esa misma exposición como recuperatorio entonces para la fecha donde se expone la Entrega 4. No falten, porque les quedaría sin aprobar y ya pasado el recuperatorio.
-
 # Grupo 5: (música) (url removida por problemas de seguridad) PROYECTO CANCELADO
-
-- Entrega 0 aprobada
-- Entrega 1 aprobada
-- Entrega 2 aprobada
-- Entrega 3 con correcciones y partes pendientes de entregar (incluyendo falta de presentación en clases)
-- Entrega 4 en proceso
-- Entrega 5 en proceso
-- Entrega 6 en proceso
-
-### Correcciones pendientes:
-
-- En el sitio falta la funcionalidad de la entrega 3 completa.
-- No se presentaron a la clase donde se exponía la Entrega 3 (avisamos por mail e indicamos que si no podían, tenían que avisar y justificarlo). Van a tener que realizar esa misma exposición como recuperatorio entonces para la fecha donde se expone la Entrega 4. No falten, porque les quedaría sin aprobar y ya pasado el recuperatorio.
-- En el flujo de estados del contenido, qué hace que un Hit pase a estado de revisión? Que un admin la revise es algo que probablemente pase *luego* de que algo dejó al Hit en estado de pendiente de revisión. Fueron denuncias? Alguna otra cosa?
-
-### Comentarios:
-
-- Ranking 1 al grupo de Trabajos Finales: https://i.imgur.com/y7bcWh6.png
-- Los usuarios músicos dedicados a compartir música, no son lo suficientemente diferentes a los usuarios principalmente consumidores de música? Más allá de que quizás tengan los mismos permisos y demás, su estilo de uso puede ser lo suficientemente diferente como para diferenciarlos y pensar en la experiencia de ambos.
 
 # Grupo 6: (barrios) https://noti-barrios.herokuapp.com/
 
