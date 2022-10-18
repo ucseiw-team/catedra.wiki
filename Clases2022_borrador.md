@@ -124,10 +124,6 @@
 
 ## Clase 11 (revisión parcial, consultas) 18/10
 
-- Suben Entrega 6, pero diría de no hacer exposición y debate de esto porque son solo las cosas de docker
-
-- Revisión final previa a entrega final
-
 - [30 mins] Revisión parcial
 
 - [30 mins] Consultas para el recuperatorio
@@ -136,12 +132,17 @@
 
 - **Recuperatorio**
 
-## Clase 13 (exposición final) 1/11
+## Clase 13 (revisión final TP) 1/11
+
+- Suben Entrega 6, pero diría de no hacer exposición y debate de esto porque son solo las cosas de docker
+
+- Revisión final previa a entrega final
+
+
+## Clase 14 (exposición final, feedback) 8/11
 
 - **Entrega final**
 
 - [3 horas] **Exposición final de trabajos**
-
-## Clase 14 (feedback) 8/11
 
 - Feedback general y de grupos
