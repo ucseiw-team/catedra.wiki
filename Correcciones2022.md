@@ -46,27 +46,26 @@
 - Entrega 0 aprobada
 - Entrega 1 aprobada
 - Entrega 2 aprobada
-- Entrega 3 con correcciones y partes pendientes de entregar
-- Entrega 4 con partes pendientes
+- Entrega 3 con correcciones pendientes
+- Entrega 4 con correcciones pendientes
 - Entrega 5 pendiente de que los profes corrijan
 - Entrega 6 pendiente de que los profes corrijan
 
 ### Correcciones pendientes:
 
-- La falta de un template base que unifique un poco el estilo del sitio se está haciendo un problema. Mucas páginas no permiten volver fácil a la home, o quedan en "dead ends" donde no se puede hacer nada (ej: después de la registración). Van a tener que organizar un poco este tema.
-- El flujo de estados del contenido habla de usuarios (era del contenido, es decir, de los ejercicios) y mezclan también páginas con estados.
+- La falta de un template base que unifique un poco el estilo del sitio sigue siendo un problema grande de navegación. Tienen que corregir esto para que quede aprobada la práctica.
+- El flujo de estados mezcla páginas con estados. No hay estados de baneo?
 - El flujo de páginas del contenido está incompleto (faltan qué acciones llevan entre páginas, y los caminos de acciones con datos inválidos, y muchas vueltas desde páginas que tienen que permitir volver).
-- En diferentes momentos que intentamos corregir la funcionalidad de cargar y ver ejercicios, fallaba con diferentes errores. En una primera instancia podíamos listarlos, pero fallaban al entrar al detalle. Y luego ya directamente dejaron de andar los listados de ejercicios, con lo que tampoco podemos volver a ver los detalles.
-- Al crear los ejercicios se da a elegir el usuario en un combo. Eso no debería nunca ser así, el usuario que está logueado debería ser el autor.
-- Los profes deberían poder ofrecer sus servicios sin que un admin los tenga que conocer y dar de alta a mano (además de que el form en el admin tiene un combo para elegir usuario, cosa que no escala cuando haya cientos o miles). Debería haber algún mecanismo para registrarse como profe y rellenar los datos, y a lo sumo que un admin tenga que aprobarlos si es necesario. Similar a como hicieron los grupos 1 y 2 con los artesanos y lavaderos, o el grupo 7 con los conductores.
-- Es interesante la opción de usar Disqus, pero el tema es que la entrega estaba pensada para que ustedes programen esas features (de contacto y notificaciones) y aprendan programándolas. Lo vamos a tomar igual porque no fuimos específicos en la consigna, pero a futuro lo vamos a aclarar más. Pero mientras, les vamos a pedir que por lo menos hagan el mecanismo para que los usuarios se postulen como profesores, que sí estaba pedido de forma más explícita (pedía que los usuarios puedan ofrecer sus servicios).
-- Las reacciones que agregaron en los perfiles de los profes son fake: se guardan a nivel local, al ir a cualquier otra pc el contador no es compartido, con lo que no tiene mucho sentido como está (es un contador de mis propias reacciones en las que no veo qué reaccionó nadie más, como darme likes a mi mismo digamos). Debería quedar andando correctamente, o no estar, como prefieran :)
+- En las listas de ejercicios hay muchas cosas que suenan a sub-categorías, pero donde está todo hardcodeado y con elementos rotos que no hacen nada. Dejen solo las cosas que están realmente hechas y funcionando, no pruebas hardcodeadas que no funcionan, porque confunde mucho qué se puede usar y qué no.
+- Los detalles de los ejercicios muestran siempre una imagen y un control de audio, pero siempre al menos uno de los dos está roto (porque no es posible incluir ambas cosas juntas), o incluso los dos si no se subieron archivos. Solo deberían mostrar imagen o control de audio si existe un contenido de ese tipo, no dejar UI rota cuando no hay imagen y/o audio.
+- Los ejercicios multiple choice se responden siempre todos juntos, cosa que no tendría sentido. Cuando haya 100 ejercicios, el usuario está obligado a hacerlos todos o si no no tiene feedback de si los hizo bien. Debería poder elegir y responder un ejercicio, como puede entrar e intentar resolver también individualmente a los ejercicios de los demás tipos.
 
 ### Comentarios:
 
 - En los escenarios de uso todavía la cosa está muy genérica, lo que no los ayuda a ustedes mismos al no quedar claro bien cómo van a resolver las necesidades de los usuarios. Sería importante si pueden, que lo acomoden para que sea más específico.
 - Ningún usuario va a acceder desde el celular? Por ejemplo, la gente que tiene horas de viaje al trabajo, no podría aprovecharlas para practicar inglés con el celu durante el viaje?
 - Recuerden probar las cosas localmente antes de deployarlas, y deployar siempre versiones que funcionen. No dejen el server roto, porque cuando corrijamos no podemos probar las features que quizás ya tenían hechas en una versión anterior y se les rompieron con cosas nuevas a medias.
+- Es interesante la opción de usar Disqus, pero el tema es que la entrega estaba pensada para que ustedes programen esas features (de contacto y notificaciones) y aprendan programándolas. Lo vamos a tomar igual porque no fuimos específicos en la consigna, pero a futuro lo vamos a aclarar más.
 
 # Grupo 4: (e-sports) https://torneosgod.herokuapp.com/  PROYECTO CANCELADO
 
