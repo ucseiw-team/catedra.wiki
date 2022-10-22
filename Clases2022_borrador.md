@@ -139,9 +139,8 @@
 ## Clase 13 (exposición final) 1/11
 
 - **Entrega final**
-
-- [3 horas] **Exposición final de trabajos**
+- Revisión general y de grupos, feedback
 
 ## Clase 14 (feedback) 8/11
 
-- Feedback general y de grupos
+- [3 horas] **Exposición final de trabajos**
