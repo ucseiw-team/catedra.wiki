@@ -5,8 +5,8 @@
 - Entrega 2 aprobada
 - Entrega 3 aprobada
 - Entrega 4 aprobada
-- Entrega 5 en proceso
-- Entrega 6 en proceso
+- Entrega 5 pendiente de que los profes corrijan
+- Entrega 6 pendiente de que los profes corrijan
 
 ### Correcciones pendientes:
 
@@ -27,8 +27,8 @@
 - Entrega 2 aprobada
 - Entrega 3 aprobada
 - Entrega 4 aprobada
-- Entrega 5 en proceso
-- Entrega 6 en proceso
+- Entrega 5 pendiente de que los profes corrijan
+- Entrega 6 pendiente de que los profes corrijan
 
 ### Correcciones pendientes:
 
@@ -38,7 +38,6 @@
 
 - Muy bien pensado el cambio de idea respecto a turnos y demás.
 - Es super discutible lo de que los usuarios no van a poder hacer nada que sea inapropiado. Por ejemplo: si me creo un usuario para todo el tiempo molestar a los lavaderos reservándoles el lugar para lavado inmediato y no voy? O si me creo un lavadero falso solamente para hacer mala publicidad de uno real? O si creo un lavadero con una foto de alguien para molestarlo? Suena a que realmente sí es necesario un estado de baneo. No subestimen la capacidad de la gente para hacer daño :)
-- Sería importante permitir loguearse desde cualquiera de las páginas si uno no está logueado, probablemente tenga sentido reemplazar el ícono del usuario, que cuando uno no está logueado puede confundir incluso (hace parecer que estás logueado).
 - Muy buenos los mails en general, bien cuidado el estilo y demás.
 - En el mundo real probablemente sea mejor mostrar notificaciones en la app para los pedidos de lavados y sus respuestas, en vez de necesitar revisar el mail.
 
@@ -49,8 +48,8 @@
 - Entrega 2 aprobada
 - Entrega 3 con correcciones y partes pendientes de entregar
 - Entrega 4 con partes pendientes
-- Entrega 5 en proceso
-- Entrega 6 en proceso
+- Entrega 5 pendiente de que los profes corrijan
+- Entrega 6 pendiente de que los profes corrijan
 
 ### Correcciones pendientes:
 
@@ -79,13 +78,13 @@
 - Entrega 1 aprobada
 - Entrega 2 aprobada
 - Entrega 3 aprobada
-- Entrega 4 con un detalle a corregir
-- Entrega 5 en proceso
-- Entrega 6 en proceso
+- Entrega 4 aprobada
+- Entrega 5 pendiente de que los profes corrijan
+- Entrega 6 pendiente de que los profes corrijan
 
 ### Correcciones pendientes:
 
-- Al postear un comentario, el form se vuelve a mostrar con el texto del comentario recién posteado. Debería limpiarse.
+-
 
 ### Comentarios:
 
@@ -98,20 +97,17 @@
 - Entrega 0 aprobada
 - Entrega 1 aprobada
 - Entrega 2 aprobada
-- Entrega 3 con correcciones pendientes para aprobar
+- Entrega 3 aprobada
 - Entrega 4 con un detalle a corregir
-- Entrega 5 en proceso
-- Entrega 6 en proceso
+- Entrega 5 pendiente de que los profes corrijan
+- Entrega 6 pendiente de que los profes corrijan
 
 ### Correcciones pendientes:
 
-- Recuerden hacer lo de que no esté la data de la cuenta de mail en el settings, que comentamos en clases (el detalle de cómo está en un mail viejo del grupo: https://groups.google.com/g/ucse-seia/c/papWoSUFhkc/m/UG_MmISMAgAJ ) [update: vimos que hicieron una parte, pero está a medias y no andando realmente. Hicieron que se pise la setting al estar en Heroku, pero con el mismo valor, y en el settings del repo siguen estando las credenciales secretas. Las settings por default no deberían tener info secreta y usar mails de mentira (por consola), y estando en Heroku se debería usar mail de verdad y leer la data secreta de variables de entorno]
-- En el flujo de estado de viajes seguramente falta un estado de baneado o denunciado, y el admin probablemente puede hacer acciones que ahí no figuran (como eliminar un viaje). Y no se puede des-completar también?
-- La sección de mis viajes falla con un error para cualquier usuario que no sea conductor. Si no la pueden usar usuarios no-conductores, no se la muestren. O si no, dejen que entre pero que no falle (probablemente la necesiten para la entrega 4, ya que sería útil ver los pedidos de viajes que uno tiene pendiente).
+- Actualmente el sitio nunca devuelve resultados para las búsquedas de viajes. Debería arreglarse para dejar el proyecto aprobado, y para además poder corregir el detalle que quedaba pendiente de la Entrega 4.
 - Es posible volver a solicitar unirse a un viaje, y el sitio al hacerlo notifica que ocurrió un error. Limiten no mostrando el botón de solicitar si el usuario ya solicitó unirse antes.
 
 ### Comentarios:
 
 - En los escenarios de uso todavía la cosa está muy genérica, lo que no los ayuda a ustedes mismos al no quedar claro bien cómo van a resolver las necesidades de los usuarios. Sería importante si pueden, que lo acomoden para que sea más específico.
 - Se puede crear más de un usuario con el mismo mail, eso puede ser peligroso (fácil de abusar, y fácil de que aparezcan bugs relacionados a cosas como envío de mails con notificaciones, respuestas, etc).
-- En las notificaciones están usando HTML pero mostrándolo como texto. Ej: `Estimado <b>fisa2</b>, ingresa en tu mail <b>fisadev+2@gmail.com</b> y verifica la bandeja...`
