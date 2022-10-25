@@ -5,12 +5,12 @@
 - Entrega 2 aprobada
 - Entrega 3 aprobada
 - Entrega 4 aprobada
-- Entrega 5 pendiente de que los profes corrijan
-- Entrega 6 pendiente de que los profes corrijan
+- Entrega 5 aprobada
+- Entrega 6 con correcciones pendientes
 
 ### Correcciones pendientes:
 
--
+- El container de docker falla en iniciar, con el error: `/bin/bash: ./docker-startup.sh: Permission denied`
 
 ### Comentarios:
 
@@ -19,6 +19,7 @@
 - Probablemente no hace falta tener una tabla/modelo aparte para Puntaje. Con que sea un valor numérico en EmprendedorPuntaje hubiera sido suficiente, y si está limitado a un set de valores fijos, se podría usar un campo con opciones directamente. Porque seguro no es algo que vayan a cambiar en la db sin cambiar junto el código, así que no suma nada que sea una tabla, y sí agrega complejidad innecesaria.
 - Quizás se podría trabajar un poco más el tema del contraste en los colores elegidos para textos y sus fondos.
 - En general, felicitaciones por el nivel de terminado que le dieron a todas las features.
+- Muy bien lograda la funcionalidad de búsqueda.
 
 # Grupo 2: (lavaderos) https://lavaderos-online.herokuapp.com/
 
@@ -27,12 +28,12 @@
 - Entrega 2 aprobada
 - Entrega 3 aprobada
 - Entrega 4 aprobada
-- Entrega 5 pendiente de que los profes corrijan
-- Entrega 6 pendiente de que los profes corrijan
+- Entrega 5 aprobada
+- Entrega 6 con correcciones pendientes
 
 ### Correcciones pendientes:
 
--
+- El container de docker no guarda la base de datos en el directorio acordado, por lo que no se puede tener data persistente al utilizar volúmenes como se especificaba en la consigna.
 
 ### Comentarios:
 
@@ -48,7 +49,7 @@
 - Entrega 2 aprobada
 - Entrega 3 con correcciones pendientes
 - Entrega 4 con correcciones pendientes
-- Entrega 5 pendiente de que los profes corrijan
+- Entrega 5 aprobada
 - Entrega 6 pendiente de que los profes corrijan
 
 ### Correcciones pendientes:
@@ -66,6 +67,7 @@
 - En los escenarios de uso todavía la cosa está muy genérica, lo que no los ayuda a ustedes mismos al no quedar claro bien cómo van a resolver las necesidades de los usuarios. Sería importante si pueden, que lo acomoden para que sea más específico.
 - Ningún usuario va a acceder desde el celular? Por ejemplo, la gente que tiene horas de viaje al trabajo, no podría aprovecharlas para practicar inglés con el celu durante el viaje?
 - Es interesante la opción de usar Disqus, pero el tema es que la entrega estaba pensada para que ustedes programen esas features (de contacto y notificaciones) y aprendan programándolas. Lo vamos a tomar igual porque no fuimos específicos en la consigna, pero a futuro lo vamos a aclarar más.
+- En el robots.txt sería bueno excluir /admin
 
 # Grupo 4: (e-sports) https://torneosgod.herokuapp.com/  PROYECTO CANCELADO
 
@@ -78,7 +80,7 @@
 - Entrega 2 aprobada
 - Entrega 3 aprobada
 - Entrega 4 aprobada
-- Entrega 5 pendiente de que los profes corrijan
+- Entrega 5 aprobada
 - Entrega 6 pendiente de que los profes corrijan
 
 ### Correcciones pendientes:
@@ -97,16 +99,16 @@
 - Entrega 1 aprobada
 - Entrega 2 aprobada
 - Entrega 3 aprobada
-- Entrega 4 con un detalle a corregir
-- Entrega 5 pendiente de que los profes corrijan
-- Entrega 6 pendiente de que los profes corrijan
+- Entrega 4 aprobada
+- Entrega 5 aprobada
+- Entrega 6 con correcciones pendientes
 
 ### Correcciones pendientes:
 
-- Actualmente el sitio nunca devuelve resultados para las búsquedas de viajes. Debería arreglarse para dejar el proyecto aprobado, y para además poder corregir el detalle que quedaba pendiente de la Entrega 4.
-- Es posible volver a solicitar unirse a un viaje, y el sitio al hacerlo notifica que ocurrió un error. Limiten no mostrando el botón de solicitar si el usuario ya solicitó unirse antes.
+- El container de docker no guarda la base de datos en el directorio acordado, por lo que no se puede tener data persistente al utilizar volúmenes como se especificaba en la consigna.
 
 ### Comentarios:
 
 - En los escenarios de uso todavía la cosa está muy genérica, lo que no los ayuda a ustedes mismos al no quedar claro bien cómo van a resolver las necesidades de los usuarios. Sería importante si pueden, que lo acomoden para que sea más específico.
 - Se puede crear más de un usuario con el mismo mail, eso puede ser peligroso (fácil de abusar, y fácil de que aparezcan bugs relacionados a cosas como envío de mails con notificaciones, respuestas, etc).
+- Luego de solicitar unirse a un viaje, sería bueno redireccionar al detalle de ese viaje, en vez de a la búsqueda con todos los campos reseteados. O al menos a la búsqueda pero sin resetear los filtros, para permitir ir viendo y solicitando a varios viajes seguidos.
