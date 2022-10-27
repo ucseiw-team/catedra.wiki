@@ -50,7 +50,7 @@
 - Entrega 3 con correcciones pendientes
 - Entrega 4 con correcciones pendientes
 - Entrega 5 aprobada
-- Entrega 6 pendiente de que los profes corrijan
+- Entrega 6 no realizada
 
 ### Correcciones pendientes:
 
@@ -81,7 +81,7 @@
 - Entrega 3 aprobada
 - Entrega 4 aprobada
 - Entrega 5 aprobada
-- Entrega 6 pendiente de que los profes corrijan
+- Entrega 6 (para regularizar) pendiente de que los profes corrijan
 
 ### Correcciones pendientes:
 
