@@ -10,7 +10,7 @@
 
 ### Correcciones pendientes:
 
-- El container de docker falla en iniciar, con el error: `/bin/bash: ./docker-startup.sh: Permission denied`
+- Al levantar el container, no se puede entrar al sitio porque falla con un error relacionado a no tener definida la setting SECRET_KEY.
 
 ### Comentarios:
 
