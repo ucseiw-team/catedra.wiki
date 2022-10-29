@@ -10,7 +10,7 @@
 
 ### Correcciones pendientes:
 
-- Al levantar el container, no se puede entrar al sitio porque falla con un error relacionado a no tener definida la setting SECRET_KEY.
+- El container de docker no guarda la base de datos en el directorio acordado, por lo que no se puede tener data persistente al utilizar volúmenes como se especificaba en la consigna.
 
 ### Comentarios:
 
