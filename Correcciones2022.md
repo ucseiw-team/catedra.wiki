@@ -29,11 +29,11 @@
 - Entrega 3 aprobada
 - Entrega 4 aprobada
 - Entrega 5 aprobada
-- Entrega 6 con correcciones pendientes
+- Entrega 6 aprobada
 
 ### Correcciones pendientes:
 
-- El container de docker no guarda la base de datos en el directorio acordado, por lo que no se puede tener data persistente al utilizar volúmenes como se especificaba en la consigna.
+- 
 
 ### Comentarios:
 
