@@ -79,7 +79,7 @@
 - Entrega 3 aprobada
 - Entrega 4 aprobada
 - Entrega 5 aprobada
-- Entrega 6 (para regularizar) pendiente de que los profes corrijan
+- Entrega 6 (para regularizar) aprobada
 
 ### Correcciones pendientes:
 
