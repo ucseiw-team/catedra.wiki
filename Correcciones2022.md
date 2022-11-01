@@ -50,15 +50,11 @@
 - Entrega 3 con correcciones pendientes
 - Entrega 4 aprobada
 - Entrega 5 aprobada
-- Entrega 6 no realizada
+- Entrega 6 (para regularizar) aprobada
 
 ### Correcciones pendientes:
 
-- La falta de un template base que unifique un poco el estilo del sitio sigue siendo un problema grande de navegación. Tienen que corregir esto para que quede aprobada la práctica.
-- El flujo de estados mezcla páginas con estados. No hay estados de baneo?
-- El flujo de páginas del contenido está incompleto (faltan qué acciones llevan entre páginas, y los caminos de acciones con datos inválidos, y muchas vueltas desde páginas que tienen que permitir volver).
-- Los audios ya no pueden reproducirse (antes funcionaba).
-- Están muy complicados con las entregas 3 y 4, y ya estamos terminando la materia (todavía no están aprobadas, y ya se pasaron las fechas de recuperatorio de ambas). Como vimos que igualmente avanzaron y siguen participando en las presentaciones y demás, tienen una última chance de dejar todo andando correctamente junto con las entregas 5 y 6 para el 1/11, pero ya luego de eso tenemos que poner las notas finales y no quedaría más tiempo. Así que usen bien esta semana y algo restante, y pidan feedback lo antes posible cuando vayan haciendo las cosas.
+- Están usando un template base bien implementado en algunas páginas (detalle de ejercicios, listas de ejercicios, aunque ahí por ejemplo podría usarse un solo template con variables para lo que cambia). Pero en otras páginas siguen sin usar el base y tienen en vez copiados y pegados fragmentos del mismo (ej: crear ejercicio), y en otras directamente tienen algo que nada que ver al base (ej: la sección de profesores, la home). En algún caso se puede justificar que alguna parte se vea diferente (ej: en algunos casos la home no logueado es tan diferente del resto del sitio que puede no usar el base), pero en el caso de ustedes, están haciendo mucha mezcla de estilos de navegación, y mucho copy-paste de código cuando eso se tiene que hacer reutilizando código. Usen un base para todas las páginas, salvo alguna página que quieran justificar que realmente tiene sentido que sea completamente diferente al resto del sitio.
 
 ### Comentarios:
 
