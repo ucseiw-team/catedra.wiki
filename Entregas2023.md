@@ -12,3 +12,9 @@ Condiciones de promoción:
  * Parcial o recuperatorio con más de 80% en ambas partes, teoría y práctica.
  * Todas las entregas de regularización aprobadas (ver condiciones de regularización).
  * Entrega de promoción aprobada (la entrega de promoción no tiene posibilidad de recuperarse, se tiene que aprobar en la primer fecha).
+
+
+| Enunciado | Requerido para | Enunciado | Fecha de entrega | Fecha de feedback | Fecha de recorrección | Método de entrega |
+|-----|-------------|-------------|------------|-------------|-----|-----|
+|  [[2022-Entrega0]] | Regularizar| - | 01/08 |             |     | Grupo de la asignatura, Wiki del grupo en URL {{{/Entrega0}}}   |
+
