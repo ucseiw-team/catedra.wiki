@@ -1,4 +1,4 @@
-= Entregas 2023 =
+# Entregas 2023
 
 Condiciones de regularización:
 
