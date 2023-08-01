@@ -5,6 +5,13 @@
  * **[Libro](http://philip.greenspun.com/seia/)**
  * [Material extra](MaterialExtra)
 
+# Curso 2023
+
+ * [Calendario de clases y temas](https://github.com/ucseiw-team/catedra/wiki/Clases2023) (se actualiza en cada clase)
+ * Entregas: [Enunciados](Entregas2023), [Correcciones](Correcciones2023)
+ * [Detalle de grupos](Grupos2023)
+ * Ejemplo de Django dado en clases: 
+
 # Curso 2022
 
  * [Calendario de clases y temas](Clases2022) (se actualiza en cada clase)
