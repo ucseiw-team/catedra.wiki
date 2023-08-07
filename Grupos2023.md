@@ -2,4 +2,4 @@
 
 | Nro | Integrantes | Descripción | Tecnología | Repositorio | Web |
 |-----|-------------|-------------|------------|-------------|-----|
-|  1  | Int1, Int 2 | Descripcion | Tecnologia |             |     |
+|  1  | Aiassa Alejandro, Bachetta Juan Ignacio, Palmieri Ignacio | alquiler/compra inmuebles | Tecnologia |  [repo]( https://github.com/nachopalmieri/TP-IW-Aiassa-Bachetta-Palmieri) |     |
