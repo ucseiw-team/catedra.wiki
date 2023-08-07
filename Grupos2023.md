@@ -6,3 +6,5 @@
 | 2  | Aiassa Alejandro, Bachetta Juan Ignacio, Palmieri Ignacio | Alquiler/compra inmuebles | Tecnologia |  [repo]( https://github.com/nachopalmieri/TP-IW-Aiassa-Bachetta-Palmieri) |     |
 | 3  | Lopez Ignacio, Bellotti Marcos, Trinchieri Lucas| Busqueda / oferta de servicios profesionales | Tecnologia |  |     |
 | 4  | Marco Bonafede, Camila Rossa, Eugenia Albrecht|  Gestión de finanzas personales y entre grupos de personas | Tecnologia | [repo](https://github.com/BonafedeMarco/UCSE-IW-TP-2023) |     |
+| 5  | Sotelo Mateo, Viano, Pablo, Zbrun Ignacio |  Reserva de turnos para centro de estetica | Tecnologia | [repo](https://github.com/PabloViano/TP-Ing-Web) |     |
+| 6  | Julio Chapo, Leonardo Amerioo |  Gestion de historial de pacientes para medicos | Tecnologia | [repo](https://github.com/LeoAmerio/IW-UCSE-2023) |     |
