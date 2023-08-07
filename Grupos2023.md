@@ -5,3 +5,4 @@
 |  1  | Emmanuel Schenoni, Juan Cruz Cáceres Musso, Matías Casale | Web de eventos de encuentros/rallies de coches clásicos e históricos | Tecnologia |  [repo](https://github.com/pARANOiA38/ingweb-carmeetclassic-project) |     |
 | 2  | Aiassa Alejandro, Bachetta Juan Ignacio, Palmieri Ignacio | Alquiler/compra inmuebles | Tecnologia |  [repo]( https://github.com/nachopalmieri/TP-IW-Aiassa-Bachetta-Palmieri) |     |
 | 3  | Lopez Ignacio, Bellotti Marcos, Trinchieri Lucas| Busqueda / oferta de servicios profesionales | Tecnologia |  |     |
+| 4  | Marco Bonafede, Camila Rossa, Eugenia Albrecht|  Gestión de finanzas personales y entre grupos de personas | Tecnologia | [repo](https://github.com/BonafedeMarco/UCSE-IW-TP-2023) |     |
