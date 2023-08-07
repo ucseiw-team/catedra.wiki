@@ -2,4 +2,5 @@
 
 | Nro | Integrantes | Descripción | Tecnología | Repositorio | Web |
 |-----|-------------|-------------|------------|-------------|-----|
-|  1  | Aiassa Alejandro, Bachetta Juan Ignacio, Palmieri Ignacio | alquiler/compra inmuebles | Tecnologia |  [repo]( https://github.com/nachopalmieri/TP-IW-Aiassa-Bachetta-Palmieri) |     |
+|  1  | Emmanuel Schenoni, Juan Cruz Cáceres Musso, Matías Casale | Web de eventos de encuentros/rallies de coches clásicos e históricos | Tecnologia |  [repo](https://github.com/pARANOiA38/ingweb-carmeetclassic-project) |     |
+| 2  | Aiassa Alejandro, Bachetta Juan Ignacio, Palmieri Ignacio | alquiler/compra inmuebles | Tecnologia |  [repo]( https://github.com/nachopalmieri/TP-IW-Aiassa-Bachetta-Palmieri) |     |
