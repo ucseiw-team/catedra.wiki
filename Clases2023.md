@@ -25,3 +25,11 @@
     - jQuery básico
 
 - Enunciado Entrega 0
+
+## Clase 2 [8/8]
+
+- Usabilidad
+
+- Intro Django (linux junto)
+
+- Entrega 1
