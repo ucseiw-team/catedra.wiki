@@ -10,7 +10,7 @@
  * [Calendario de clases y temas](https://github.com/ucseiw-team/catedra/wiki/Clases2023) (se actualiza en cada clase)
  * Entregas: [Enunciados](Entregas2023), [Correcciones](Correcciones2023)
  * [Detalle de grupos](Grupos2023)
- * Ejemplo de Django dado en clases: 
+ * Ejemplo de Django dado en clases: [repo](https://github.com/ucseiw-team/ejemplo_django_2023)
 
 # Curso 2022
 
