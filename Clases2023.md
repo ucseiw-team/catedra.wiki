@@ -42,5 +42,6 @@
     - Virtualenvs
     - Deploys con Render+Django
     - Forms en HTML+Django
+    - Manejo de statics
 
 - Entrega 2
