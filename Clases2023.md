@@ -33,3 +33,14 @@
 - Intro Django (linux junto)
 
 - Entrega 1
+
+## Clase 3 [15/8]
+
+- Exposición Entrega 1 
+
+- Práctica:
+    - Virtualenvs
+    - Deploys con Render+Django
+    - Forms en HTML+Django
+
+- Entrega 2
