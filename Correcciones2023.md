@@ -16,11 +16,12 @@
 
 ### Correcciones pendientes:
 
-- Entrega1: no está entregada.
+- Ninguna :)
 
 ### Comentarios:
 
-- El repo no tiene wiki directamente, y tampoco vimos ninguna pregunta de ustedes en el grupo o en clases sobre cómo entregar la entrega 1.
+- Bien justificado y analizadas las alternativas y usuarios.
+- Muy claros los escenarios de uso.
 
 
 
