@@ -63,3 +63,4 @@
 * Búsqueda de texto completo en SQL Server: https://docs.microsoft.com/es-es/sql/relational-databases/search/full-text-search
 * Ejemplo de como consumir el índice de texto completo desde .NET Core con EF: https://www.bricelam.net/2020/08/08/mssql-freetext-and-efcore.html
 * Presentación UX/UI con 10 principios de Usabilidad: https://docs.google.com/presentation/d/1TfAKzAQP6l_ljYc0MNTI4QvgzIX40QkOdjP3Adximos/edit?usp=sharing
+* OAuth para Django: https://django-oauth-toolkit.readthedocs.io/en/latest/
