@@ -56,3 +56,15 @@
     - Manejo de statics
 
 - Entrega 3 (con discusión de features a incluir por cada grupo)
+
+## Clase 5 [29/8]
+
+- APIs web
+
+- Integración con Redes Sociales y OAuth
+
+- Frameworks de frontend MV/VM
+
+- Práctica:
+    - AJAX
+    - API REST en Django
