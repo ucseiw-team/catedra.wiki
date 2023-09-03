@@ -6,7 +6,7 @@
 - Entrega1: en los perfiles de usuarios incluyan los niveles de conocimientos técnicos y el tipo principal de dispositivo que usarían, que son datos que importan mucho.
 - Entrega2: en el flujo de estados, un usuario suspendido y un usuario con validación pendiente probablemente también puedan ser eliminados por el admin, no?
 - Entrega2: en el flujo de estados hablan de validación al registrarse, pero en el flujo de páginas eso no se ve reflejado. Falta seguramente una caja de click en mail de validación.
-- Entrega2: en el flujo de páginas, "Innicio" y "MainPage" no son la misma página?
+- Entrega2: en el flujo de páginas, "Inicio" y "MainPage" no son la misma página?
 - Entrega2: en el admin de usuarios no se ven los usuarios existentes, solo aparecen si creamos un usuario a mano desde el panel.
 
 ### Comentarios:
