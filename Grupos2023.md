@@ -7,4 +7,4 @@
 | 3  | Lopez Ignacio, Bellotti Marcos, Trinchieri Lucas| Planificador de viaje | Tecnologia | [repo](https://github.com/IgnacioLopez04/TP-IW2023-Lopez-Bellotti-Trinchieri) |     |
 | 4  | Marco Bonafede, Camila Rossa, Eugenia Albrecht|  Donador de sangre | Tecnologia | [repo](https://github.com/BonafedeMarco/UCSE-IW-TP-2023) |     |
 | 5  | Sotelo Mateo, Viano, Pablo, Zbrun Ignacio |  Linkedin jugadores de futbol | Tecnologia | [repo](https://github.com/PabloViano/TP-Ing-Web) |     |
-| 6  | Julio Chapo, Leonardo Amerio |  Gestion de historial de pacientes para medicos | Tecnologia | [repo](https://github.com/LeoAmerio/IW-UCSE-2023) |     |
+| 6  | Julio Chapo, Leonardo Amerio |  Gestion de historial de pacientes para medicos (PROYECTO CANCELADO) | Tecnologia | [repo](https://github.com/LeoAmerio/IW-UCSE-2023) |     |

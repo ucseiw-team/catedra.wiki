@@ -69,13 +69,4 @@
 
 # Grupo 6 (historias médicas):
 
-### Correcciones pendientes:
-
-- Entrega1: solo compararon contra las 3 alternativas online, pero les faltó la comparación contra 3 alternativas offline. Enfoquen la comparación de las alternativas offline más a la parte de historia clínica en vez de la de turnos. No les pedimos actualizar las online para eso, pero las offline sería importante que lo hagan porque van a competir seguramente mucho contra ellas.
-- Entrega1: no definieron clases de usuarios, revisen lo que vimos en clases respecto a qué son las clases de usuarios.
-- Entrega1: no definieron perfiles de usuarios, revisen lo que vimos en clases respecto a qué son los perfiles de usuarios.
-- Entrega1: los escenarios de uso 1 y 2 son principalmente referidos al tema de turnos. Les vamos a pedir que los reemplacen por escenarios de uso referidos más a la parte de historias clínicas, que charlamos que iban a seguir en vez (miren por las dudas el comentario acá debajo). El escenario de uso 3 es muy genérico y amplio. La idea de los escenarios de uso es que sean cosas bastante más concretas. Ej: "un usuario necesita compartir su historial con un médico, para ello va al sitio y hace X, Y, Z, y el médico ahora puede ver su historial por Z tiempo", etc. Así que piensen escenarios más concretos y orientados a la parte de historias médicas, y rehagan esa sección con eso en mente.
-
-### Comentarios:
-
-- Bien justificada la necesidad general del proyecto, aunque como pasó en clases no queda tan claro a cuál problema en particular se van a enfocar en su solución. Por lo charlado en clases entendemos que se enfocarían en el tema de historias clínicas, esto sigue en pie? Si esto no es así, charlemos cuanto antes para definir bien hacia dónde queda orientado.
+(PROYECTO CANCELADO)
