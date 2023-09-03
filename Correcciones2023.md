@@ -82,7 +82,7 @@
 - Entrega1: en el segudo escenario de uso, la necesidad probablemente no es "subir un video" sino algo como "darse a conocer", "mostrar lo bien que juega", o algo similar a eso. Subir el video es el medio por el cual resuelve esa necesidad.
 - Entrega2: en el flujo de estados, cuál es la diferencia entre Registrado y Verificado? Si verificado es que validó su mail, entonces no tiene sentido que de Baneado vuelva a Registrado, ya que no perdería la validación de su mail. O es otra cosa?
 - Entrega2: no es posible eliminar usuarios de ninguna manera? solo bloquearlos? Qué pasa por ejemplo si un admin quiere borrar usuarios que nunca terminaron de activar sus cuentas hace años, o cientos de bots (cuentas) creadas para spam?
-- Entrega2: al cerrar sesión, en lugar de ir a Home no debería ir a Inicio? Home no requiere estar logueado?
+- Entrega2: al cerrar sesión, en lugar de ir a Home no debería ir a Inicio? Home no requiere estar logueado? Qué son bien esas dos páginas si son diferentes? No será que es una sola y se les mezclaron cosas en el diagrama?
 - Entrega2: desde el formulario de inicio de sesión hay dos flechas de inicio correcto que llevan a dos lugares diferentes. Suena a que lo estuvieron modificando y les quedaron cosas mezcladas de dos versiones diferentes que querían hacer. Home y Feed no serán la misma página?
 - Entrega2: luego de la registración el diagrama dice que se va a Feed, pero en la realidad se va a Login.
 - Entrega2: la web no tiene ningún mecanismo de validación de cuenta (mail, redes sociales, etc), cosa que no es para nada buena idea, porque permitiría creación automatizada de cientos de cuentas de spam, suplantar identidad, etc.
