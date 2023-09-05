@@ -68,3 +68,13 @@
 - Práctica:
     - AJAX
     - API REST en Django
+
+## Clase 6 (dns, encodings, propiedad, seguridad) 5/9
+
+- DNS
+
+- Unicode y encodings
+
+- Propiedad de información
+
+- Seguridad
