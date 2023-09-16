@@ -16,7 +16,7 @@
 
 ### Correcciones pendientes:
 
-- Entrega2: al cerrar sesión sigue comportándose diferente a lo que está en el flujo de páginas. Lleva a una página que no figura en ese diagrama.
+- Entrega2: al cerrar sesión sigue comportándose diferente a lo que está en el flujo de páginas. Lleva a una página que no figura en ese diagrama. Lo más fácil es arreglar el diagrama :)
 
 ### Comentarios:
 
