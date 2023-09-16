@@ -57,7 +57,7 @@
 
 ### Correcciones pendientes:
 
-- Ninguna :)
+- Ninguna :) (todavía estamos corrigiendo la Entrega 3)
 
 ### Comentarios:
 
