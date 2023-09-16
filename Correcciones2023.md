@@ -75,7 +75,6 @@
 
 ### Correcciones pendientes:
 
-- Ninguna :) (todavía estamos corrigiendo la Entrega 3)
 - Entrega3, flujo de estados: el flujo de datos de los perfiles no tiene mucho sentido, ya que tenga datos predeterminados o editados, su estado sería el mismo, es un perfil "activo".
 - Entrega3: no hay mecanismos de baneo y eliminación de perfiles y posts? (ej: contenido malicioso). Si los hay, faltarían estados, y seguramente también hacen falta campos "estado" para ambos tipos de contenido.
 - Aún no corregido por los profes: home útil.
