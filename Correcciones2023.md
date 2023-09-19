@@ -45,7 +45,7 @@
 - Entrega3, flujo de estados: probablemente los viajes en estado Activo Privado también tienen que poder eliminarse, no?
 - Entrega3, modelo de datos: faltaría un campo donde llevar el estado del viaje.
 - Aún no corregido por los profes: home útil.
-- Aún no corregido por los profes: poder cargar planes de viajes incluyendo imagenes (por ahora sin elegir actividades pre cargadas, solo un texto y las imágenes), listarlos con 3 filtros, y poder entrar al detalle de cada plan de viaje.
+- Aún no corregido por los proces: poder cargar planes de viajes incluyendo imagenes (por ahora sin elegir actividades pre cargadas, solo un texto y formset de días), listarlos con 3 filtros, y poder entrar al detalle de cada plan de viaje.
 
 ### Comentarios:
 

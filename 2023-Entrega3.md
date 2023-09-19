@@ -12,7 +12,7 @@ No es necesario que la estética del sitio esté muy desarrollada, pero sí que 
 
 * **Grupo 1**: poder cargar eventos incluyendo imagenes, listarlos con 3 filtros, y poder entrar al detalle de cada evento.
 * **Grupo 2**: poder cargar inmuebles incluyendo imagenes, listarlos con 3 filtros, y poder entrar al detalle de cada inmueble.
-* **Grupo 3**: poder cargar planes de viajes incluyendo imagenes (por ahora sin elegir actividades pre cargadas, solo un texto y las imágenes), listarlos con 3 filtros, y poder entrar al detalle de cada plan de viaje.
+* **Grupo 3**: poder cargar planes de viajes incluyendo imagenes (por ahora sin elegir actividades pre cargadas, solo un texto y formset de días), listarlos con 3 filtros, y poder entrar al detalle de cada plan de viaje.
 * **Grupo 4**: poder cargar pedidos de donaciones incluyendo imágenes (tiene sentido incluir imágenes? Si no charlemos sobre alguna otra feature), listarlos con 3 filtros, y poder entrar al detalle de cada pedido de donación.
 * **Grupo 5**: poder cargar perfiles de futbolistas incluyendo imagenes o videos (lo que prefieran, o si quieren ambos, mejor), listarlos con 3 filtros, y poder entrar al detalle de cada perfil.
 * **Grupo 6**: poder cargar historias clínicas incluyendo texto y archivos adjuntos (por ahora con un campo grande de texto para la historia de un paciente, mas N adjuntos, estamos), listarlos con 3 filtros, y poder entrar al detalle de cada historia clínica.
