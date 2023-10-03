@@ -20,7 +20,6 @@
 
 ### Correcciones pendientes:
 
-- Entrega2: al cerrar sesión sigue comportándose diferente a lo que está en el flujo de páginas. Lleva a una página que no figura en ese diagrama. Lo más fácil es arreglar el diagrama :)
 - Entrega3, modelo de datos: en un modelo de datos las flechas se usan para las relaciones de campos entre tablas (claves foráneas, etc).
 - Entrega3, modelo de datos: faltaría un campo donde llevar el estado de la publicación.
 - Entrega3, flujo de estados: no tiene mucho sentido que al publicar las cosas ya queden publicadas, y luego si un moderador las entra a revisar, recién ahí se pasen a Pendiente de Revisión y se saquen de publicadas. O pasan a pendientes cuando se crean, y luego a publicadas cuando son aceptadas, o se publican directamente y no hay proceso de revisión. O pensaron otra cosa y no les entendimos bien lo que quieren hacer?
