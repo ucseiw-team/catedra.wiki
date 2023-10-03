@@ -83,9 +83,3 @@
 
 - Bien justificado y analizadas las alternativas y usuarios.
 - Muy claros los escenarios de uso.
-
-
-
-# Grupo 6 (historias médicas):
-
-(PROYECTO CANCELADO)
