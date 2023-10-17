@@ -56,8 +56,10 @@
 
 ### Correcciones pendientes:
 
-- Entrega2: solo se puede eliminar usuarios activos? Por ejemplo, un usuario bloqueado o suspendido no pueden ser eliminados?
 - Entrega3, modelo de datos: faltaría un campo donde llevar el estado de la publicación (para manejar el tema de suspensiones por ejemplo).
+- Entrega3 y Entrega4: al momento de corregir la web no nos está dejando cargar posts.
+- Entrega4: la actualización de litros donados solo muestra el número en la misma página de actualización, pero la data no queda actualizada en los posts. Si uno va al post que acaba de actualizar, sus litros siguen siempre en 0.
+- Entrega5: el robots.txt lista urls que ustedes no poseen.
  
 ### Comentarios:
 
@@ -65,7 +67,8 @@
 - Están bien claros los escenarios de uso.
 - Ojo con usar el mail personal de Euge para mandar los mails del sitio. Para las entregas no hay drama, pero suele ser buena idea tener una cuenta específica para el sitio, por seguridad de tu cuenta personal. Si Google llega a decidir que lo que mandan desde el sitio es spam o algo similar, te podés quedar sin tu mail personal (que seguramente tenés asociado a mil cosas).
 - Bien tenido en cuenta lo de agregar una opción para limpiar los filtros, ningún otro grupo lo tuvo en cuenta :)
-
+- Estaría bueno que la home utilice algún mecanismo de cards como charlamos en clases.
+- Al actualizar los litros de un post, tendría más sentido redireccionar al post mismo para ver los cambios aplicados en el post, no?
 
 
 # Grupo 5 (perfiles futbolistas):
