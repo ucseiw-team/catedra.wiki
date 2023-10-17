@@ -2,10 +2,9 @@
 
 ### Correcciones pendientes:
 
-- Entrega2: en el admin de usuarios no se ven los usuarios existentes, solo aparecen si creamos un usuario a mano desde el panel. Esto estaba reportado en la primer corrección y sigue pasando en la segunda corrección.
-- Entrega3, modelo de datos: es importante agregar flechas en los modelos de datos para representar las relaciones entre tablas.
 - Entrega3: no hay mecanismos de baneo y eliminación de eventos? (ej: contenido malicioso). Si los hay, faltarían estados, y seguramente también hace falta un campo "estado" para los eventos.
-- Entrega3, web: el filtro por fechas tiene un problema, no incluye la fecha "hasta". Por ejemplo si hay un evento del 26/10 al 27/10 y uno busca desde el 25/10 al 27/10, el evento no figura en los resultados.
+- Entrega5: nos queda pendiente nomás validar en clases juntos el tema de la búsqueda de texto completo, nos tienen que mostrar cómo está hecho (a los otros grupos los podemos revisar sin ayuda, pero a ustedes no).
+- Entrega5: en el robots.txt están deshabilitando /.env, que no pareciera ser una url real que tengan en el sitio.
 
 ### Comentarios:
 
