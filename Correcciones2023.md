@@ -84,3 +84,4 @@
 - Bien justificado y analizadas las alternativas y usuarios.
 - Muy claros los escenarios de uso.
 - Suele ser buena idea un botón o link para "limpiar" los filtros.
+- Estaría bueno mejorar la Home con lo charlado en clases, para que sea más útil. Y que no haya que pasar siempre por la home para ir al Feed, debería poder accederse de forma más directa siempre.

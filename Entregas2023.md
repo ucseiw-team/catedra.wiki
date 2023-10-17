@@ -20,8 +20,8 @@ Condiciones de promoción:
 |  [[2023-Entrega1]] | Regularizar | 08/08 | 15/08 | 22/08 | 29/08 | Grupo de la asignatura, Wiki del grupo en URL `/Entrega1`   |
 |  [[2023-Entrega2]] | Regularizar | 15/08 | 23/08 | 04/09 | 11/09 | Servidor del grupo, wiki del grupo en URL /Entrega2 y repo del grupo   |
 |  [[2023-Entrega3]] | Regularizar | 22/08 | 05/09 | 16/09 | 25/09 | Servidor del grupo, wiki del grupo en URL /Entrega3 y repo del grupo   |
-|  [[2023-Entrega4]] | Regularizar | 18/09 | 03/10 |       |       | Servidor del grupo y repo del grupo |
-|  [[2023-Entrega5]] | Regularizar | 26/09 | 03/10 |       |       | Servidor del grupo y repo del grupo |
-|  [[2023-Entrega6]] | Promocionar | 17/10 | 24/10 |       |       | Servidor del grupo y repo del grupo |
+|  [[2023-Entrega4]] | Regularizar | 18/09 | 03/10 | 17/10 | 24/10 | Servidor del grupo y repo del grupo |
+|  [[2023-Entrega5]] | Regularizar | 26/09 | 03/10 | 17/10 | 24/10 | Servidor del grupo y repo del grupo |
+|  [[2023-Entrega6]] | Promocionar | 17/10 | 24/10 | --    | --    | Servidor del grupo y repo del grupo |
 
 
