@@ -20,10 +20,6 @@
 ### Correcciones pendientes:
 
 - Entrega3, modelo de datos: en un modelo de datos las flechas se usan para las relaciones de campos entre tablas (claves foráneas, etc).
-- Entrega3, modelo de datos: faltaría un campo donde llevar el estado de la publicación.
-- Entrega3, flujo de estados: no tiene mucho sentido que al publicar las cosas ya queden publicadas, y luego si un moderador las entra a revisar, recién ahí se pasen a Pendiente de Revisión y se saquen de publicadas. O pasan a pendientes cuando se crean, y luego a publicadas cuando son aceptadas, o se publican directamente y no hay proceso de revisión. O pensaron otra cosa y no les entendimos bien lo que quieren hacer?
-- Entrega3, web: el form dice "Banios" en lugar de "Baños". Si era tema de encodings y la solución fue escribirlo así... tabla.
-- Entrega3, web: los mensajes de cantidades de baños dicen cosas como "2 baño" si hay más de uno, pueden arreglarlo con un if en el template.
 
 ### Comentarios:
 
@@ -31,6 +27,7 @@
 - Muy claros los escenarios de uso.
 - La entrega 3 este año ya no pedía flujos de páginas :)
 - Suele ser buena idea un botón o link para "limpiar" los filtros.
+- Confundió un poco el tema de que si no subíamos imágenes, se usen imágenes reales como default. Quizás convendría algo más neutro. Pero no es grave, y sirve para mostrar el sitio con contenido durante la presentación final.
 
 
 
