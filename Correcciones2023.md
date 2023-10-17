@@ -35,12 +35,11 @@
 
 ### Correcciones pendientes:
 
-- Entrega2: faltan un camino de datos incorrectos: form de registración.
-- Entrega2: la web no envía mail de activación de cuenta, sino que activa al usuario inmediatamente. Esto es importante, porque permite impersonar a otros. Si quieren pueden dejar solo el login con google, aunque no estaría tan bueno, pero si está la registración con mail, el mail tiene que ser validado.
-- Entrega2: solo se puede eliminar usuarios activos? Por ejemplo, un usuario bloqueado o suspendido no pueden ser eliminados?
-- Entrega3, flujo de estados: probablemente los viajes en estado Activo Privado también tienen que poder eliminarse, no?
+- Entrega2: solo se puede eliminar usuarios activos? Por ejemplo, un usuario bloqueado o suspendido no pueden ser eliminados? Seguramente se tendría que poder.
 - Entrega3, modelo de datos: faltaría un campo donde llevar el estado del viaje.
-- Entrega3, web: el filtro de días no abarca el máximo tipeado. Ej: si se buscan viajes de hasta 3 días, solo muestra resultados de viajes de 1 y 2 días, pero no de 3.
+- Entrega4: la web no está permitiendo cargar los detalles de los viajes y destinos.
+- Entrega5: la web no posee búsqueda de texto completo.
+- Entrega5: la web no encuentra nada en la url /robots.txt
 
 ### Comentarios:
 
@@ -49,6 +48,7 @@
 - Re bien el flujo de estados, muy completo y bien pensado para el caso de ustedes.
 - Bien el uso de formsets!! :)
 - Suele ser buena idea un botón o link para "limpiar" los filtros.
+- Están super complicados con entregas 3, 4 y 5? No vemos nada funcionando en el sitio y ya se re pasaron las fechas.
 
 
 
