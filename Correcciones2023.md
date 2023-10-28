@@ -35,11 +35,12 @@
 
 ### Correcciones pendientes:
 
-- Entrega2: solo se puede eliminar usuarios activos? Por ejemplo, un usuario bloqueado o suspendido no pueden ser eliminados? Seguramente se tendría que poder.
+- Entrega2: el flujo de estados inlcuído es el de viajes (Entrega 3), y no el de usuarios (Entrega 2)
 - Entrega3, modelo de datos: faltaría un campo donde llevar el estado del viaje.
-- Entrega4: la web no está permitiendo cargar los detalles de los viajes y destinos.
-- Entrega5: la web no posee búsqueda de texto completo.
-- Entrega5: la web no encuentra nada en la url /robots.txt
+- Entrega4: la edición de los destinos de un viaje ya guardado no está funcionando. No se ven los destinos al entrar a editarlos en un día existente, y si se cargan nuevos destinos igualmente no se guardan al terminar de guardar el viaje editado.
+- Entrega4: las invitaciones a los viajes privados no se pueden aceptar o rechazar.
+- Entrega4: no hay forma de ver los viajes privados de los que uno es parte si uno no es el creador del viaje.
+- Entrega5: la web no posee búsqueda de texto completo (o no está accesible desde ningún link visible?)
 
 ### Comentarios:
 
