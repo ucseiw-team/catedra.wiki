@@ -4,6 +4,8 @@
 
 - Entrega3: no hay mecanismos de baneo y eliminación de eventos? (ej: contenido malicioso). Si los hay, faltarían estados, y seguramente también hace falta un campo "estado" para los eventos.
 - Entrega5: nos queda pendiente validar el código de la búsqueda de texto completo, nos tenían que mandar por mail qué mirar en el código y no recibimos nada aún
+- Todas las entregas: el sitio se está refrescando y volviendo a la home cada X segundos, impidiendo hacer casi cualquier cosa.
+- Entrega6: la data de la db no se guarda fuera del container de docker en el directorio pedido, por lo que no es persistente por fuera del container.
 
 ### Comentarios:
 
@@ -27,6 +29,7 @@
 - La entrega 3 este año ya no pedía flujos de páginas :)
 - Suele ser buena idea un botón o link para "limpiar" los filtros.
 - Confundió un poco el tema de que si no subíamos imágenes, se usen imágenes reales como default. Quizás convendría algo más neutro. Pero no es grave, y sirve para mostrar el sitio con contenido durante la presentación final.
+- No sería muy correcto que al levantar el container (Entrega6) se haga un makemigrations. Sí el migrate, pero no el makemigrations, porque no debería estar creando código nuevo el container, simplemente debería correr lo que tiene la app.
 
 
 
@@ -46,6 +49,7 @@
 - Bien el uso de formsets!! :)
 - Suele ser buena idea un botón o link para "limpiar" los filtros.
 - Están super complicados con entregas 3, 4 y 5? No vemos nada funcionando en el sitio y ya se re pasaron las fechas.
+- No sería muy correcto que al levantar el container (Entrega6) se haga un makemigrations. Sí el migrate, pero no el makemigrations, porque no debería estar creando código nuevo el container, simplemente debería correr lo que tiene la app.
 
 
 
@@ -64,6 +68,7 @@
 - Bien tenido en cuenta lo de agregar una opción para limpiar los filtros, ningún otro grupo lo tuvo en cuenta :)
 - Estaría bueno que la home utilice algún mecanismo de cards como charlamos en clases.
 - Al actualizar los litros de un post, tendría más sentido redireccionar al post mismo para ver los cambios aplicados en el post, no?
+- No sería muy correcto que al levantar el container (Entrega6) se haga un makemigrations. Sí el migrate, pero no el makemigrations, porque no debería estar creando código nuevo el container, simplemente debería correr lo que tiene la app.
 
 
 # Grupo 5 (perfiles futbolistas):
@@ -78,3 +83,4 @@
 - Muy claros los escenarios de uso.
 - Suele ser buena idea un botón o link para "limpiar" los filtros.
 - Estaría bueno mejorar la Home con lo charlado en clases, para que sea más útil. Y que no haya que pasar siempre por la home para ir al Feed, debería poder accederse de forma más directa siempre.
+- No sería muy correcto que al levantar el container (Entrega6) se haga un makemigrations. Sí el migrate, pero no el makemigrations, porque no debería estar creando código nuevo el container, simplemente debería correr lo que tiene la app.
