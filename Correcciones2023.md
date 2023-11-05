@@ -64,7 +64,6 @@
 ### Correcciones pendientes:
 
 - Entrega3: las imágenes de los posts no se están viendo nunca. No hay problema si se borran cuando el server se desactiva por falta de uso, pero en el momento que uno la carga y el server está aún vivo, debería andar.
-- Entrega4: la actualización de litros donados solo muestra el número en la misma página de actualización, pero la data no queda actualizada en los posts. Si uno va al post que acaba de actualizar, sus litros siguen siempre en 0.
  
 ### Comentarios:
 
@@ -75,6 +74,7 @@
 - Estaría bueno que la home utilice algún mecanismo de cards como charlamos en clases.
 - Al actualizar los litros de un post, tendría más sentido redireccionar al post mismo para ver los cambios aplicados en el post, no?
 - No sería muy correcto que al levantar el container (Entrega6) se haga un makemigrations. Sí el migrate, pero no el makemigrations, porque no debería estar creando código nuevo el container, simplemente debería correr lo que tiene la app.
+- Estaría bueno que al elegir la ciudad en el combo (dentro de la carga de posts), el marcador en el mapa se mueva a esa ciudad, no?
 
 
 # Grupo 5 (perfiles futbolistas):
