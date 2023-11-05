@@ -3,6 +3,7 @@
 ### Correcciones pendientes:
 
 - Entrega3: falta un campo "estado" donde poder implementar cosas como el baneo de eventos.
+- Entrega4: hay una especie de límite de tickets que el usuario admin puede ver, no ve más de los 11 primeros por más que tiene más que eso (y en los eventos los organizadores pueden verlos).
 - Entrega5: nos queda pendiente validar el código de la búsqueda de texto completo, nos tenían que mandar por mail qué mirar en el código y no recibimos nada aún
 - Todas las entregas: si uno no está logueado el sitio se está refrescando y volviendo a la home cada X segundos, impidiendo hacer casi cualquier cosa.
 - Entrega6: la data de la db no se guarda fuera del container de docker en el directorio pedido, por lo que no es persistente por fuera del container.
@@ -16,6 +17,7 @@
 - Al terminar de crear un evento, en vez de redireccionar a la home sería mejor quedar en el detalle del evento creado, no?
 - No se puede filtrar por ubicación sin filtrar por fecha, y viceversa. Se nos ocurren casos donde uno quisiera poder hacer solo una (ej: "habrá algún evento cerca el finde largo?", sin tener que elegir una ciudad en particular)
 - Los widgets de provincia y localidad no están ordenados alfabéticamente, lo que hace que sea re molesto buscar una opción, y el widget de provincia pareciera estar roto porque permite escribir pero no te busca, como el de localidad.
+- Probablemente sea mejor ordenar los tickets de más nuevo a más viejo, y no al revés (como está), ya que normalmente uno quiere ver la data más reciente, y hoy te hace scrollear hasta el final para eso.
 
 
 
