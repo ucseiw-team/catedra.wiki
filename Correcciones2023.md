@@ -3,8 +3,7 @@
 ### Correcciones pendientes:
 
 - Entrega3: no hay mecanismos de baneo y eliminación de eventos? (ej: contenido malicioso). Si los hay, faltarían estados, y seguramente también hace falta un campo "estado" para los eventos.
-- Entrega5: nos queda pendiente nomás validar en clases juntos el tema de la búsqueda de texto completo, nos tienen que mostrar cómo está hecho (a los otros grupos los podemos revisar sin ayuda, pero a ustedes no).
-- Entrega5: en el robots.txt están deshabilitando /.env, que no pareciera ser una url real que tengan en el sitio.
+- Entrega5: nos queda pendiente validar el código de la búsqueda de texto completo, nos tenían que mandar por mail qué mirar en el código y no recibimos nada aún
 
 ### Comentarios:
 
@@ -19,7 +18,7 @@
 
 ### Correcciones pendientes:
 
-- Entrega3, modelo de datos: en un modelo de datos las flechas se usan para las relaciones de campos entre tablas (claves foráneas, etc).
+- Ninguna! :)
 
 ### Comentarios:
 
@@ -35,12 +34,9 @@
 
 ### Correcciones pendientes:
 
-- Entrega2: el flujo de estados inlcuído es el de viajes (Entrega 3), y no el de usuarios (Entrega 2)
-- Entrega3, modelo de datos: faltaría un campo donde llevar el estado del viaje.
 - Entrega4: la edición de los destinos de un viaje ya guardado no está funcionando. No se ven los destinos al entrar a editarlos en un día existente, y si se cargan nuevos destinos igualmente no se guardan al terminar de guardar el viaje editado.
 - Entrega4: las invitaciones a los viajes privados no se pueden aceptar o rechazar.
 - Entrega4: no hay forma de ver los viajes privados de los que uno es parte si uno no es el creador del viaje.
-- Entrega5: la web no posee búsqueda de texto completo (o no está accesible desde ningún link visible?)
 
 ### Comentarios:
 
@@ -57,10 +53,8 @@
 
 ### Correcciones pendientes:
 
-- Entrega3, modelo de datos: faltaría un campo donde llevar el estado de la publicación (para manejar el tema de suspensiones por ejemplo).
 - Entrega3 y Entrega4: al momento de corregir la web no nos está dejando cargar posts.
 - Entrega4: la actualización de litros donados solo muestra el número en la misma página de actualización, pero la data no queda actualizada en los posts. Si uno va al post que acaba de actualizar, sus litros siguen siempre en 0.
-- Entrega5: el robots.txt lista urls que ustedes no poseen.
  
 ### Comentarios:
 
@@ -76,9 +70,7 @@
 
 ### Correcciones pendientes:
 
-- Entrega3: no hay mecanismos de baneo y eliminación de perfiles y posts? (ej: contenido malicioso). Si los hay, faltarían estados, y seguramente también hacen falta campos "estado" para ambos tipos de contenido.
 - Entrega4: la funcionalidad de seguir usuarios parece estar rota, siempre se ve un botón de "unfollow" y no logramos seguir a otros usuarios.
-- Entrega5: la funcionalidad de búsqueda del sitio no está mostrando resultados nunca, y pareciera que simplemente muestra siempre la lista completa de perfiles.
 
 ### Comentarios:
 
