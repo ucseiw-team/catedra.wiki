@@ -40,6 +40,8 @@
 - Entrega4: la edición de los destinos de un viaje ya guardado no está funcionando. No se ven los destinos al entrar a editarlos en un día existente, y si se cargan nuevos destinos igualmente no se guardan al terminar de guardar el viaje editado.
 - Entrega4: las invitaciones a los viajes privados no se pueden aceptar o rechazar.
 - Entrega4: no hay forma de ver los viajes privados de los que uno es parte si uno no es el creador del viaje.
+- Entrega6: la data de la db no se guarda fuera del container de docker en el directorio pedido, por lo que no es persistente por fuera del container.
+- Entrega6: la web no funciona al correrla desde docker, tirando un error cuando intentamos entrar al login, lo que impide hacer cualquier otra cosa.
 
 ### Comentarios:
 
@@ -76,6 +78,8 @@
 ### Correcciones pendientes:
 
 - Entrega4: la funcionalidad de seguir usuarios parece estar rota, siempre se ve un botón de "unfollow" y no logramos seguir a otros usuarios.
+- Entrega6: el container de docker no levanta la web correctamente, por errores en la última linea del Dockerfile
+- Entrega6: la data de la db no se guarda fuera del container de docker en el directorio pedido, por lo que no es persistente por fuera del container.
 
 ### Comentarios:
 
