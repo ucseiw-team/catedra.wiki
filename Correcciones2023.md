@@ -25,7 +25,8 @@
 
 ### Correcciones pendientes:
 
-- Ninguna! :)
+- Entrega2: la registración de nuevos usuarios con google no está funcionando: el sitio pide validar el mail pero nunca se envía ningún mail en ese caso (en la registración "normal" sí funciona).
+- Entrega4: se ven las mismas reseñas en todos los perfiles!
 
 ### Comentarios:
 
