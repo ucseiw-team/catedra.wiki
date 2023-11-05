@@ -15,6 +15,7 @@
 - Suele ser buena idea un botón o link para "limpiar" los filtros.
 - Al terminar de crear un evento, en vez de redireccionar a la home sería mejor quedar en el detalle del evento creado, no?
 - No se puede filtrar por ubicación sin filtrar por fecha, y viceversa. Se nos ocurren casos donde uno quisiera poder hacer solo una (ej: "habrá algún evento cerca el finde largo?", sin tener que elegir una ciudad en particular)
+- Los widgets de provincia y localidad no están ordenados alfabéticamente, lo que hace que sea re molesto buscar una opción, y el widget de provincia pareciera estar roto porque permite escribir pero no te busca, como el de localidad.
 
 
 
