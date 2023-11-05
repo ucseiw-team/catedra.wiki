@@ -2,7 +2,7 @@
 
 ### Correcciones pendientes:
 
-- Entrega3: no hay mecanismos de baneo y eliminación de eventos? (ej: contenido malicioso). Si los hay, faltarían estados, y seguramente también hace falta un campo "estado" para los eventos.
+- Entrega3: falta un campo "estado" donde poder implementar cosas como el baneo de eventos.
 - Entrega5: nos queda pendiente validar el código de la búsqueda de texto completo, nos tenían que mandar por mail qué mirar en el código y no recibimos nada aún
 - Todas las entregas: el sitio se está refrescando y volviendo a la home cada X segundos, impidiendo hacer casi cualquier cosa.
 - Entrega6: la data de la db no se guarda fuera del container de docker en el directorio pedido, por lo que no es persistente por fuera del container.
