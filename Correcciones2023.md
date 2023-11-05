@@ -81,7 +81,7 @@
 
 ### Correcciones pendientes:
 
-- Entrega4: la funcionalidad de seguir usuarios parece estar rota, siempre se ve un botón de "unfollow" y no logramos seguir a otros usuarios.
+- Entrega4: no vimos ninguna opción para impedir recibir mensajes privados (era parte de lo pedido).
 - Entrega6: el container de docker no levanta la web correctamente, por errores en la última linea del Dockerfile
 - Entrega6: la data de la db no se guarda fuera del container de docker en el directorio pedido, por lo que no es persistente por fuera del container.
 
@@ -92,3 +92,6 @@
 - Suele ser buena idea un botón o link para "limpiar" los filtros.
 - Estaría bueno mejorar la Home con lo charlado en clases, para que sea más útil. Y que no haya que pasar siempre por la home para ir al Feed, debería poder accederse de forma más directa siempre.
 - No sería muy correcto que al levantar el container (Entrega6) se haga un makemigrations. Sí el migrate, pero no el makemigrations, porque no debería estar creando código nuevo el container, simplemente debería correr lo que tiene la app.
+- En varios lugares (ej: perfiles) si datos no están cargados se ven textos que dicen "None". Sería mejor que digan algo más humano ("-", "sin datos", etc).
+- Luego de cargar una publicación, sería útil que te redirija a la página de esa publicación. Que vuelva a la lista y tener que encontrarla a mano no es muy práctico.
+- Seguramente sería útil tener una página donde ver la lista de seguidores y de personas a las que estoy siguiendo.
