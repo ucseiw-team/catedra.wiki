@@ -63,7 +63,7 @@
 
 ### Correcciones pendientes:
 
-- Entrega3 y Entrega4: al momento de corregir la web no nos está dejando cargar posts.
+- Entrega3: las imágenes de los posts no se están viendo nunca. No hay problema si se borran cuando el server se desactiva por falta de uso, pero en el momento que uno la carga y el server está aún vivo, debería andar.
 - Entrega4: la actualización de litros donados solo muestra el número en la misma página de actualización, pero la data no queda actualizada en los posts. Si uno va al post que acaba de actualizar, sus litros siguen siempre en 0.
  
 ### Comentarios:
