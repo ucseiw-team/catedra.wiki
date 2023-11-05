@@ -4,7 +4,7 @@
 
 - Entrega3: falta un campo "estado" donde poder implementar cosas como el baneo de eventos.
 - Entrega5: nos queda pendiente validar el código de la búsqueda de texto completo, nos tenían que mandar por mail qué mirar en el código y no recibimos nada aún
-- Todas las entregas: el sitio se está refrescando y volviendo a la home cada X segundos, impidiendo hacer casi cualquier cosa.
+- Todas las entregas: si uno no está logueado el sitio se está refrescando y volviendo a la home cada X segundos, impidiendo hacer casi cualquier cosa.
 - Entrega6: la data de la db no se guarda fuera del container de docker en el directorio pedido, por lo que no es persistente por fuera del container.
 
 ### Comentarios:
@@ -13,6 +13,8 @@
 - Muy claros los escenarios de uso.
 - Muy pulido el sitio! :)
 - Suele ser buena idea un botón o link para "limpiar" los filtros.
+- Al terminar de crear un evento, en vez de redireccionar a la home sería mejor quedar en el detalle del evento creado, no?
+- No se puede filtrar por ubicación sin filtrar por fecha, y viceversa. Se nos ocurren casos donde uno quisiera poder hacer solo una (ej: "habrá algún evento cerca el finde largo?", sin tener que elegir una ciudad en particular)
 
 
 
