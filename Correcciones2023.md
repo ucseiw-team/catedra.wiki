@@ -43,9 +43,7 @@
 
 ### Correcciones pendientes:
 
-- Entrega4: la edición de los destinos de un viaje ya guardado no está funcionando. No se ven los destinos al entrar a editarlos en un día existente, y si se cargan nuevos destinos igualmente no se guardan al terminar de guardar el viaje editado.
-- Entrega4: las invitaciones a los viajes privados no se pueden aceptar o rechazar.
-- Entrega4: no hay forma de ver los viajes privados de los que uno es parte si uno no es el creador del viaje.
+- Entrega3: el filtro de calificación muestra viajes con igual o menor calificación, lo que seguro está mal (si quiero ver viajes con 4 estrellas, mostrar viajes de 5 podría tener sentido, pero mostrar viajes de 1 seguro que no).
 - Entrega6: la data de la db no se guarda fuera del container de docker en el directorio pedido, por lo que no es persistente por fuera del container.
 - Entrega6: la web no funciona al correrla desde docker, tirando un error cuando intentamos entrar al login, lo que impide hacer cualquier otra cosa.
 
