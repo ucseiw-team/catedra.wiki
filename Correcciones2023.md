@@ -75,8 +75,6 @@
 ### Correcciones pendientes:
 
 - Entrega4: no vimos ninguna opción para impedir recibir mensajes privados (era parte de lo pedido).
-- Entrega6: el container de docker no levanta la web correctamente, por errores en la última linea del Dockerfile
-- Entrega6: la data de la db no se guarda fuera del container de docker en el directorio pedido, por lo que no es persistente por fuera del container.
 
 ### Comentarios:
 
