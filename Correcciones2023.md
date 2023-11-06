@@ -4,7 +4,6 @@
 
 - Entrega3: falta un campo "estado" donde poder implementar cosas como el baneo de eventos.
 - Entrega4: hay una especie de límite de tickets que el usuario admin puede ver, no ve más de los 11 primeros por más que tiene más que eso (y en los eventos los organizadores pueden verlos).
-- Entrega5: nos queda pendiente validar el código de la búsqueda de texto completo, nos tenían que mandar por mail qué mirar en el código y no recibimos nada aún
 - Todas las entregas: si uno no está logueado el sitio se está refrescando y volviendo a la home cada X segundos, impidiendo hacer casi cualquier cosa.
 - Entrega6: la data de la db no se guarda fuera del container de docker en el directorio pedido, por lo que no es persistente por fuera del container.
 
@@ -25,7 +24,6 @@
 ### Correcciones pendientes:
 
 - Entrega2: la registración de nuevos usuarios con google no está funcionando: el sitio pide validar el mail pero nunca se envía ningún mail en ese caso (en la registración "normal" sí funciona).
-- Entrega4: se ven las mismas reseñas en todos los perfiles!
 
 ### Comentarios:
 
