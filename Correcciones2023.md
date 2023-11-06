@@ -23,7 +23,7 @@
 
 ### Correcciones pendientes:
 
-- Entrega2: la registración de nuevos usuarios con google no está funcionando: el sitio pide validar el mail pero nunca se envía ningún mail en ese caso (en la registración "normal" sí funciona).
+- Ninguna :)
 
 ### Comentarios:
 
