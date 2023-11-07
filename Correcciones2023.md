@@ -2,7 +2,7 @@
 
 ### Correcciones pendientes:
 
-- Entrega6: no se está guardando data persistente fuera del container de docker en el directorio pedido.
+- Entrega6 (necesaria solo para promocionar): no se está guardando data persistente fuera del container de docker en el directorio pedido.
 
 ### Comentarios:
 
