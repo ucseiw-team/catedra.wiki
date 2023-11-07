@@ -9,7 +9,7 @@
 - Bien justificado y analizadas las alternativas y usuarios.
 - Muy claros los escenarios de uso.
 - Muy pulido el sitio! :)
-- No se puede filtrar por ubicación sin filtrar por fecha, quizás haya casos donde sea útil (vimos que ahora sí se puede lo inverso! genial)
+- No se puede filtrar por ubicación sin filtrar por fecha, quizás haya casos donde sea útil (vimos que ahora sí se puede lo inverso! genial). No es nada grave igual, solo una sugerencia, en general está todo re bien!
 - Los widgets de provincia y localidad no están ordenados alfabéticamente, lo que hace que sea re molesto buscar una opción, y el widget de provincia pareciera estar roto porque permite escribir pero no te busca, como el de localidad.
 
 
