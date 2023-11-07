@@ -74,13 +74,10 @@
 
 ### Correcciones pendientes:
 
-- Entrega4: no vimos ninguna opción para impedir recibir mensajes privados (era parte de lo pedido).
+- Ninguna :)
 
 ### Comentarios:
 
 - Bien justificado y analizadas las alternativas y usuarios.
 - Muy claros los escenarios de uso.
-- No sería muy correcto que al levantar el container (Entrega6) se haga un makemigrations. Sí el migrate, pero no el makemigrations, porque no debería estar creando código nuevo el container, simplemente debería correr lo que tiene la app.
-- En varios lugares (ej: perfiles) si datos no están cargados se ven textos que dicen "None". Sería mejor que digan algo más humano ("-", "sin datos", etc).
 - Luego de cargar una publicación, sería útil que te redirija a la página de esa publicación. Que vuelva a la lista y tener que encontrarla a mano no es muy práctico.
-- Seguramente sería útil tener una página donde ver la lista de seguidores y de personas a las que estoy siguiendo.
