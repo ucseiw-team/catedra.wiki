@@ -40,16 +40,13 @@
 
 ### Correcciones pendientes:
 
-- Entrega3: el filtro de calificación muestra viajes con igual o menor calificación, lo que seguro está mal (si quiero ver viajes con 4 estrellas, mostrar viajes de 5 podría tener sentido, pero mostrar viajes de 1 seguro que no).
-- Entrega6: la data de la db no se guarda fuera del container de docker en el directorio pedido, por lo que no es persistente por fuera del container.
-- Entrega6: la web no funciona al correrla desde docker, tirando un error cuando intentamos entrar al login, lo que impide hacer cualquier otra cosa.
+- Ninguna :)
 
 ### Comentarios:
 
 - Bien justificado y analizadas las alternativas y usuarios.
 - Muy claros los escenarios de uso.
 - Re bien el flujo de estados, muy completo y bien pensado para el caso de ustedes.
-- No sería muy correcto que al levantar el container (Entrega6) se haga un makemigrations. Sí el migrate, pero no el makemigrations, porque no debería estar creando código nuevo el container, simplemente debería correr lo que tiene la app.
 - Felicitaciones por el complejo trabajo con la edición de viajes :)
 
 
