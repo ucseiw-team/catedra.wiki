@@ -15,6 +15,7 @@
     - tienen 2 semanas (porque hay que esperar a las demos)
 
 ## Clase 2 (usabilidad, intro frameworks) 06/8
+- Ver Bootstrap - En la practica?
 
 - [3 horas] Usabilidad
 
