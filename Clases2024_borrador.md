@@ -17,7 +17,7 @@
 ## Clase 2 (usabilidad, intro frameworks) 06/8
 - Ver Bootstrap - En la practica?
 
-- [3 horas] Usabilidad
+- [1 hora 40min] Usabilidad
 
 - [1 hora] Intro Django (linux junto)
     - sumar ejemplos de modelado
