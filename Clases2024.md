@@ -46,7 +46,7 @@
 
 - Práctica:
     - [1 hora] Forms en HTML+Django
-    - [1 hora] Deploys con Heroku+Django, manejo de contenido estático en Django
+    - [1 hora] Deploys con Render+Django, manejo de contenido estático en Django
 
 - Dar enunciado Entrega 2 (registro y login, flujos páginas y estados usuarios)
     - tienen 1 semana
