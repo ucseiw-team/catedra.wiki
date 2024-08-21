@@ -19,7 +19,7 @@ Condiciones de promoción:
 |  [[2024-Entrega0]] | Regularizar | 30/07 | 06/08 |       |       | Grupo de la asignatura   |
 |  [[2024-Entrega1]] | Regularizar | 06/08 | 13/08 |  |  | Wiki del grupo en URL `/Entrega1`   |
 |  [[2024-Entrega2]] | Regularizar | 13/08 | 22/08 | |  | Servidor del grupo, wiki del grupo en URL `/Entrega2` y repo del grupo   |
-|  [[2024-Entrega3]] | Regularizar | 20/08 |  | |  | Servidor del grupo, wiki del grupo en URL /Entrega3 y repo del grupo  |
+|  [[2024-Entrega3]] | Regularizar | 20/08 | 03/09 | |  | Servidor del grupo, wiki del grupo en URL /Entrega3 y repo del grupo  |
 
 
 
