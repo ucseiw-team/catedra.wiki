@@ -10,8 +10,8 @@ No es necesario que la estética del sitio esté muy desarrollada, pero sí que 
 
 ### Detalle de funcionalidad acordada con cada grupo:
 
-* **Grupo 1**: poder cargar clubes incluyendo imagenes, listarlos con 3 filtros, y poder entrar al detalle de cada club.
-* **Grupo 2**: 
+* **Grupo 1**: poder cargar clubes incluyendo imagenes, listarlos con 3 filtros y poder entrar al detalle de cada club.
+* **Grupo 2**: ver lista de partidos, listarlos con 3 filtros, poder entrar al detalle de cada partido y cargar predicción.
 * **Grupo 3**: 
 * **Grupo 4**: 
 
