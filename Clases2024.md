@@ -51,4 +51,15 @@
     - statics, linux
 
 - Dar enunciado Entrega 3 
+
+
+## Clase 5 (frontend y apis) 27/8
+
+- APIs web
+- Integración con Redes Sociales y OAuth
+- Frameworks de frontend MV/VM
+
+- Práctica:
+    - AJAX
+    - API REST en Django
  
