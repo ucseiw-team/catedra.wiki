@@ -1,6 +1,6 @@
 # Clases y Temas 2024
 
-## Clase 1 [03/07]
+## Clase 1 - 03/07
 
 - Introducción a la asignatura
     - Por qué estamos en esta clase?
@@ -26,7 +26,7 @@
 
 - Enunciado Entrega 0
 
-## Clase 2 (usabilidad, intro frameworks) 06/8
+## Clase 2 - 06/08
 
 - Usabilidad
 - Intro Django (linux junto)
@@ -41,7 +41,7 @@
 
 - Dar enunciado Entrega 2
  
-## Clase 4 (modularidad, queries y templates) 20/8
+## Clase 4 - 20/08
 
 - Modularidad de software 
 
@@ -53,7 +53,7 @@
 - Dar enunciado Entrega 3 
 
 
-## Clase 5 (frontend y apis) 27/8
+## Clase 5 - 27/08
 
 - APIs web
 - Integración con Redes Sociales y OAuth
@@ -62,4 +62,15 @@
 - Práctica:
     - AJAX
     - API REST en Django
+
+## Clase 6 - 03/09
+
+- DNS
+
+- Unicode y encodings
+
+- Propiedad de información
+
+- Seguridad
+
  
