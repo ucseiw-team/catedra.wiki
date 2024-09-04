@@ -14,12 +14,12 @@ Condiciones de promoción:
  * Entrega de promoción aprobada (la entrega de promoción no tiene posibilidad de recuperarse, se tiene que aprobar en la primer fecha).
 
 
-| Enunciado | Requerido para | Fecha enunciado | Fecha de entrega | Fecha de feedback | Fecha de recorrección | Método de entrega |
-|-----|-------------|--------------|------------|-------------|-----|-----|
-|  [[2024-Entrega0]] | Regularizar | 30/07 | 06/08 |       |       | Grupo de la asignatura                                                  |
-|  [[2024-Entrega1]] | Regularizar | 06/08 | 13/08 |       |       | Wiki del grupo en URL `/Entrega1`                                       |
-|  [[2024-Entrega2]] | Regularizar | 13/08 | 22/08 |       |       | Servidor del grupo, wiki del grupo en URL `/Entrega2` y repo del grupo  |
-|  [[2024-Entrega3]] | Regularizar | 20/08 | 03/09 |       |       | Servidor del grupo, wiki del grupo en URL `/Entrega3` y repo del grupo  |
+| Enunciado          | Requerido para | Fecha enunciado | Fecha de entrega | Fecha de feedback | Fecha de recorrección | Método de entrega |
+|--------------------|----------------|-----------------|------------------|-------------------|-----------------------|-------------------|
+|  [[2024-Entrega0]] | Regularizar    | 30/07           | 06/08            | --                | --                    | Grupo de la asignatura                                                  |
+|  [[2024-Entrega1]] | Regularizar    | 06/08           | 13/08            | 04/09             | 15/09                 | Wiki del grupo en URL `/Entrega1`                                       |
+|  [[2024-Entrega2]] | Regularizar    | 13/08           | 22/08            | 04/09             | 15/09                 | Servidor del grupo, wiki del grupo en URL `/Entrega2` y repo del grupo  |
+|  [[2024-Entrega3]] | Regularizar    | 20/08           | 03/09            |                   |                       | Servidor del grupo, wiki del grupo en URL `/Entrega3` y repo del grupo  |
 
 
 
