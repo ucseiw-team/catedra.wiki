@@ -12,7 +12,7 @@ No es necesario que la estética del sitio esté muy desarrollada, pero sí que 
 
 * **Grupo 1**: poder cargar clubes incluyendo imagenes, listarlos con 3 filtros y poder entrar al detalle de cada club.
 * **Grupo 2**: ver lista de partidos con 3 filtros, poder entrar al detalle de cada partido y cargar predicción.
-* **Grupo 3**: poder cargar posteos incluyendo imagenes de un edificio, listarlos con 3 filtros y poder entrar al detalle de cada post.
+* **Grupo 3**: poder cargar posteos dentro de un edificio incluyendo imagenes, listarlos con 3 filtros y poder entrar al detalle de cada post.
 * **Grupo 4**: poder cargar descuentos, listarlos con 3 filtros, contadores upvote/downvote/etc y poder entrar al detalle de cada descuento.
 
 ## Modelo de datos de contenido
