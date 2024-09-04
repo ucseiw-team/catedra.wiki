@@ -10,7 +10,6 @@
 - En la entrega 2, un usuario suspendido o registrado pero no verificado, no puede ser eliminado también? Y quiénes hacen las acciones de suspender, eliminar y reactivar? (admin/usuario/ambos/depende, etc)
 - En la entrega 2, el flujo de registración no contempla que el usuario pueda cargar datos incorrectos, y tampoco está mostrando los pasos de validación del mail que existen en el sitio.
 - En la entrega 2, el sitio no tiene una sección que podamos intentar abrir sin estar logueados y nos redirija al login automáticamente, luego volviendo automáticamente al terminar de loguearnos. Pongan simplemente un link en la home a una vista que requiera login usando el decorador de @login_required, y si todo está bien configurado, debería suceder :)
-- Profes tienen que corregir Entrega 3.
 
 ### Comentarios:
 
@@ -31,7 +30,6 @@
 - El usuario mismo puede reactivar su cuenta luego de ser suspendido? No es medio como decirle a un preso "cuando quieras cancelate tu condena eh"?, jeje. Probablemente es el admin quien puede hacer eso.
 - En la entrega 2, el flujo de registración no está mostrando los pasos de validación del mail que existen en el sitio.
 - En la entrega 2, la página que requiere login (la del link "comenzar a jugar") redirige al login si no estábamos logueados, pero luego de loguearnos, nos devuelve a la home en lugar de a la página que intentamos abrir. Están usando el decorador `@login_required`?
-- Profes tienen que corregir Entrega 3.
 
 ### Comentarios:
 
@@ -53,7 +51,6 @@
 - La registración no está funcionando actualmente, nos falla con este error: https://i.imgur.com/pjxxGQc.png
 - En la entrega 2, el sitio no tiene una sección que podamos intentar abrir sin estar logueados y nos redirija al login automáticamente, luego volviendo automáticamente al terminar de loguearnos.
 - En la entrega 2, el flujo de registración no está tiene pasos de validación del mail. No pudimos probar el sitio en si porque está fallando la registración, pero no valida mail al registrarse? Si lo hace, deberían reflejarlo en el flujo de páginas.
-- Profes tienen que corregir Entrega 3.
 
 ### Comentarios:
 
@@ -78,7 +75,6 @@
 - La registración pide un campo de "habilitar/deshabilitar" registración con contraseña, que re suena a algo super interno que no debería pedírsele al usuario. Quizás lo habilitaron sin querer?
 - En la entrega 2, el sitio no tiene una sección que podamos intentar abrir sin estar logueados y nos redirija al login automáticamente, luego volviendo automáticamente al terminar de loguearnos. Pongan simplemente un link en la home a una vista que requiera login usando el decorador de @login_required (por ejemplo la view de crear descuento), y si todo está bien configurado, debería suceder :)
 - El usuario que nos habían pasado por mail como superusuario no pareciera estar funcionando (fisa / Sup...).
-- Profes tienen que corregir Entrega 3.
 
 ### Comentarios:
 
