@@ -82,16 +82,18 @@
 
 ## 1 SEMANA DE EXAMENES EN EL MEDIO
 
-## Clase 7 (expo, búsqueda) 24/9
-
-- [2 horas] Exposición Entrega 3
-    - hacemos debate y corrección en vivo, y ahí mismo tomamos nota de lo que falte arreglar, etc, y lo subimos a la wiki
+## Clase 7 (búsqueda) 24/9
 
 - [1 hora] Búsqueda de texto interna y externa
 
 - [1 hora] Práctica: Full text search en Django
 
-## Clase 8 (escalabilidad, virtualización) 01/10
+## Clase 8 (expo) 01/10
+
+- [2 horas] Exposición Entrega 3
+    - hacemos debate y corrección en vivo, y ahí mismo tomamos nota de lo que falte arreglar, etc, y lo subimos a la wiki
+
+## Clase 9 (escalabilidad, virtualización) 08/10
 
 - [2 horas y media] Escalabilidad y virtualización
 
@@ -100,7 +102,7 @@
 - Dar enunciado Entrega 5 (búsqueda, denuncias, board moderación)
     - tienen 1 semana
 
-## Clase 9 (expo, testing, ci) 08/10
+## Clase 10 (expo, testing, ci) 15/10
 
 - Suben Entrega 5, pero diría de no hacer exposición y debate de esto porque son solo las búsquedas
 
@@ -117,21 +119,20 @@
 
 - [30 mins] Consultas para el parcial
 
-## Clase 10 (parcial) 15/10
+## Clase 11 (parcial) 22/10
 
 - **Parcial**
 
-## Clase 11 (revisión parcial, consultas) 22/10
+## Clase 12 (revisión parcial, consultas) 15/10
 
 - [30 mins] Revisión parcial
 
 - [30 mins] Consultas para el recuperatorio
 
-## Clase 12 (recuperatorio) 15/10
+
+## Clase 13 (recuperatorio, revisión final TP) 29/10
 
 - **Recuperatorio**
-
-## Clase 13 (revisión final TP) 29/10
 
 - Suben Entrega 6, pero diría de no hacer exposición y debate de esto porque son solo las cosas de docker
 
