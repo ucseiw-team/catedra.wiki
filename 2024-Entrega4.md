@@ -31,7 +31,8 @@ No es necesario que la estética del sitio esté muy desarrollada, pero sí que 
 
 ### Grupo 4
 
-- Poder crear grupos para descuentos específicos (como "Gamers Ahorradores"), y que se carguen descuentos propios dentro del grupo.
-- Poder unirse a un grupo, solicitando unirse y que el propietario del grupo deba aceptar o rechazar la solicitud. Notificar por mail.
-- Permitir discusiones dentro de los descuentos, donde los usuarios puedan opinar, comentar y responderse.
+- Completar funcionalidad de validar descuentos: luego de cierto numero de validaciones, un descuento se vuelve verificado, y ante un cierto umbral negativo, es eliminado. (Hasta ahora es un simple contador sin consecuencia)
+- Poder suscribirse a los descuentos de una categoría específica, y cuando se verifiquen descuentos de la misma (no basta con que se suban), será notificado.
+- Poder guardar descuentos y verlos en una sección “Guardados”.
+- Poder ver los descuentos que publicamos en una sección “Mis publicaciones”
 
