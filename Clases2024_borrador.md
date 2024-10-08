@@ -123,14 +123,14 @@
 
 - **Parcial**
 
-## Clase 12 (revisión parcial, consultas) 15/10
+## Clase 12 (revisión parcial, consultas) 29/10
 
 - [30 mins] Revisión parcial
 
 - [30 mins] Consultas para el recuperatorio
 
 
-## Clase 13 (recuperatorio, revisión final TP) 29/10
+## Clase 13 (recuperatorio, revisión final TP) 05/11
 
 - **Recuperatorio**
 
@@ -139,7 +139,7 @@
 - Revisión final previa a entrega final
 - Consejos para presentación final
 
-## Clase 14 (exposición final, feedback) 05/11
+## Clase 14 (exposición final, feedback) 12/11
 
 - [3 horas] **Exposición final de trabajos**
 - Feedback general y de grupos
