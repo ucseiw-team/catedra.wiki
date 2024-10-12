@@ -8,12 +8,15 @@
 - En la entrega 2, lo que agregaron como flujo extra del usuario con cuenta, no es realmente un flujo de estados. No le cambiamos nada a la fila del usuario en la db cuando se loguea o no se loguea, sigue siendo el mismo usuario en el mismo estado.
 - En la entrega 2, el flujo de registración no contempla que el usuario pueda cargar datos incorrectos, y tampoco está mostrando los pasos de validación del mail que existen en el sitio. (esta corrección ya estaba en el primer feedback y no fue arreglada)
 - Realmente es necesaria la complejidad de mover el turno de estado "reservado" a estado "en curso" y luego a "finalizado"? Quizás puede pasar de "reservado" directamente a "finalizado"? O tienen alguna feature que cambie o dependa de ese estado intermedio de "están jugando ahora"? (entrega 3)
+- Al crear el club sería importante avisarle al usuario que se creó pero está pendiente de validar, si no parece que no funcionó porque no se lo ve creado. El usuario no va a poder adivinar que anduvo bien. (entrega 3)
+- Algunas cosas de la UI están hechas en modo "programador" (ej: "")ene duchas: True"). El sitio debería estar hecho para usuarios finales, así que arreglen esos detalles (no hace falta nada muy fancy, con un "sí" en lugar de "True" ya estamos bien). (entrega 3)
 
 ### Comentarios:
 
 - No es obligatorio, pero quizás sería importante sumar el escenario de uso principal desde el punto de vista del manager de un complejo: aceptar los turnos. Para tener eso siempre en cuenta a la hora de pensar las features.
 - En la entrega 2, el flujo de páginas era solo de la registración y activación de usuarios, nos centramos solo en eso, no miramos el resto.
 - Por las dudas, le cambiamos la contraseña al usuario admin que nos pasaron para usar una más fácil de tipear :)
+- Quizás estaría bueno poder cargar todos los datos del complejo en la creación misma, no tener que esperar a editarlo después. Discutible.
 
 
 # Grupo 2 (prode fútbol):
@@ -57,6 +60,7 @@
 ### Correcciones pendientes:
 
 - Los descuentos en estado publicado no pueden ser eliminados en algún caso sin pasar por suspensión o revisión? Ej: lo carga el dueño del local, y luego se arrepiente. (entrega 3)
+- Sería importante aclarar que la fecha del descuento es hasta cuándo es válido, probablemente muchos usuarios no van a saber qué significa la fecha así suelta (quizás alcanza con algo como un "válida hasta ..."). (entrega 3)
 
 ### Comentarios:
 
