@@ -1,6 +1,6 @@
 # Grupo 1 (turnos pádel):
 
-- Los profes tenemos que corregir las entregas 3 y 4.
+- Los profes tenemos que corregir la entrega 4.
 
 ### Correcciones pendientes:
 
@@ -17,7 +17,7 @@
 
 # Grupo 2 (prode fútbol):
 
-- Los profes tenemos que corregir las entregas 3 y 4.
+- Los profes tenemos que corregir la entrega 4.
 
 ### Correcciones pendientes:
 
@@ -34,7 +34,7 @@
 
 # Grupo 3 (grupos edificios):
 
-- Los profes tenemos que corregir las entregas 3 y 4.
+- Los profes tenemos que corregir la entrega 4.
 
 ### Correcciones pendientes:
 
@@ -48,7 +48,7 @@
 
 # Grupo 4 (descuentos):
 
-- Los profes tenemos que corregir las entregas 3 y 4.
+- Los profes tenemos que corregir la entrega 4.
 
 ### Correcciones pendientes:
 
@@ -56,5 +56,5 @@
 
 ### Comentarios:
 
-- n/a
-
+- No nos queda tan claro cómo es el tema de los descuentos en revisión o publicados. Un usuario final debería ver los descuentos en revisión? O es algo más interno?
+- La suspensión automática está un poco agresiva quizás, con poquitos votos en contra ya se suspende y desaparece el post.
