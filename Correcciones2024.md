@@ -25,8 +25,6 @@
 
 - [general] El usuario de admin que nos habían pasado ya no funciona, pide validar el mail pero no recibimos nunca un mail de validación.
 - [entrega 2] Cuando una página requiere login y no estamos logueados, luego de llevarnos al login siempre nos lleva a la misma página de jugar, y no a la que quisimos entrar. Usen el decorador `@login_required`, que hace esto solo y bien, no hardcodeen una url como destino de post login.
-- [entrega 3] Los estados "programado" y "por comenzar" suena a que no hacen falta, no? Cambia algo en el sitio cuando el partido está cerca de comenzar?
-- [entrega 3] No se puede cancelar un partido que no haya pasado por estado suspendido antes?
 - [entrega 3] Qué son los puntos que se están mostrando actualmente? Porque probamos cargar predicciones para partidos futuros con usuarios nuevos, y ya tienen puntaje, lo que no hace tanto sentido. Y por los números, suena a que es la suma de los goles cargados en las predicciones.
 
 ### Comentarios:
