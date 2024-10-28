@@ -58,7 +58,6 @@
 
 - [entrega 3] Los descuentos en estado publicado no pueden ser eliminados en algún caso sin pasar por suspensión o revisión? Ej: lo carga el dueño del local, y luego se arrepiente.
 - [entrega 3] Sería importante aclarar que la fecha del descuento es hasta cuándo es válido, probablemente muchos usuarios no van a saber qué significa la fecha así suelta (quizás alcanza con algo como un "válida hasta ...").
-- [entrega 4] No vimos que funcione la notificación cuando se verifican descuentos de una categoría a la que estamos subscriptos. Debería ser un email? Nunca nos llegó.
 
 ### Comentarios:
 
