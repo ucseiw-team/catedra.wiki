@@ -13,6 +13,7 @@
 - Por las dudas, le cambiamos la contraseña al usuario admin que nos pasaron para usar una más fácil de tipear :)
 - Quizás estaría bueno poder cargar todos los datos del complejo en la creación misma, no tener que esperar a editarlo después. Discutible.
 - En general parece un poco complicada la UI para permitir que gente se una a nuestros turnos, y enterarse de qué fue el resultado. Probablemente se pueda simplificar bastante si le dan unas vueltas de rosca más. Lo mismo para el tema de los horarios disponibles de los complejos.
+- Entrega de promoción aprobada!
 
 
 # Grupo 2 (prode fútbol):
@@ -22,6 +23,7 @@
 - [general, super urgente] No podemos loguearnos con ningún usuario al sitio (error 500), ni tampoco podemos registrarnos con usuarios nuevos (error 500), por lo que no pudimos chequear las correcciones y re-correcciones de las entregas 2, 3, y 5.
 - [entrega 2] Cuando una página requiere login y no estamos logueados, luego de llevarnos al login siempre nos lleva a la misma página de jugar, y no a la que quisimos entrar. Usen el decorador `@login_required`, que hace esto solo y bien, no hardcodeen una url como destino de post login.
 - [entrega 5] No se pudo probar por falla de login y registración.
+- Entrega de promoción aprobada!
 
 ### Comentarios:
 
@@ -56,3 +58,4 @@
 ### Comentarios:
 
 - La suspensión automática está un poco agresiva quizás, con poquitos votos en contra ya se suspende y desaparece el post.
+- Entrega de promoción aprobada! Gracias por el extra de agregar fixtures :)
