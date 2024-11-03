@@ -4,7 +4,7 @@
 
 - [general] Está fallando la registración, no registra al usuario ni manda el mail, vuelve al form pero sin ningún mensaje de por qué.
 - [entrega 2] El flujo de páginas de registración no está mostrando los pasos de validación del mail que existen en el sitio. (esta corrección ya estaba en el primer feedback y en el segundo feedback)
-- [entrega 3] Al crear el club sería importante avisarle al usuario que queda pendiente de validar, si no parece que no funcionó porque no se lo ve creado. El usuario no va a poder adivinar que hay un proceso de validación y por eso no figura públicamente.
+- [entrega 3] Al crear el club sería importante avisarle al usuario que queda pendiente de validar, si no parece que no funcionó porque no se lo ve creado. El usuario no va a poder adivinar que hay un proceso de validación y por eso no figura públicamente. (el mensaje actual solo le dice que fue creado)
 
 ### Comentarios:
 
