@@ -19,9 +19,9 @@
 
 ### Correcciones pendientes:
 
-- [general] El usuario de admin que nos habían pasado ya no funciona, pide validar el mail pero no recibimos nunca un mail de validación.
+- [general, super urgente] No podemos loguearnos con ningún usuario al sitio (error 500), ni tampoco podemos registrarnos con usuarios nuevos (error 500), por lo que no pudimos chequear las correcciones y re-correcciones de las entregas 2, 3, y 5.
 - [entrega 2] Cuando una página requiere login y no estamos logueados, luego de llevarnos al login siempre nos lleva a la misma página de jugar, y no a la que quisimos entrar. Usen el decorador `@login_required`, que hace esto solo y bien, no hardcodeen una url como destino de post login.
-- [entrega 3] Qué son los puntos que se están mostrando actualmente? Porque probamos cargar predicciones para partidos futuros con usuarios nuevos, y ya tienen puntaje, lo que no hace tanto sentido. Y por los números, suena a que es la suma de los goles cargados en las predicciones.
+- [entrega 5] No se pudo probar por falla de login y registración.
 
 ### Comentarios:
 
@@ -35,25 +35,23 @@
 
 ### Correcciones pendientes:
 
-- [entrega 1] En la mayoría de los perfiles de usuario aún falta el nivel técnico. Es data que ayuda un poco más a imaginarnos a la persona concreta y cómo le va a resultar el uso del sitio.
+- [general] Para dejar el sitio listo, hay que sacar esas secciones fake que no tienen nada relacionado al sitio que están haciendo (Invoices, etc).
 - [entrega 2] El sitio no tiene una sección que podamos intentar abrir sin estar logueados y nos redirija al login automáticamente, luego volviendo automáticamente al terminar de loguearnos. El login siempre lleva a la misma url. Entonces por ejemplo si tenemos un bookmark de la sección de servicios, al intentar entrar nos pide login y después nos lleva a otro lado (dashboard general). El login te debería llevar luego a la página que quisiste entrar inicialmente. Si se les complica demasiado por cómo está pensado el frontend, avisen y lo charlamos.
-- [entrega 3] El flujo de estados de los posts tiene varias cosas que no son estados en la db. El post se guarda como "sin validar"? Luego se pasa a "validado" en la db? Y luego de "validado" se pasa a "posteado"? Suena a que todo eso no existe, y el post se crea directament en la db como posteado, pero están confundiendo páginas con estados, no?
-- [entrega 3] Los posts no podrían suspenderse de alguna manera sin ser borrados? Si la idea es tener algún tipo de moderación y/o denuncias (aunque no lleguen a programarlo), eso debería estar en el flujo de estados.
-- [entrega 4] Al postear una respuesta en un post, no debería llevarnos a la home sino de vuelta al post. Si no complica bastante mantener una conversación en el chat del post, ya que nos saca del post cada vez que escribimos algo (sería como si whatsapp cada vez que enviás un mensaje, te sacase de la conversación).
-- [entrega 4] La feature de servicios no estaba funcionando en el momento en que la probamos (sábado 12/10 a la tarde).
-- [entrega 4] La feature de eventos no estaba funcionando en el momento en que la probamos (sábado 12/10 a la tarde).
+- [entrega 4] Hasta donde vemos, parece que solo los administradores globales del sitio pueden cargar los servicios de cada edificio. Eso es algo que debería poder hacer el encargado del edificio desde la web misma, sin tener que ser staff del sitio (se puede usar el admin de django pero no debería ver todo lo demás ni requerir el permiso de staff, y si no se puede hacer un abm de servicios directamente para el encargado del edificio).
+- [entrega 5] El sitio no tiene un `DOMINIO_DEL_SITIO.com/robots.txt`. Encontramos que hay uno armado para el backend, pero las arañas de los buscadores no van a conocer la url interna del sitio de admin, sino que van a pegarle al dominio principal del sitio.
+- [entrega 5] El robots.txt del dominio interno apunta a un sitemap que no existe (lo más simple sería sacar esa linea).
 
 ### Comentarios:
 
-- Traten de no mezclar cosas fake con cosas del sitio en serio, como por ejemplo esa sección de Invoices con toda data de mentira. Dejen las features que andan solamente.
+- La descripción de los eventos no se ve en ninguna parte, convendría que no lo pidan, o que si lo piden lo muestren. Lo dejamos como comentario y no corrección pendiente porque no hace falta para aprobar la entrega.
+- La url de rebuild_index no está donde se pedía en la consigna de la entrega 5, tuvimos que buscarla a mano en el código ( `DOMINIO_DEL_SITIO.com/rebuild_index` vs  `DOMINIO_DEL_SITIO.com/comunicaciones/rebuild_index`).
 
 
 # Grupo 4 (descuentos):
 
 ### Correcciones pendientes:
 
-- [entrega 3] Los descuentos en estado publicado no pueden ser eliminados en algún caso sin pasar por suspensión o revisión? Ej: lo carga el dueño del local, y luego se arrepiente.
-- [entrega 3] Sería importante aclarar que la fecha del descuento es hasta cuándo es válido, probablemente muchos usuarios no van a saber qué significa la fecha así suelta (quizás alcanza con algo como un "válida hasta ...").
+- [entrega 3] Los descuentos en estado publicado no pueden ser eliminados en algún caso sin pasar por suspensión o revisión? Ej: lo carga el dueño del local, y luego se arrepiente. (flujo de estados)
 
 ### Comentarios:
 
