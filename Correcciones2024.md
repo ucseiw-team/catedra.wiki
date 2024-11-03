@@ -53,7 +53,7 @@
 
 ### Correcciones pendientes:
 
-- [entrega 3] Los descuentos en estado publicado no pueden ser eliminados en algún caso sin pasar por suspensión o revisión? Ej: lo carga el dueño del local, y luego se arrepiente. (flujo de estados)
+- [entrega 3] Los descuentos en estado publicado no pueden ser eliminados en algún caso sin pasar por suspensión o revisión? Ej: alguien lo carga y sin querer incluye data privada y lo quiere borrar. (flujo de estados)
 
 ### Comentarios:
 
