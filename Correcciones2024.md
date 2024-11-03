@@ -2,13 +2,9 @@
 
 ### Correcciones pendientes:
 
-- [entrega 2] Un usuario suspendido o registrado pero no verificado, no puede ser eliminado también? Y quiénes hacen las acciones de suspender, eliminar y reactivar? (admin/usuario/ambos/depende, etc) (esta corrección ya estaba en el primer feedback y no fue arreglada)
-- [entrega 2] Lo que agregaron como flujo extra del usuario con cuenta, no es realmente un flujo de estados. No le cambiamos nada a la fila del usuario en la db cuando se loguea o no se loguea, sigue siendo el mismo usuario en el mismo estado.
-- [entrega 2] El flujo de registración no contempla que el usuario pueda cargar datos incorrectos, y tampoco está mostrando los pasos de validación del mail que existen en el sitio. (esta corrección ya estaba en el primer feedback y no fue arreglada)
-- [entrega 3] Realmente es necesaria la complejidad de mover el turno de estado "reservado" a estado "en curso" y luego a "finalizado"? Quizás puede pasar de "reservado" directamente a "finalizado"? O tienen alguna feature que cambie o dependa de ese estado intermedio de "están jugando ahora"?
-- [entrega 3] Al crear el club sería importante avisarle al usuario que se creó pero está pendiente de validar, si no parece que no funcionó porque no se lo ve creado. El usuario no va a poder adivinar que anduvo bien.
-- [entrega 3] Algunas cosas de la UI están hechas en modo "programador" (ej: "")ene duchas: True"). El sitio debería estar hecho para usuarios finales, así que arreglen esos detalles (no hace falta nada muy fancy, con un "sí" en lugar de "True" ya estamos bien).
-- [entrega 4] Sería muy importante que el usuario pueda ver los horarios que tiene cargados para sus complejos. De lo contrario no tiene forma de saber si están dados de alta los turnos o no para que la gente pueda reservarlos.
+- [general] Está fallando la registración, no registra al usuario ni manda el mail, vuelve al form pero sin ningún mensaje de por qué.
+- [entrega 2] El flujo de páginas de registración no está mostrando los pasos de validación del mail que existen en el sitio. (esta corrección ya estaba en el primer feedback y en el segundo feedback)
+- [entrega 3] Al crear el club sería importante avisarle al usuario que queda pendiente de validar, si no parece que no funcionó porque no se lo ve creado. El usuario no va a poder adivinar que hay un proceso de validación y por eso no figura públicamente.
 
 ### Comentarios:
 
@@ -16,7 +12,7 @@
 - En la entrega 2, el flujo de páginas era solo de la registración y activación de usuarios, nos centramos solo en eso, no miramos el resto.
 - Por las dudas, le cambiamos la contraseña al usuario admin que nos pasaron para usar una más fácil de tipear :)
 - Quizás estaría bueno poder cargar todos los datos del complejo en la creación misma, no tener que esperar a editarlo después. Discutible.
-- En general parece un poco complicada la UI para permitir que gente se una a nuestros turnos, y enterarse de qué fue el resultado. Probablemente se pueda simplificar bastante si le dan unas vueltas de rosca más.
+- En general parece un poco complicada la UI para permitir que gente se una a nuestros turnos, y enterarse de qué fue el resultado. Probablemente se pueda simplificar bastante si le dan unas vueltas de rosca más. Lo mismo para el tema de los horarios disponibles de los complejos.
 
 
 # Grupo 2 (prode fútbol):
