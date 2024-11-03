@@ -23,7 +23,6 @@
 - [general, super urgente] No podemos loguearnos con ningún usuario al sitio (error 500), ni tampoco podemos registrarnos con usuarios nuevos (error 500), por lo que no pudimos chequear las correcciones y re-correcciones de las entregas 2 y 5.
 - [entrega 2] Cuando una página requiere login y no estamos logueados, luego de llevarnos al login siempre nos lleva a la misma página de jugar, y no a la que quisimos entrar. Usen el decorador `@login_required`, que hace esto solo y bien, no hardcodeen una url como destino de post login.
 - [entrega 5] No se pudo probar por falla de login y registración.
-- Entrega de promoción aprobada!
 
 ### Comentarios:
 
@@ -31,6 +30,7 @@
 - En los escenarios de uso traten de ser más concretos con la necesidad y los pasos para resolverla. Un buen ejemplo si quieren espiar, son los del grupo 3. Fíjense que los pasos son cosas como "hace click en tal sección", "crea una nueva publicación", etc, y no cosas más generales como "realiza un análisis mirando tales contenidos". No hace falta que modifiquen los que ya tienen, pero pueden tener esto en cuenta para el que faltaría agregar.
 - En la entrega 2, el flujo de páginas era solo de la registración y activación de usuarios, nos centramos solo en eso, no miramos el resto.
 - Bien ahí con lo del link para unirse a los grupos :)
+- Entrega de promoción aprobada!
 
 
 # Grupo 3 (grupos edificios):
