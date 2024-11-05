@@ -1,4 +1,4 @@
-Aclaración importante: cuando una pregunta tiene "[algo, algo más, otro más]", quiere decir que podríamos preguntar diferentes variantes de esta pregunta, no que se vayan a preguntar todas las cosas juntas.
+**Aclaración importante**: cuando una pregunta tiene "[algo, algo más, otro más]", quiere decir que podríamos preguntar diferentes variantes de esta pregunta, no que se vayan a preguntar todas las cosas juntas.
 
 
 ## 1.2. Justificación de proyecto
