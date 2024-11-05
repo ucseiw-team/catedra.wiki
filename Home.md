@@ -4,7 +4,7 @@
  * **[Grupo de discusión](https://groups.google.com/group/ucse-seia)** (para consultas, debates, etc.)
  * **[Libro](http://philip.greenspun.com/seia/)**
  * [Material extra](MaterialExtra)
- * [Preguntas teorias](https://github.com/ucseiw-team/catedra/wiki/PreguntasTeoria)
+ * [Preguntas teoría](https://github.com/ucseiw-team/catedra/wiki/PreguntasTeoria)
 
 # Curso 2024
 
