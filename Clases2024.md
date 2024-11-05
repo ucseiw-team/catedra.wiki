@@ -20,7 +20,6 @@
         - Requests y responses, partes
         - Falta de estado, mecanismos para lograrlo (cookies)
 - Intro tecnologías de front-end: HTML, CSS y JS
-    - jQuery básico
 - Enunciado Entrega 0
 
 ## Clase 2 - 06/08
@@ -31,7 +30,7 @@
 
 ## Clase 3 (expo, forms, deploys) 13/8
 
-- Exposición Entrega 1 (subida este día)
+- Exposición Entrega 1
 - Práctica:
     - Forms en HTML+Django
     - Deploys con Render+Django, manejo de contenido estático en Django
@@ -43,7 +42,7 @@
 - Práctica:
     - Templates en Django (herencia, includes, tags y filters)
     - Queries en Django (filters, orden, select relateds, update, filtros con Q, laziness)
-    - statics, linux
+    - Statics, Linux
 - Enunciado Entrega 3 
 
 ## Clase 5 - 27/08
