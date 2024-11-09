@@ -33,16 +33,13 @@
 
 ### Correcciones pendientes:
 
-- [general] Para dejar el sitio listo, hay que sacar esas secciones fake que no tienen nada relacionado al sitio que están haciendo (Invoices, etc).
-- [entrega 2] El sitio no tiene una sección que podamos intentar abrir sin estar logueados y nos redirija al login automáticamente, luego volviendo automáticamente al terminar de loguearnos. El login siempre lleva a la misma url. Entonces por ejemplo si tenemos un bookmark de la sección de servicios, al intentar entrar nos pide login y después nos lleva a otro lado (dashboard general). El login te debería llevar luego a la página que quisiste entrar inicialmente. Si se les complica demasiado por cómo está pensado el frontend, avisen y lo charlamos.
-- [entrega 4] Hasta donde vemos, parece que solo los administradores globales del sitio pueden cargar los servicios de cada edificio. Eso es algo que debería poder hacer el encargado del edificio desde la web misma, sin tener que ser staff del sitio (se puede usar el admin de django pero no debería ver todo lo demás ni requerir el permiso de staff, y si no se puede hacer un abm de servicios directamente para el encargado del edificio).
-- [entrega 5] El sitio no tiene un `DOMINIO_DEL_SITIO.com/robots.txt`. Encontramos que hay uno armado para el backend, pero las arañas de los buscadores no van a conocer la url interna del sitio de admin, sino que van a pegarle al dominio principal del sitio.
-- [entrega 5] El robots.txt del dominio interno apunta a un sitemap que no existe (lo más simple sería sacar esa linea).
+- ninguna! :)
 
 ### Comentarios:
 
 - La descripción de los eventos no se ve en ninguna parte, convendría que no lo pidan, o que si lo piden lo muestren. Lo dejamos como comentario y no corrección pendiente porque no hace falta para aprobar la entrega.
 - La url de rebuild_index no está donde se pedía en la consigna de la entrega 5, tuvimos que buscarla a mano en el código ( `DOMINIO_DEL_SITIO.com/rebuild_index` vs  `DOMINIO_DEL_SITIO.com/comunicaciones/rebuild_index`).
+- Ojo que si uno se loguea con el usuario admin del sitio, los servicios no se muestran. Aviso por si en vivo les piden ver algo y están logueados con ese usuario.
 
 
 # Grupo 4 (descuentos):
