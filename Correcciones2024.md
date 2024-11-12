@@ -33,7 +33,8 @@
 
 ### Correcciones pendientes:
 
-- ninguna! :)
+- Entregas de regularización: ninguna! :)
+- Entrega de promoción: la db no se está guardando en el volumen persistente que pedía la consigna, sino que es efímera por guardarse dentro del container.
 
 ### Comentarios:
 
