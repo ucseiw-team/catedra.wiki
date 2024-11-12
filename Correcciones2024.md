@@ -34,7 +34,7 @@
 ### Correcciones pendientes:
 
 - Entregas de regularización: ninguna! :)
-- Entrega de promoción: la db no se está guardando en el volumen persistente que pedía la consigna, sino que es efímera por guardarse dentro del container.
+- Entrega de promoción: el Dockerfile está escondido en un subdirectorio, por lo que no corren los comandos que la consigna pide en la raíz del repo (inicialmente figuraba como no entregada por esto, hoy lo vi de casualidad!). Y la db no se está guardando en el volumen persistente que pedía la consigna, sino que es efímera por guardarse dentro de otro directorio del container.
 
 ### Comentarios:
 
