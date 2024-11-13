@@ -33,14 +33,14 @@
 
 ### Correcciones pendientes:
 
-- Entregas de regularización: ninguna! :)
-- Entrega de promoción: el Dockerfile está escondido en un subdirectorio, por lo que no corren los comandos que la consigna pide en la raíz del repo (inicialmente figuraba como no entregada por esto, hoy lo vi de casualidad!). Y la db no se está guardando en el volumen persistente que pedía la consigna, sino que es efímera por guardarse dentro de otro directorio del container.
+- ninguna! :)
 
 ### Comentarios:
 
 - La descripción de los eventos no se ve en ninguna parte, convendría que no lo pidan, o que si lo piden lo muestren. Lo dejamos como comentario y no corrección pendiente porque no hace falta para aprobar la entrega.
 - La url de rebuild_index no está donde se pedía en la consigna de la entrega 5, tuvimos que buscarla a mano en el código ( `DOMINIO_DEL_SITIO.com/rebuild_index` vs  `DOMINIO_DEL_SITIO.com/comunicaciones/rebuild_index`).
 - Ojo que si uno se loguea con el usuario admin del sitio, los servicios no se muestran. Aviso por si en vivo les piden ver algo y están logueados con ese usuario.
+- Entrega de promoción aprobada!
 
 
 # Grupo 4 (descuentos):
