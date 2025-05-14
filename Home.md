@@ -1,6 +1,6 @@
 # Ingeniería Web - UCSE DAR
 
- * **[Slides](https://drive.google.com/drive/folders/1f2Aqgn3UceAE-fZOUwiwC7LCVkllZEsX?usp=sharing)** (se van a ir completando a medida que se dan)
+ * **[Slides](https://drive.google.com/drive/folders/1f2Aqgn3UceAE-fZOUwiwC7LCVkllZEsX?usp=sharing)**
  * **[Grupo de discusión](https://groups.google.com/group/ucse-seia)** (para consultas, debates, etc.)
  * **[Libro](http://philip.greenspun.com/seia/)**
  * [Material extra](MaterialExtra)
