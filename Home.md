@@ -2,7 +2,6 @@
 
  * **[Slides](https://drive.google.com/drive/folders/1f2Aqgn3UceAE-fZOUwiwC7LCVkllZEsX?usp=sharing)**
  * **[Grupo de discusión](https://groups.google.com/group/ucse-seia)** (para consultas, debates, etc.)
- * [Material extra](MaterialExtra)
  * [Preguntas teoría](https://github.com/ucseiw-team/catedra/wiki/PreguntasTeoria)
 
 # Curso 2024
@@ -44,3 +43,5 @@
  * [Detalle de grupos](Grupos2020)
 
 **[Libro](http://philip.greenspun.com/seia/)** original con el que se dieron las primeras versiones de la materia.
+
+[Material extra](MaterialExtra)
