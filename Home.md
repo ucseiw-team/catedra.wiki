@@ -6,6 +6,13 @@
  * [Material extra](MaterialExtra)
  * [Preguntas teoría](https://github.com/ucseiw-team/catedra/wiki/PreguntasTeoria)
 
+# Curso 2025
+
+ * [Calendario de clases y temas](https://github.com/ucseiw-team/catedra/wiki/Clases2025) (se actualiza en cada clase)
+ * Entregas: [Enunciados](Entregas2025), [Correcciones](Correcciones2025) (pendiente)
+ * [Detalle de grupos](Grupos2025) (pendiente)
+ * Ejemplo de Django dado en clases: [repo](https://github.com/ucseiw-team/ejemplo_django_2025) (pendiente)
+
 # Curso 2024
 
  * [Calendario de clases y temas](https://github.com/ucseiw-team/catedra/wiki/Clases2024) (se actualiza en cada clase)
