@@ -17,3 +17,4 @@ Condiciones de promoción:
 | Enunciado          | Requerido para | Fecha enunciado | Fecha de entrega | Fecha de feedback | Fecha de re-entrega   | Método de entrega |
 |--------------------|----------------|-----------------|------------------|-------------------|-----------------------|-------------------|
 |  [[2025-Entrega0]] | Regularizar    | 29/07           | 05/08            | --                | --                    | Grupo de la asignatura                                                  |
+|  [[2025-Entrega1]] | Regularizar    | 05/08           | 12/08            | --                | --                    | Wiki del grupo en URL `/Entrega1`                                       |
