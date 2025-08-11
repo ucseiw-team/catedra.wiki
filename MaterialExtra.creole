@@ -41,7 +41,7 @@
 * Enlace al administrador de paquetes de NuGet: http://www.nuget.org/packages/EntityFramework/
 * Mini tutorial WEB API NET: https://docs.microsoft.com/es-es/aspnet/web-api/overview/getting-started-with-aspnet-web-api/tutorial-your-first-web-api
 * Seguridad en WEB API: https://enmilocalfunciona.io/construyendo-una-web-api-rest-segura-con-json-web-token-en-net-parte-ii/
-* Instrucciones para poner en producción django en Render.com: https://blog.fisadev.com/posts/how-to-deploy-a-django-app-in-rendercom-free-tier/
+* Instrucciones actualizadas para poner en producción django en Render.com: https://blog.fisadev.com/posts/how-to-deploy-a-django-app-in-rendercom-free-tier-with-uv/
 * (viejo, de cuando usábamos Heroku) Instrucciones para poner en producción django en Heroku: https://github.com/fisadev/docs/blob/master/django_heroku.rst
 * Instrucciones para utilizar Haystack con Django, incluyendo deploy a Heroku: https://github.com/fisadev/docs/blob/master/django_haystack.rst
 * Que es HTTP y que diferencias hay entre HTTP1.x y HTTP2:
