@@ -49,4 +49,4 @@
 
 # Grupo 10 (comedores comunitarios):
 
-- ❗ Entrega 1 no realizada! Tampoco podemos acceder al repo que nos pasaron, quizás falta que nos den acceso?
+- ⌛ Entrega 1 entregada, pendiente de corrección por los profes.
