@@ -8,7 +8,7 @@
 |  6  | Maidana Ignacio, Gareis Alejandro, Hubeli Kevin | Portal de información sobre carreras universitarias | Tecnología | [repo](https://github.com/KevinHubeli/IngWebTp.git) |  |
 |  7  | Fornari Francisco, Gigon Juan Manuel, Pluda Agustín | Sitio informativo sobre parroquias | Tecnología | [repo](https://github.com/PanchoFJF/UCSE-2025-IW-TP-G7-Fornari_Gigon_Pluda) |  |
 |  8  | Luisina Cravero, Giuliana Pastore, Guillermina Tagliavini | Herramienta de bullet journal digital | Tecnología | [repo](https://github.com/GuiiTaglia/TP-IngWeb-2025.git) |  |
-|  9  | Andermatten Santiago, Beraudo Emanuel, Wasilewki Ramiro | Plataforma de estudio en línea | Tecnología | [repo](https://github.com/SantiAnder/TP-Ingenieria-WEB.git) |  |
+|  9  | Andermatten Santiago, Beraudo Emanuel, Wasilewki Ramiro | Plataforma de pomodoro y concentración en línea | Tecnología | [repo](https://github.com/SantiAnder/TP-Ingenieria-WEB.git) |  |
 | 10  | Saliva Gonzalo, Apoca Zacarias, Caluva Gonzalo | Portal para comedores comunitarios | Tecnología | [repo](https://github.com/GonzaSaliva/IngenieriaWeb-Grupo11) |  |
 
 
