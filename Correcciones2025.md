@@ -19,7 +19,7 @@
 
 # Grupo 4 (acompañantes de viaje):
 
-- ❗ Entrega 1 no realizada! Tampoco podemos acceder al repo que nos pasaron, quizás falta que nos den acceso?
+- ❗ Entrega 1 no realizada! La url de la wiki pedida para la entrega no existe.
 
 
 # Grupo 5 (feedback negocios):
