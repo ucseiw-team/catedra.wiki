@@ -5,7 +5,7 @@
 
 # Grupo 2 (eventos nocturnos):
 
-- ❗ Entrega 1 no realizada! La entrega se realiza en la wiki, no en un doc.
+- ⌛ Entrega 1 entregada, pendiente de corrección por los profes.
 
 
 # Grupo 3 (adopción animales):
