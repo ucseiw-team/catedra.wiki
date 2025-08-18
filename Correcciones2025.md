@@ -19,7 +19,7 @@
 
 # Grupo 4 (acompañantes de viaje):
 
-- ❗ Entrega 1 no realizada! La url de la wiki pedida para la entrega no existe.
+- ⌛ Entrega 1 entregada (⚠ fuera de término), pendiente de corrección por los profes.
 
 
 # Grupo 5 (feedback negocios):
