@@ -9,6 +9,6 @@
 |  7  | Fornari Francisco, Gigon Juan Manuel, Pluda Agustín | Sitio informativo sobre parroquias | Tecnología | [repo](https://github.com/PanchoFJF/UCSE-2025-IW-TP-G7-Fornari_Gigon_Pluda) | [Web](https://parroquia-ingweb.onrender.com/)  |
 |  8  | Luisina Cravero, Giuliana Pastore, Guillermina Tagliavini | Herramienta de bullet journal digital | Tecnología | [repo](https://github.com/GuiiTaglia/TP-IngWeb-2025.git) | [Web](https://tp-ingweb-2025.onrender.com/) |
 |  9  | Andermatten Santiago, Beraudo Emanuel, Wasilewki Ramiro | Plataforma de pomodoro y concentración en línea | Tecnología | [repo](https://github.com/SantiAnder/TP-Ingenieria-WEB.git) | [Web](https://study-project-zcfo.onrender.com/) |
-| 10  | Saliva Gonzalo, Apoca Zacarias, Caluva Gonzalo | Portal para comedores comunitarios | Tecnología | [repo](https://github.com/GonzaSaliva/IngenieriaWeb-Grupo11) |  |
+| 10  | Saliva Gonzalo, Apoca Zacarias, Caluva Gonzalo | Portal para comedores comunitarios | Tecnología | [repo](https://github.com/zaka6423/IngenieriaWeb-Grupo11) | [Web](https://comedorescomunitarios.onrender.com/) |
 
 
