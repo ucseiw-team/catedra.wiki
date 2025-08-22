@@ -94,7 +94,7 @@
 
 - ⌛ Entrega 2 pendiente de corrección por los profes.
 
-### Comentarios:
+### Correcciones pendientes:
 
 - [Entrega 1] "imprecisión (en modelos mecánicos)": super discutible eh! La precisión de cualquier reloj normal seguramente sobra para usarlo de pomodoro, no? No se están midiendo cosas como "milisegundos de estudio".
 - [Entrega 1] Casi seguro les falta una clase de usuario "administrador del sitio", que se encarga de las tareas más técnicas.
