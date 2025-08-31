@@ -16,7 +16,7 @@ Condiciones de promoción:
 
 | Enunciado          | Requerido para | Fecha enunciado | Fecha de entrega | Fecha de feedback | Fecha de re-entrega   | Método de entrega |
 |--------------------|----------------|-----------------|------------------|-------------------|-----------------------|-------------------|
-|  [[2025-Entrega0]] | Regularizar    | 29/07           | 05/08            | 22/08             | 30/08                 | Grupo de la asignatura                                                  |
-|  [[2025-Entrega1]] | Regularizar    | 05/08           | 12/08            | --                | --                    | Wiki del grupo en URL `/Entrega1`                                       |
+|  [[2025-Entrega0]] | Regularizar    | 29/07           | 05/08            | N/A               | N/A                   | Grupo de la asignatura                                                  |
+|  [[2025-Entrega1]] | Regularizar    | 05/08           | 12/08            | 22/08             | 30/08                 | Wiki del grupo en URL `/Entrega1`                                       |
 |  [[2024-Entrega2]] | Regularizar    | 12/08           | 19/08            | --                | --                    | Servidor del grupo, wiki del grupo en URL `/Entrega2` y repo del grupo  |
 |  [[2025-Entrega3]] | Regularizar    | 19/08           | 02/09            | --                | --                    | Servidor del grupo y repo del grupo                                     |
