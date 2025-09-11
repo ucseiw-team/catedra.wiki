@@ -23,7 +23,7 @@
 
 ### Correcciones pendientes:
 
-- [Entrega 2] La página "Usuario no activado" es una página en el sitio? Si el usuario literalmente no está entrando al link, cómo puede el sitio estar mostrándole algo? Suena a que mezclaron estados con páginas. Y de la misma forma, hay una página de "usuario activo"? O es también mezcla de estados con páginas?
+- Ninguna! :D
 
 
 # Grupo 4 (acompañantes de viaje)
