@@ -89,14 +89,8 @@
 
 ### Correcciones pendientes:
 
-- [Entrega 1] Los donantes y los voluntarios, a nivel sitio, no son la misma clase de usuarios con los mismos permisos, features y secciones disponibles?
-- [Entrega 1] Casi seguro les falta una clase de usuario "administrador del sitio", que se encarga de las tareas más técnicas.
-- [Entrega 1] Faltarían algunos datos importantes en los perfiles de usuarios. Sobre todo no deberían faltar la edad, actividad, nivel de conocimientos técnicos, motivación por la cual entra al sitio, y si accede principalmente desde mobile o desktop.
-- [Entrega 1] En el primer escenario de uso hablan de un sistema que calcula insumos para las comidas. Es una feature que planean agregar al sitio? Es un problema bastante complejo, y no se si tiene mucho sentido abarcarlo. Suena a que mejor sería reemplazar ese escenario de uso, por otro super importante que no mencionaron: el escenario del comedor queriendo publicar una necesidad para conseguir ayuda o donaciones.
-- [Entrega 1] En los pasos de los escenarios de uso están dando muy poco detalle de cómo se logra resolver la necesidad, con pasos como "Contactar organizador": cómo se lo contacta? el sitio muestra un teléfono y lo llamamos? o le mando un mensaje por el sitio? otra cosa? etc. Agreguen un cachín más de detalle para que se entienda qué se hace en el sitio. Si quieren un buen ejemplo como para pulirlos, el grupo de las mascotas en adopción lo hizo muy bien [en los dos primeros](https://github.com/casuico/Ingenieria_Web/wiki/Entrega1).
-- [Entrega 2] No se encontraron los diagramas de flujo de estados y de flujo de páginas en la url pedida de la wiki, no están entregados.
-- [Entrega 2] No funciona la registración de usuarios.
+- [Entrega 2] El diagrama de flujo de páginas no se un diagrama de flujo de páginas como charlamos y vimos en clases. Revisen un poco cómo los hicimos en clases para acomodarlo.
+- [Entrega 2] En el flujo de estados también están mezclando cosas que no son transiciones de estados: login y logout. Sacando esas flechas, lo demás estaría.
 - [Entrega 2] El sitio no requiere ningún tipo de validación a la hora de registrarse y loguearse (no valida mail ni autentica con redes sociales), lo que es muy inseguro. Por ejemplo, yo me podría registrar con el mail de otra persona y postear como si fuese esa persona sin ningún problema. Como mínimo debería validar el mail.
-- [Entrega 2] Ese mismo proceso de validación, una vez agregado, debería también quedar reflejado en el flujo de estados (probablemente sumen un estado nuevo "pendiente de activar", etc).
-- [Entrega 2] Estando logueados como admins, no vemos ningún link a la sección de administración. No tiene que depender de que el usuario adivine la url, tiene que estar accesible desde el sitio.
-- [Entrega 2] Los usuarios que nos dieron tampoco nos dejan entrar a la sección de administración.
+- [Entrega 2] Estando logueados como admins (con los usuarios que ustedes nos pasaron), no vemos ningún link a la sección de administración. No tiene que depender de que el usuario adivine la url, tiene que estar accesible desde el sitio.
+- [Entrega 2] Los usuarios que nos dieron tampoco nos dejan entrar a la sección de administración. Seguros de que nos dieron usuarios admins?
