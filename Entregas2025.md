@@ -20,3 +20,4 @@ Condiciones de promoción:
 |  [[2025-Entrega1]] | Regularizar    | 05/08           | 12/08            | 22/08             | 30/08                 | Wiki del grupo en URL `/Entrega1`                                       |
 |  [[2025-Entrega2]] | Regularizar    | 12/08           | 19/08            | 31/08             | 09/09 + 19/09 (extra) | Servidor del grupo, wiki del grupo en URL `/Entrega2` y repo del grupo  |
 |  [[2025-Entrega3]] | Regularizar    | 19/08           | 02/09            | --                | --                    | Servidor del grupo y repo del grupo                                     |
+|  [[2025-Entrega4]] | Regularizar    | 16/09           | 30/09            | --                | --                    | Servidor del grupo y repo del grupo                                     |
