@@ -31,7 +31,8 @@ No es necesario que la estética del sitio esté muy desarrollada, pero sí que 
 - Que se pueda contactar al dueño de la mascota (mail o teléfono).
 - Que se pueda marcar como adoptada una mascota de forma fácil.
 - Que las organizaciones se puedan registrar e indicar que son una entidad, y entonces las mascotas de esa entidad tienen un 
-  indicador en la UI de que son de una organización.
+  indicador en la UI de que son de una organización (el alta se puede hacer desde el admin).
+- Poder editar tu propio perfil, y poder ver los perfiles de otros usuarios con la lista de sus mascotas en adopción.
 
 ### Grupo 4
 
