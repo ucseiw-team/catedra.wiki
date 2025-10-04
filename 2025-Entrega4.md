@@ -36,7 +36,7 @@ No es necesario que la estética del sitio esté muy desarrollada, pero sí que 
 
 ### Grupo 4
 
-- Flujo completo de solicitar unirse a un viaje, y ser aceptado o rechazazdo.
+- Flujo completo de solicitar unirse a un viaje, y ser aceptado o rechazado.
 - Notificaciones de solicitud y aceptación/rechazo por mail.
 - Flujo de marcar un viaje como finalizado.
 - Foto guardada por viaje, tomando por default la del auto del usuario, pero pudiendo subir otra.
