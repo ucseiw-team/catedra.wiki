@@ -63,7 +63,7 @@
 
 ### Comentarios:
 
-- Al intentar entrar a una sección que requiera login y loguearse con redes sociales, el redirect no lleva luego a la página que uno estaba intentando acceder. No es un error grave porque en el caso de la autenticación por mail+password funciona bien, pero estaría bueno que lo arreglen.
+Ninguno.
 
 
 # Grupo 5 (feedback negocios)
