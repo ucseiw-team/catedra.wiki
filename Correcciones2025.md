@@ -59,7 +59,7 @@
 - [Entrega 4] Al rechazar un viaje, el usuario a quien rechazamos no se entera y su pedido queda eternamente en espera.
 - [Entrega 4] Al aceptar o rechazar un viaje, no se está enviando notificación al usuario por mail.
 - [Entrega 4] Hay condiciones en las que quedamos en un bucle infinito de notificación que siempre vuelve a aparecer al ingresar, por más que es algo ya resuelto (por ejemplo, un viaje rechazado).
-- [Entrega 4] Falta la feature de subir foto del viaje.
+- [Entrega 4] Al subir la foto del viaje, no se está tomando como default la foto subida en la feature de la entrega 3 (que falta implementar).
 
 ### Comentarios:
 
