@@ -93,11 +93,11 @@ Ninguno.
 
 ### Correcciones pendientes:
 
-- [Global] El sitio está caído en este momento, por lo que no pudimos corregir mucho de las entregas.
-- [Entrega 3] Los usuarios no pueden cargar actividades de las parroquias como quedamos en la consigna, pero vemos que sí pueden cargar noticias. Recuerden que si preferían hacer algo diferente a lo que acordamos, hay que charlarlo y volver a acordar otra cosa.
-- [Entrega 3] No se puede filtrar la lista de actividades.
-- [Entrega 3] No se puede entrar a ver el detalle de una actividad.
-- [Entrega 4] Al crearse noticias de una parroquia a la que estamos subscriptos, no llega el mail de notificación (llegamos a probarlo antes de que se caiga).
+- [Entrega 3] Los botones de edición y eliminación de actividades no están funcionando. No fueron pedidos, pero si están sería importante funcionen, si no por ahora sería mejor no mostrarlos.
+
+### Comentarios:
+
+- Vimos que tienen el envío de mails deshabilitado y nos avisaron por el grupo, revisamos las features relacionadas a eso en el código.
 
 
 # Grupo 8 (bullet journal)
