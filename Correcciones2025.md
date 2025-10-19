@@ -37,11 +37,7 @@
 
 ### Correcciones pendientes:
 
-- [Entrega 3] La carga de mascotas está fallando con un error.
-- [Entrega 4] Marcar mascotas como adoptadas y no adoptadas falla con un error.
-- [Entrega 4] Falta la feature de registrarse o identificarse como entidad.
-- [Entrega 4] No se puede editar el perfil. El botón de editar no hace nada.
-- [Entrega 4] En el perfil tendría sentido mostrar las mascotas de forma más similar a como se ven en la home. Piensen en cosas como instagram, twitter, etc, que al entrar al perfil de alguien, uno ve su contenido publicado.
+- [Entrega 4] En el perfil siempre aparece el botón de editar, por más que estemos viendo un perfil de otro usuario.
 
 ### Comentarios:
 
