@@ -86,7 +86,7 @@ Ninguno.
 - [Entrega 3] La carga manual de la carrera no funciona, luego de cargar materias, la UI no nos deja guardarla de ninguna forma.
 - [Entrega 3] No funciona la edición de materias y correlativas (dispara un error).
 - [Entrega 3] Al entrar a secciones, no hay forma de volver a la home (aparte del botón "atrás" del navegador).
-- [Entrega 4] No existe la feature de compartir link para clonar carrera (recuerden que no era exportar un archivo, sino compartir un link. Igualmente el exportar que tienen, siempre exporta una planilla predeterminada fija, no la carrera del usuario).
+- [Entrega 4] La feature de compartir link para clonar carrera falla a la hora de importar la carrera, con un error que nos dice que "Error al cargar la carrera", "Error al importar carrera".
 
 
 # Grupo 7 (info parroquias)
