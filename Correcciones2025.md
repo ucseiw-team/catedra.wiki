@@ -50,16 +50,11 @@
 
 ### Correcciones pendientes:
 
-- [Entrega 2] La sección de administración de usuarios para los admins no permite crear, modificar y eliminar usuarios. La creación podría quedar fuera, pero lo demás es necesario para poder moderar el sitio (ej: eliminar un usuario que es un bot posteando publicidad, o cambiarle el estado a un usuario para suspenderlo, etc).
-- [Entrega 3] No se encuentra la feature de poder darse de alta como conductor incluyendo alguna imagen.
-- [Entrega 4] Al rechazar un viaje, el usuario a quien rechazamos no se entera y su pedido queda eternamente en espera.
-- [Entrega 4] Al aceptar o rechazar un viaje, no se está enviando notificación al usuario por mail.
-- [Entrega 4] Hay condiciones en las que quedamos en un bucle infinito de notificación que siempre vuelve a aparecer al ingresar, por más que es algo ya resuelto (por ejemplo, un viaje rechazado).
-- [Entrega 4] Al subir la foto del viaje, no se está tomando como default la foto subida en el viaje anterior.
+- Ninguna (falta corregir la entrega 5)
 
 ### Comentarios:
 
-Ninguno.
+- La creación de viajes de carga de mercadería está fallando, pero como es algo extra que no les pedimos, no les afecta al estado de entrega aprobada/no aprobada.
 
 
 # Grupo 5 (feedback negocios)
