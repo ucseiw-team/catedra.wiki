@@ -22,3 +22,4 @@ Condiciones de promoción:
 |  [[2025-Entrega3]] | Regularizar    | 19/08           | 02/09            | 27/09             | 07/10                 | Servidor del grupo y repo del grupo                                     |
 |  [[2025-Entrega4]] | Regularizar    | 16/09           | 30/09            | --                | --                    | Servidor del grupo y repo del grupo                                     |
 |  [[2025-Entrega5]] | Regularizar    | 27/09           | 07/10            | --                | --                    | Servidor del grupo y repo del grupo                                     |
+|  [[2025-Entrega6]] | Promocionar    | 21/10           | 28/10            | --                | --                    | Repo del grupo                                                          |
