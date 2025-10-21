@@ -110,7 +110,6 @@ Ninguno.
 
 - [Global] Recuerden que el sitio se tiene que ver relativamente razonable. No les pedimos ser diseñadores y que se vea super bien, pero el estilo de la UI tiene que ser usable, no un html pelado sin estilos. El login y registro todavía están pelados.
 - [Entrega 4] No hay nada que te alerte de que termina el tiempo del pomodoro, si no estás mirando la pantalla no te das cuenta y comienza el nuevo contador. Sería importante al menos un "ping" auditivo.
-- [Entrega 4] No logramos que se reproduzca música por Spotify incluso teniendo cuenta premium y la app de celular abierta.
 
 # Grupo 10 (comedores comunitarios)
 
