@@ -26,10 +26,6 @@
 ### Correcciones pendientes:
 
 - [Global] La registración con usuario dentro del sitio (no login por redes sociales) está fallando con un error 500.
-- [Entrega 3] Falta la feature de carga de eventos (o al menos no pudimos verla con los usuarios que tenemos).
-- [Entrega 3] Los filtros no funcionan (nunca devuelven resultados).
-- [Entrega 4] El límite de tickets por cuenta no funciona bien, porque permite que uno haga todas las compras que quiera.
-- [Entrega 4] No encontramos feature de agregar o quitar entradas disponibles (editar desde el admin no podría ser, porque es riesgoso de que mientras se esté editando se compren más, y queda desfasado el número al guardar).
 
 ### Comentarios:
 
