@@ -126,13 +126,11 @@
 ### Correcciones pendientes:
 
 - [Global] Quedó un poco molesto lo de tener que volver siempre al inicio y scrollear para encontrar el link para ir a la lista de comedores. Suena a que debería ser un link listado en las secciones de arriba, es lo principal del sitio, no?
-- [Global] Nos dejaron de funcionar las credenciales de admin que nos habían dado, y las necesitamos para varias de las correcciones.
 - [Entrega 4] Entrar a la sección de comedores favoritos hace crashear el sitio con un error 500.
 - [Entrega 4] Es posible cargar necesidades para cualquier comedor, incluyendo los de los que no somos dueños.
 - [Entrega 4] Al cargar una necesidad, hay un campo Tipo de Publicación que muestra opciones sin sentido.
 - [Entrega 4] Entrar a la sección de mis donaciones hace crashear el sitio con un error 500.
 - [Entrega 4] Al realizar la donación, no llega el mail con la notificación al dueño del comedor.
-- [Entrega 5] No pudimos probar la búsqueda de texto completo porque la url https://comedorescomunitarios.onrender.com/rebuild_index/ requiere permisos de admin y los usuarios admins que nos habían dado ya no funcionan.
 
 ### Comentarios:
 
