@@ -87,7 +87,7 @@
 
 ### Correcciones pendientes:
 
-- [Entrega 3] Los botones de edición y eliminación de actividades no están funcionando. No fueron pedidos, pero si están sería importante funcionen, si no por ahora sería mejor no mostrarlos.
+- Ninguna! Felicitaciones!!
 
 ### Comentarios:
 
