@@ -87,7 +87,8 @@
 
 ### Correcciones pendientes:
 
-- Ninguna! Felicitaciones!!
+- Ninguna para regularizar! Felicitaciones!!
+- [Entrega 6, promoción] La base de datos no se está guardando en el path definido para el volumen persistente, con lo que se destruye cuando se borra el contenedor.
 
 ### Comentarios:
 
