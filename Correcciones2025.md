@@ -74,13 +74,9 @@
 
 ### Correcciones pendientes:
 
-- [Entrega 3] La carga manual de correlativas falla con un error.
-- [Entrega 3] La carga manual de la carrera no funciona, luego de cargar materias, la UI no nos deja guardarla de ninguna forma.
-- [Entrega 3] No funciona la edición de materias y correlativas (dispara un error).
-- [Entrega 3] Al entrar a secciones, no hay forma de volver a la home (aparte del botón "atrás" del navegador).
 - [Entrega 4] La feature de compartir link para clonar carrera falla a la hora de importar la carrera, con un error que nos dice que "Error al cargar la carrera", "Error al importar carrera".
-- [Entrega 5] No se pueden rebuildear los indexes con la URL pedida: https://ing-web-tp.vercel.app/rebuild_index (tira un 404)
-- [Entrega 5] No se retorna el robots.txt en la URL que corresponde: https://ing-web-tp.vercel.app/robots.txt
+- [Entrega 5] La búsqueda de texto completo no está haciendo nada (probamos escribir y apretar enter, en la sección de correlativas).
+- [Entrega 6, promoción] La base de datos no se está guardando en el path definido para el volumen persistente. Vemos que están apuntando a una db externa en vez, que estaría re bien en el mundo real, pero en la consigna pedíamos que se haga en el directorio del volumen para evaluar si saben usar volúmenes en docker. Si quieren guardar otro tipo de dato en el volumen, también sería posible, pero nos tienen que explicar qué guardan y dónde mirarlo dentro de la web para probarlo.
 
 
 # Grupo 7 (info parroquias)
