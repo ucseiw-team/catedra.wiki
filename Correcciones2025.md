@@ -37,7 +37,8 @@
 
 ### Correcciones pendientes:
 
-- Ninguna! Felicitaciones!!
+- Entregas de regularización: Ninguna! Felicitaciones!!
+- Entrega de promoción: corrección no pedida hasta ahora.
 
 ### Comentarios:
 
@@ -61,7 +62,8 @@
 
 ### Correcciones pendientes:
 
-- Ninguna! Felicitaciones!!
+- Entregas de regularización: Ninguna! Felicitaciones!!
+- Entrega de promoción: corrección no pedida hasta ahora.
 
 ### Comentarios:
 
@@ -74,17 +76,16 @@
 
 ### Correcciones pendientes:
 
-- [Entrega 4] La feature de compartir link para clonar carrera falla a la hora de importar la carrera, con un error que nos dice que "Error al cargar la carrera", "Error al importar carrera".
-- [Entrega 5] La búsqueda de texto completo no está haciendo nada (probamos escribir y apretar enter, en la sección de correlativas).
-- [Entrega 6, promoción] La base de datos no se está guardando en el path definido para el volumen persistente. Vemos que están apuntando a una db externa en vez, que estaría re bien en el mundo real, pero en la consigna pedíamos que se haga en el directorio del volumen para evaluar si saben usar volúmenes en docker. Si quieren guardar otro tipo de dato en el volumen, también sería posible, pero nos tienen que explicar qué guardan y dónde mirarlo dentro de la web para probarlo.
-
+- [Entrega 4] La feature de compartir link para clonar carrera falla a la hora de generar el link para compartir, con lo que no pudimos probar el siguiente paso: https://youtu.be/7Ayofc8Dsgo
+- [Entrega 5] No encontramos búsqueda de texto completo real dentro del sitio. Solo un filtro de strings en el frontend dentro de la sección de correlativas. La consigna de esta entrega es utilizar un motor de búsqueda de texto completo, que no es lo mismo (no es que los filtros en el front no sirvan, hay features donde es la herramienta ideal, pero piensen por ejemplo que con filtros en el frontend no se pueden resolver problemas como "buscar entre los tweets de twitter", o "buscar por texto entre todos los posts de reddit", etc. En esta entrega queremos evaluar que saben usar motores de full text search, por eso pedimos eso en la consigna, así que hacer filtros de strings en el front no es lo pedido).
+- Entrega de promoción: Ninguna! Felicitaciones!!
 
 # Grupo 7 (info parroquias)
 
 ### Correcciones pendientes:
 
-- Ninguna para regularizar! Felicitaciones!!
-- [Entrega 6, promoción] La base de datos no se está guardando en el path definido para el volumen persistente, con lo que se destruye cuando se borra el contenedor.
+- Entregas de regularización: Ninguna! Felicitaciones!!
+- Entrega de promoción: La base de datos no se está guardando en el path definido para el volumen persistente, con lo que se destruye cuando se borra el contenedor.
 
 ### Comentarios:
 
