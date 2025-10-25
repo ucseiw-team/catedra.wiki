@@ -61,7 +61,6 @@
 
 - Tuvimos que aprender un poco de Convex para validar que la búsqueda era de texto completo :)
 - En la versión mobile se rompió visualmente bastante la feature de entrar a ver un post y comentar, el form queda super chiquito a un costado y quedan escondidos los botones y el texto, etc.
-- Por las dudas, ya no deja postear feedback anónimo, solo comentarios a feedback existente. Es intencional?
 
 
 # Grupo 6 (carreras universitarias)
