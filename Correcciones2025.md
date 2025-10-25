@@ -85,7 +85,7 @@
 ### Correcciones pendientes:
 
 - Entregas de regularización: Ninguna! Felicitaciones!!
-- Entrega de promoción: La base de datos no se está guardando en el path definido para el volumen persistente, con lo que se destruye cuando se borra el contenedor.
+- Entrega de promoción: Ninguna! Felicitaciones!!
 
 ### Comentarios:
 
