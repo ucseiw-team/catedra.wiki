@@ -2,10 +2,7 @@
 
 ### Correcciones pendientes:
 
-- [Entrega 4] El usuario escuela que nos pasaron no funciona, con lo que no pudimos re-corregir los demás items.
-- [Entrega 4] No se está pudiendo cargar el pin de la posición de la escuela (para poder por ejemplo especificar posición precisa de escuelas que no tienen una dirección dentro de una ciudad, cuando están en la ruta, rurales, etc).
-- [Entrega 4] El filtro de cercanía no está funcionando para escuelas donde no se especifique desde el admin sus coordenadas.
-- [Entrega 4] No se pueden cargar fotos para el apartado de fotos del detalle.
+- Entregas de regularización: Ninguna! Felicitaciones!!
 - Entrega de promoción: corrección no pedida hasta ahora.
 
 
