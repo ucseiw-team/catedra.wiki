@@ -45,8 +45,7 @@
 ### Correcciones pendientes:
 
 - [Global] El repo que nos dieron no tiene el código del sitio, que es necesario para validar que lo hayan hecho ustedes (historia de commits) y para chequear cómo hicieron algunas features (por ejemplo que la búsqueda de texto sea realmente con un motor de búsqueda de texto completo, y no solo SQL o filtros de strings en el frontend).
-- [Entrega 5] No se retorna el robots.txt en la URL que corresponde: https://donde-estudiar.onrender.com/robots.txt
-- [Entrega 5] No se encontró un mecanismo de búsqueda de texto completo, solo un campo de filtros de texto que no tenemos forma de validar porque no nos están permitiendo ver el código del sitio.
+- [Entrega 5] No tenemos forma de validar si la búsqueda es con un motor de búsqueda de texto completo porque no nos están permitiendo ver el código del sitio.
 - Entrega de promoción: corrección no pedida hasta ahora.
 
 ### Comentarios:
