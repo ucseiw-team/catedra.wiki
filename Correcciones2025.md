@@ -2,17 +2,11 @@
 
 ### Correcciones pendientes:
 
-- [Global] La registración en el sitio sigue fallando con un error 500 impidiendo muchas de las correcciones! Esto es super urgente.
-- [Global] El sitio está casi completamente vacío. Recuerden que tiene que haber data con sentido para que podamos usarlo y probar.
-- [Entrega 2] El flujo de estados de usuarios está bastante incompleto. No se pueden eliminar usuarios? No se podrían banear o suspender de alguna forma también?
-- [Entrega 2] (corrección vieja que no podemos validar porque la registración está fallando) El sitio envía un mail de validación de cuenta, pero igual nos loguea sin haberla validado, lo que es muy inseguro. Por ejemplo, yo me podría registrar con el mail de otra persona y postear como si fuese esa persona sin ningún problema. Como mínimo debería validar el mail.
-- [Entrega 3] Las imágenes se están borrando con cada reinicio del servidor, seguramente las están guardando en el servidor (que es efímero) y no en un storage persistente.
+- [Entrega 4] El usuario escuela que nos pasaron no funciona, con lo que no pudimos re-corregir los demás items.
 - [Entrega 4] No se está pudiendo cargar el pin de la posición de la escuela (para poder por ejemplo especificar posición precisa de escuelas que no tienen una dirección dentro de una ciudad, cuando están en la ruta, rurales, etc).
-- [Entrega 4] No se está mostrando el mapa con la posición de la escuela en el detalle.
 - [Entrega 4] El filtro de cercanía no está funcionando para escuelas donde no se especifique desde el admin sus coordenadas.
 - [Entrega 4] No se pueden cargar fotos para el apartado de fotos del detalle.
-- [Entrega 5] No se pueden rebuildear los indexes con la URL pedida: https://donde-estudiar.onrender.com/rebuild_index
-- [Entrega 5] No se retorna el robots.txt en la URL que corresponde: https://donde-estudiar.onrender.com/robots.txt
+- Entrega de promoción: corrección no pedida hasta ahora.
 
 
 ### Comentarios:
@@ -26,6 +20,7 @@
 ### Correcciones pendientes:
 
 - [Global] La registración con usuario dentro del sitio (no login por redes sociales) está fallando con un error 500.
+- Entrega de promoción: corrección no pedida hasta ahora.
 
 ### Comentarios:
 
@@ -52,6 +47,7 @@
 - [Global] El repo que nos dieron no tiene el código del sitio, que es necesario para validar que lo hayan hecho ustedes (historia de commits) y para chequear cómo hicieron algunas features (por ejemplo que la búsqueda de texto sea realmente con un motor de búsqueda de texto completo, y no solo SQL o filtros de strings en el frontend).
 - [Entrega 5] No se retorna el robots.txt en la URL que corresponde: https://donde-estudiar.onrender.com/robots.txt
 - [Entrega 5] No se encontró un mecanismo de búsqueda de texto completo, solo un campo de filtros de texto que no tenemos forma de validar porque no nos están permitiendo ver el código del sitio.
+- Entrega de promoción: corrección no pedida hasta ahora.
 
 ### Comentarios:
 
@@ -102,6 +98,7 @@
 - [Entrega 5] No se pueden rebuildear los indexes con la URL pedida: https://tp-ingweb-2025.onrender.com/rebuild_index (tira un 404)
 - [Entrega 5] La URL del robots.txt falla con un error 500: https://tp-ingweb-2025.onrender.com/robots.txt
 - [Entrega 5] La búsqueda de texto completo tiene que ser parte del sitio, no una url escondida que tengamos que adivinar.
+- Entrega de promoción: corrección no pedida hasta ahora.
 
 ### Comentarios:
 
@@ -115,6 +112,7 @@
 - [Global] Recuerden que el sitio se tiene que ver relativamente razonable. No les pedimos ser diseñadores y que se vea super bien, pero el estilo de la UI tiene que ser usable, no un html pelado sin estilos. El login y registro todavía están pelados.
 - [Entrega 4] No hay nada que te alerte de que termina el tiempo del pomodoro, si no estás mirando la pantalla no te das cuenta y comienza el nuevo contador. Sería importante al menos un "ping" auditivo.
 - [Entrega 5] No se retorna el robots.txt en la URL que corresponde: https://study-project-zcfo.onrender.com/robots.txt
+- Entrega de promoción: corrección no pedida hasta ahora.
 
 ### Comentarios:
 
@@ -130,6 +128,7 @@
 - [Entrega 4] Al cargar una necesidad, hay un campo Tipo de Publicación que muestra opciones sin sentido.
 - [Entrega 4] Entrar a la sección de mis donaciones hace crashear el sitio con un error 500.
 - [Entrega 4] Al realizar la donación, no llega el mail con la notificación al dueño del comedor.
+- Entrega de promoción: corrección no pedida hasta ahora.
 
 ### Comentarios:
 
