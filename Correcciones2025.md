@@ -71,7 +71,7 @@
 
 ### Correcciones pendientes:
 
-- [Entrega 4] La feature de compartir link para clonar carrera falla a la hora de generar el link para compartir, con lo que no pudimos probar el siguiente paso: https://youtu.be/7Ayofc8Dsgo
+- [Entrega 4] Al entrar a un link de carrera compartida, nos muestra una carrera que no es la que compartimos. Compartí la carrera del usuario fisadev+10@gmail.com (que tiene varias materias de cosas medievales), y el link generado es `https://ing-web-tp.vercel.app/importar-carrera/b570a578-5e88-4eb5-8d40-f740addc47a6`, pero al entrar a ese link se ve una carrera con dos materias de ejemplo (Mat y Lengua). Si importo la carrera, se importan esas materias ficticias y no las del plan del usuario que compartió.
 - [Entrega 5] No encontramos búsqueda de texto completo real dentro del sitio. Solo un filtro de strings en el frontend dentro de la sección de correlativas. La consigna de esta entrega es utilizar un motor de búsqueda de texto completo, que no es lo mismo (no es que los filtros en el front no sirvan, hay features donde es la herramienta ideal, pero piensen por ejemplo que con filtros en el frontend no se pueden resolver problemas como "buscar entre los tweets de twitter", o "buscar por texto entre todos los posts de reddit", etc. En esta entrega queremos evaluar que saben usar motores de full text search, por eso pedimos eso en la consigna, así que hacer filtros de strings en el front no es lo pedido).
 - Entrega de promoción: Ninguna! Felicitaciones!!
 
