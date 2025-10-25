@@ -88,13 +88,17 @@
 
 ### Correcciones pendientes:
 
-- [Global] La registración no está funcionando (tira un error 500).
-- [Global] Al loguearnos con el admin (el único usuario que estamos pudiendo usar), nos lleva directamente al admin de Django, por lo que tenemos que volver a entrar al sitio a mano.
-- [Entrega 2] (corrección vieja que no podemos validar porque la registración está fallando) El sitio no requiere ningún tipo de validación a la hora de registrarse y loguearse (no valida mail ni autentica con redes sociales), lo que es muy inseguro. Por ejemplo, yo me podría crear infinitas cuentas. Como mínimo debería validar el mail.
-- [Entrega 5] No se pueden rebuildear los indexes con la URL pedida: https://tp-ingweb-2025.onrender.com/rebuild_index (tira un 404)
-- [Entrega 5] La URL del robots.txt falla con un error 500: https://tp-ingweb-2025.onrender.com/robots.txt
-- [Entrega 5] La búsqueda de texto completo tiene que ser parte del sitio, no una url escondida que tengamos que adivinar.
-- Entrega de promoción: corrección no pedida hasta ahora.
+- [Entrega 5] La búsqueda de texto completo tiene que ser parte del sitio, no una url escondida que tengamos que adivinar. En el sitio solo vimos una búsqueda visible, la que hay dentro de la sección Mi Diario, pero esa búsqueda está hecha con queries SQL, no utilizando un motor de búsqueda de texto completo. Vemos que tienen código para indexes y demás en el repo, pero no es lo que se está usando en esa búsqueda, que es la única que vemos en la UI.
+- Entrega de promoción: no se pudo buildear la imagen con el comando pedido por la entrega:
+
+```
+g08 ❯ docker build -t app_grupo08 .
+
+[+] Building 0.0s (1/1) FINISHED                           docker:default
+ => [internal] load build definition from Dockerfile                 0.0s
+ => => transferring dockerfile: 2B                                   0.0s
+ERROR: failed to build: failed to solve: failed to read dockerfile: open Dockerfile: no such file or directory
+```
 
 ### Comentarios:
 
