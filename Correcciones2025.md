@@ -108,10 +108,8 @@ ERROR: failed to build: failed to solve: failed to read dockerfile: open Dockerf
 
 ### Correcciones pendientes:
 
-- [Global] Recuerden que el sitio se tiene que ver relativamente razonable. No les pedimos ser diseñadores y que se vea super bien, pero el estilo de la UI tiene que ser usable, no un html pelado sin estilos. El login y registro todavía están pelados.
-- [Entrega 4] No hay nada que te alerte de que termina el tiempo del pomodoro, si no estás mirando la pantalla no te das cuenta y comienza el nuevo contador. Sería importante al menos un "ping" auditivo.
-- [Entrega 5] No se retorna el robots.txt en la URL que corresponde: https://study-project-zcfo.onrender.com/robots.txt
-- Entrega de promoción: corrección no pedida hasta ahora.
+- Entregas de regularización: Ninguna! Felicitaciones!!
+- Entrega de promoción: el contenedor no inicia correctamente, falla con un error: `decouple.UndefinedValueError: SECRET_KEY not found. Declare it as envvar or define a default value.`
 
 ### Comentarios:
 
