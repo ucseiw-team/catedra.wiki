@@ -107,7 +107,7 @@ ERROR: failed to build: failed to solve: failed to read dockerfile: open Dockerf
 ### Correcciones pendientes:
 
 - Entregas de regularización: Ninguna! Felicitaciones!!
-- Entrega de promoción: el contenedor no inicia correctamente, falla con un error: `decouple.UndefinedValueError: SECRET_KEY not found. Declare it as envvar or define a default value.`
+- Entrega de promoción: Ninguna! Felicitaciones!!
 
 ### Comentarios:
 
