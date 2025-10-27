@@ -68,8 +68,7 @@ unable to open database file: ../data/database.db
 ### Comentarios:
 
 - Tuvimos que aprender un poco de Convex para validar que la búsqueda era de texto completo :)
-- En la versión mobile se rompió visualmente bastante la feature de entrar a ver un post y comentar, el form queda super chiquito a un costado y quedan escondidos los botones y el texto, etc.
-
+- Gracias por las urls para la prueba de la persistencia en el contenedor!
 
 # Grupo 6 (carreras universitarias)
 
