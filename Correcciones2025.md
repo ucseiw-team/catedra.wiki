@@ -17,11 +17,8 @@
 ### Correcciones pendientes:
 
 - Entregas de regularización: Ninguna! Felicitaciones!!
-- Entrega de promoción: el contenedor corre pero falla al hacerle cualquier request para ver el sitio, con el siguiente error: 
+- Entrega de promoción: Ninguna! Felicitaciones!!
 
-```
-django.core.exceptions.ImproperlyConfigured: The SECRET_KEY setting must not be empty.
-```
 
 ### Comentarios:
 
@@ -130,7 +127,7 @@ ERROR: failed to build: failed to solve: failed to read dockerfile: open Dockerf
 ### Correcciones pendientes:
 
 - Entregas de regularización: Ninguna! Felicitaciones!!
-- Entrega de promoción: corrección no pedida hasta ahora.
+- Entrega de promoción: Ninguna! Felicitaciones!!
 
 ### Comentarios:
 
