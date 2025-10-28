@@ -30,27 +30,7 @@
 ### Correcciones pendientes:
 
 - Entregas de regularización: Ninguna! Felicitaciones!!
-- Entrega de promoción: falla el build de la imagen de docker con el siguiente error:
-
-```
- => ERROR [5/7] COPY .env .                        0.0s
-------
- > [5/7] COPY .env .:
-------
-
- 2 warnings found (use docker --debug to expand):
- - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 15)
- - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 16)
-dockerfile:9
---------------------
-   7 |
-   8 |
-   9 | >>> COPY .env .
-  10 |
-  11 |     COPY TP_Adopciones ./TP_Adopciones
---------------------
-ERROR: failed to build: failed to solve: failed to compute cache key: failed to calculate checksum of ref 3014833a-4338-45e4-acfa-e714025a6f9f::zpmaqg2a17zpalwwje56xihp2: "/.env": not found
-```
+- Entrega de promoción: Ninguna! Felicitaciones!!
 
 ### Comentarios:
 
