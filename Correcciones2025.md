@@ -3,7 +3,7 @@
 ### Correcciones pendientes:
 
 - Entregas de regularización: Ninguna! Felicitaciones!!
-- Entrega de promoción: corrección no pedida hasta ahora.
+- Entrega de promoción: Ninguna! Felicitaciones!!
 
 
 ### Comentarios:
