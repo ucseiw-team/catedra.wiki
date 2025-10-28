@@ -55,16 +55,8 @@
 ### Correcciones pendientes:
 
 - Entregas de regularización: Ninguna! Felicitaciones!!
-- Entrega de promoción: la compilación de la imagen funciona y la creación del contenedor también, pero correr el contenedor falla con el siguiente error:
+- Entrega de promoción: Ninguna! Felicitaciones!!
 
-```
-Prisma schema loaded from schema.prisma
-Datasource "db": SQLite database "database.db" at "file:../data/database.db"
-
-Error: Schema engine error:
-SQLite database error
-unable to open database file: ../data/database.db
-```
 
 ### Comentarios:
 
