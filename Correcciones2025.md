@@ -141,16 +141,10 @@ ERROR: failed to build: failed to solve: failed to read dockerfile: open Dockerf
 
 ### Correcciones pendientes:
 
-- [Global] Quedó un poco molesto lo de tener que volver siempre al inicio y scrollear para encontrar el link para ir a la lista de comedores. Suena a que debería ser un link listado en las secciones de arriba, es lo principal del sitio, no?
-- [Entrega 4] Entrar a la sección de comedores favoritos hace crashear el sitio con un error 500.
-- [Entrega 4] Es posible cargar necesidades para cualquier comedor, incluyendo los de los que no somos dueños.
-- [Entrega 4] Al cargar una necesidad, hay un campo Tipo de Publicación que muestra opciones sin sentido.
-- [Entrega 4] Entrar a la sección de mis donaciones hace crashear el sitio con un error 500.
-- [Entrega 4] Al realizar la donación, no llega el mail con la notificación al dueño del comedor.
+- Entregas de regularización: Ninguna! Felicitaciones!!
 - Entrega de promoción: corrección no pedida hasta ahora.
 
 ### Comentarios:
 
-- Al cargar un comedor, en el campo "Tipo de comedor" sería bueno sugerir opciones, porque no queda tan claro qué hay que poner ahí.
 - Lo de compartir el comedor es una pavada en código, pero muy útil. Bien detectada esa feature útil y rápida :)
 - El modo oscuro parece que en Windows con Edge está medio roto (con Firefox en Linux anduvo bien).
