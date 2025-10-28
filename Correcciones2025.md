@@ -16,8 +16,24 @@
 
 ### Correcciones pendientes:
 
-- [Global] La registración con usuario dentro del sitio (no login por redes sociales) está fallando con un error 500.
-- Entrega de promoción: corrección no pedida hasta ahora.
+- Entregas de regularización: Ninguna! Felicitaciones!!
+- Entrega de promoción: correr el contenedor falla con el siguiente error (output de la segunda vez, la primera creó todo y corrió las migrations, pero luego al levantar el server falló con el mismo error de settings):
+
+```
+Operations to perform:
+  Apply all migrations: account, admin, auth, contenttypes, events, sessions, sites, socialaccount, users
+Running migrations:
+  No migrations to apply.
+
+163 static files copied to '/app/staticfiles'.
+Site actualizado: example.com (example.com)
+Google OAuth ya existe
+Twitter OAuth ya existe
+✅ Inicialización completada exitosamente
+🔧 Creando superuser...
+El superuser 'admin' ya existe
+CommandError: You must set settings.ALLOWED_HOSTS if DEBUG is False.
+```
 
 ### Comentarios:
 
