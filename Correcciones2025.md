@@ -86,21 +86,13 @@
 
 ### Correcciones pendientes:
 
-- [Entrega 5] La búsqueda de texto completo tiene que ser parte del sitio, no una url escondida que tengamos que adivinar. En el sitio solo vimos una búsqueda visible, la que hay dentro de la sección Mi Diario, pero esa búsqueda está hecha con queries SQL, no utilizando un motor de búsqueda de texto completo. Vemos que tienen código para indexes y demás en el repo, pero no es lo que se está usando en esa búsqueda, que es la única que vemos en la UI.
-- Entrega de promoción: no se pudo buildear la imagen con el comando pedido por la entrega:
+- Entregas de regularización: Ninguna! Felicitaciones!!
+- Entrega de promoción: la base de datos no se está guardando dentro del volumen persistente, por lo que se pierde cada vez que se borra el contenedor y se crea uno nuevo.
 
-```
-g08 ❯ docker build -t app_grupo08 .
-
-[+] Building 0.0s (1/1) FINISHED                           docker:default
- => [internal] load build definition from Dockerfile                 0.0s
- => => transferring dockerfile: 2B                                   0.0s
-ERROR: failed to build: failed to solve: failed to read dockerfile: open Dockerfile: no such file or directory
-```
 
 ### Comentarios:
 
-- Espectacular cómo las features core del sitio están funcionando muy bien en cada entrega.
+- Espectacular cómo las features core del sitio fueron funcionando muy bien en cada entrega.
 
 
 # Grupo 9 (pomodoro)
